@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-11-27",
+    "atualizado_em": "2026-11-30",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -815,6 +815,30 @@
         "dosimetria-multas",
         "consensualidade",
         "transacao-tributaria"
+      ],
+      "no_repo": true
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 7/2026",
+      "titulo": "Aprova documentação técnica da NFS-e e NFS-e Via para IBS/CBS (Nota Técnica SE/CGNFS-e nº 009 v.1.01, Nota Técnica SE/CGNFS-e nº 010 v.1.00, Anexo VI Leiautes e Regras RTC IBS/CBS v.1.04, Anexo VII Tabela cIndOp v.1.02, Manual NFS-e Via v.1.02)",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-09-28",
+      "pasta_repo": "ato-conjunto-7-2026",
+      "situacao": "vigente",
+      "tags": [
+        "nfs-e",
+        "nfs-e-via",
+        "rtc-ibs-cbs",
+        "cindop",
+        "ibs",
+        "cbs",
+        "documento-fiscal-eletronico",
+        "rfb-cgibs"
       ],
       "no_repo": true
     },
