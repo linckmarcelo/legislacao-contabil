@@ -864,6 +864,32 @@
       "no_repo": true
     },
     {
+      "codigo": "PeR CNPJ para Pessoas Físicas 2026",
+      "titulo": "Guia RFB de perguntas e respostas sobre CNPJ para Pessoas Físicas (PRPF e PFAE) — inscrição cadastral vinculada ao IBS e à CBS na Reforma Tributária do Consumo (Versão 1.0, novembro/2026)",
+      "familia": "PER",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal",
+        "cadastro"
+      ],
+      "data": "2026-11-01",
+      "pasta_repo": "per-cnpj-pf-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cnpj",
+        "cnpj-pf",
+        "prpf",
+        "pfae",
+        "produtor-rural",
+        "ibs",
+        "cbs",
+        "guia-rfb",
+        "reforma-tributaria"
+      ],
+      "no_repo": true
+    },
+    {
       "codigo": "Resolução CGSN 196/2026",
       "titulo": "Altera a Resolução CGSN 140/2018 e a Resolução CGSN 190/2026 — adapta o Simples Nacional ao IBS e CBS (regime de caixa, crédito ao adquirente, opção regime regular, novas tabelas Anexos I a V)",
       "familia": "RES-CGSN",

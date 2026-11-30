@@ -2,7 +2,7 @@
 
 > **Versao:** 1.0 - **Atualizado em:** 2026-11-30
 
-> **Cobertura:** 45 pecas indexadas (44 com texto integral no repo)
+> **Cobertura:** 46 pecas indexadas (45 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -22,6 +22,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 4/2026 | Datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos previstos no art. 112 dos regulamentos do IBS e da CBS | 2026-07-30 | [`ato-conjunto-4-2026`](../ato-conjunto-4-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 5/2026 | Regulamenta o Programa Nacional de Conformidade Tributária no ano de 2026 | 2026-08-12 | [`ato-conjunto-5-2026`](../ato-conjunto-5-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 7/2026 | Aprova documentação técnica da NFS-e e NFS-e Via para IBS/CBS (Nota Técnica SE/CGNFS-e nº 009 v.1.01, Nota Técnica SE/CGNFS-e nº 010 v.1.00, Anexo VI Leiautes e Regras RTC IBS/CBS v.1.04, Anexo VII Tabela cIndOp v.1.02, Manual NFS-e Via v.1.02) | 2026-09-28 | [`ato-conjunto-7-2026`](../ato-conjunto-7-2026/) | [OK] |
+| PeR CNPJ para Pessoas Físicas 2026 | Guia RFB de perguntas e respostas sobre CNPJ para Pessoas Físicas (PRPF e PFAE) — inscrição cadastral vinculada ao IBS e à CBS na Reforma Tributária do Consumo (Versão 1.0, novembro/2026) | 2026-11-01 | [`per-cnpj-pf-2026`](../per-cnpj-pf-2026/) | [OK] |
 | Resolução CGSN 196/2026 | Altera a Resolução CGSN 140/2018 e a Resolução CGSN 190/2026 — adapta o Simples Nacional ao IBS e CBS (regime de caixa, crédito ao adquirente, opção regime regular, novas tabelas Anexos I a V) | 2026-11-16 | [`res-cgsn-196-2026`](../res-cgsn-196-2026/) | [OK] |
 | LC 239/2026 | Confere ao Poder Executivo federal novos instrumentos de gestão fiscal — eleva o acréscimo do Lucro Presumido (IRPJ/CSLL) de 10% para 20% sobre a parcela da receita bruta anual que exceder R$ 5 milhões e aplica redutor de 20% a benefícios fiscais federais (altera as LC 200, 176, 235, 224 e as Leis 11.540 e 9.796) | 2026-11-24 | [`lc-239-2026`](../lc-239-2026/) | [OK] |
 | Resolução CGSN 198/2026 | Altera a Resolução CGSN 140/2018 para atualizar as regras aplicáveis ao MEI — fixa o limite anual de receita bruta em R$ 110.000,00 a partir de 01/01/2027, permite até dois empregados e ajusta a transição do SIMEI | 2026-11-25 | [`res-cgsn-198-2026`](../res-cgsn-198-2026/) | [  ] |
@@ -138,6 +139,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | LC 236/2026 | Altera o CTN (Lei 5.172/1966) — normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira | 2026-09-04 | [`lc-236-2026`](../lc-236-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 7/2026 | Aprova documentação técnica da NFS-e e NFS-e Via para IBS/CBS (Nota Técnica SE/CGNFS-e nº 009 v.1.01, Nota Técnica SE/CGNFS-e nº 010 v.1.00, Anexo VI Leiautes e Regras RTC IBS/CBS v.1.04, Anexo VII Tabela cIndOp v.1.02, Manual NFS-e Via v.1.02) | 2026-09-28 | [`ato-conjunto-7-2026`](../ato-conjunto-7-2026/) | [OK] |
 | Decreto 13.140/2026 | Dispensa de inscrição no CNPJ e de emissão de documentos fiscais eletrônicos aplicáveis ao nanoempreendedor e ao MEI (âmbito da União) | 2026-10-21 | [`decreto-13140-2026`](../decreto-13140-2026/) | [OK] |
+| PeR CNPJ para Pessoas Físicas 2026 | Guia RFB de perguntas e respostas sobre CNPJ para Pessoas Físicas (PRPF e PFAE) — inscrição cadastral vinculada ao IBS e à CBS na Reforma Tributária do Consumo (Versão 1.0, novembro/2026) | 2026-11-01 | [`per-cnpj-pf-2026`](../per-cnpj-pf-2026/) | [OK] |
 | Resolução CGSN 196/2026 | Altera a Resolução CGSN 140/2018 e a Resolução CGSN 190/2026 — adapta o Simples Nacional ao IBS e CBS (regime de caixa, crédito ao adquirente, opção regime regular, novas tabelas Anexos I a V) | 2026-11-16 | [`res-cgsn-196-2026`](../res-cgsn-196-2026/) | [OK] |
 | LC 239/2026 | Confere ao Poder Executivo federal novos instrumentos de gestão fiscal — eleva o acréscimo do Lucro Presumido (IRPJ/CSLL) de 10% para 20% sobre a parcela da receita bruta anual que exceder R$ 5 milhões e aplica redutor de 20% a benefícios fiscais federais (altera as LC 200, 176, 235, 224 e as Leis 11.540 e 9.796) | 2026-11-24 | [`lc-239-2026`](../lc-239-2026/) | [OK] |
 | Resolução CGSN 198/2026 | Altera a Resolução CGSN 140/2018 para atualizar as regras aplicáveis ao MEI — fixa o limite anual de receita bruta em R$ 110.000,00 a partir de 01/01/2027, permite até dois empregados e ajusta a transição do SIMEI | 2026-11-25 | [`res-cgsn-198-2026`](../res-cgsn-198-2026/) | [  ] |
