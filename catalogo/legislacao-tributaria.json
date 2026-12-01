@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-11-30",
+    "atualizado_em": "2026-12-01",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -38,7 +38,8 @@
       "ATO CONJUNTO": "Ato Conjunto entre órgãos (RFB/PGFN, CGSN/RFB, etc)",
       "PER": "Perguntas e Respostas oficiais (RFB)",
       "NT": "Nota Técnica SPED",
-      "SC": "Solução de Consulta Cosit"
+      "SC": "Solução de Consulta Cosit",
+      "RES-CGIBS": "Resolução do Comitê Gestor do IBS (CGIBS)"
     }
   },
   "pecas": [
@@ -956,6 +957,48 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 16/11/2026 e publicada em 25/11/2026 (DOU Secao 1, edicao extra). Fontes: in.gov.br/web/dou/-/resolucao-cgsn-n-198-de-16-de-novembro-de-2026-746245817; atlaspublico.com.br/noticias/cgsn-atualiza-regras-do-mei-na-resolucao-198-limite-de-rs-105277; mgcontecnica.com.br/2026/11/26/comite-gestor-do-simples-nacional-altera-regras-aplicaveis-ao-microempreendedor-individual-mei/. Detectada automaticamente em 2026-11-27 pela rotina 'Watch reforma tributaria - pendencias repo'."
+    },
+    {
+      "codigo": "Resolução CGIBS 21/2026",
+      "titulo": "Altera o Regimento Interno Procedimental do Comitê Gestor do IBS e institui a Comissão de Ética do órgão, definindo em caráter provisório suas competências, composição e regras de funcionamento",
+      "familia": "RES-CGIBS",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "administrativo"
+      ],
+      "data": "2026-11-30",
+      "pasta_repo": "res-cgibs-21-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cgibs",
+        "regimento-interno",
+        "comissao-de-etica",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial para rodar converter.py. Ementa provisoria obtida via leitura automatica do portal CGIBS. Fonte: https://www.cgibs.gov.br/upload/arquivos/202611/30153546-resolucao-21-2026-cgibs-comissao-de-etica.pdf (listagem em https://www.cgibs.gov.br/resolucoes). Ato administrativo interno do Comite Gestor do IBS, nao trata diretamente de regras de IBS/CBS, mas integra o arcabouco institucional da Reforma Tributaria. Confirmar numero, data e ementa oficial no DOU antes da conversao. Detectada automaticamente em 2026-12-01 pela rotina 'Watch reforma tributaria - pendencias repo'."
+    },
+    {
+      "codigo": "Resolução CGIBS 22/2026",
+      "titulo": "Dispõe, em caráter provisório, sobre a competência para autorizar alterações orçamentárias e a abertura de créditos suplementares no âmbito do Comitê Gestor do IBS",
+      "familia": "RES-CGIBS",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "administrativo"
+      ],
+      "data": "2026-11-30",
+      "pasta_repo": "res-cgibs-22-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cgibs",
+        "orcamento",
+        "creditos-suplementares",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial para rodar converter.py. Ementa provisoria obtida via leitura automatica do portal CGIBS. Fonte: https://www.cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf (listagem em https://www.cgibs.gov.br/resolucoes). Ato administrativo interno do Comite Gestor do IBS, nao trata diretamente de regras de IBS/CBS, mas integra o arcabouco institucional da Reforma Tributaria. Confirmar numero, data e ementa oficial no DOU antes da conversao. Detectada automaticamente em 2026-12-01 pela rotina 'Watch reforma tributaria - pendencias repo'."
     }
   ]
 }
