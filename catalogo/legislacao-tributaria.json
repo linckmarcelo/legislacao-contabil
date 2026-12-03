@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-01",
+    "atualizado_em": "2026-12-03",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -999,6 +999,117 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial para rodar converter.py. Ementa provisoria obtida via leitura automatica do portal CGIBS. Fonte: https://www.cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf (listagem em https://www.cgibs.gov.br/resolucoes). Ato administrativo interno do Comite Gestor do IBS, nao trata diretamente de regras de IBS/CBS, mas integra o arcabouco institucional da Reforma Tributaria. Confirmar numero, data e ementa oficial no DOU antes da conversao. Detectada automaticamente em 2026-12-01 pela rotina 'Watch reforma tributaria - pendencias repo'."
+    },
+    {
+      "codigo": "Portaria MF 3.543/2026",
+      "titulo": "Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis)",
+      "familia": "PORTARIA",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-11-30",
+      "pasta_repo": "portaria-mf-3543-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cbs",
+        "combustiveis",
+        "gasolina",
+        "diesel",
+        "biodiesel",
+        "glp",
+        "aliquotas-cbs",
+        "portaria-mf",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Publicada no DOU de 30/11/2026 - Edicao Extra. Fonte: https://atlaspublico.com.br/noticias/fazenda-substitui-tabela-de-aliquotas-da-cbs-sobre-106256 (ver tambem https://taxesbrasil.com.br/boletins-diarios/portaria-mf-n-3-543-de-30-de-novembro-de-2026/). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 9/2026",
+      "titulo": "Regulamenta o Programa Nacional de Conformidade Tributaria (PNCT) para o periodo de transicao do IBS e da CBS em 2027 — estabelece diretrizes para prevenir litigios, harmonizar interpretacoes, estimular a autorregularizacao e oferecer assistencia tecnica de conformidade fiscal (protecao ao contribuinte de boa-fe)",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-01",
+      "pasta_repo": "ato-conjunto-9-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ibs",
+        "cbs",
+        "pnct",
+        "programa-conformidade",
+        "contribuinte-boa-fe",
+        "transicao-2027",
+        "rfb-cgibs",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado em 01/12/2026, publicado no DOU de 02/12/2026. Fonte: https://www.legisweb.com.br/legislacao/?id=505405 (PDF em https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
+    },
+    {
+      "codigo": "Decreto 13.194/2026",
+      "titulo": "Altera o Decreto 12.955/2026, que regulamenta a Contribuicao Social sobre Bens e Servicos — CBS (ajustes em documentos fiscais, substituicao de documentos, DeRE, pagamento antecipado, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, Zona Franca de Manaus, regime automotivo e creditos de estoque de abertura)",
+      "familia": "DECRETO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-02",
+      "pasta_repo": "decreto-13194-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cbs",
+        "regulamento-cbs",
+        "altera-decreto-12955",
+        "dere",
+        "pagamento-antecipado",
+        "servicos-financeiros",
+        "produtor-rural",
+        "mercado-imobiliario",
+        "cooperativas",
+        "zfm",
+        "regime-automotivo",
+        "estoque-de-abertura",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado e publicado em 02/12/2026 (DOU Edicao Extra). Fonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm (noticia: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
+    },
+    {
+      "codigo": "Resolução CGIBS 23/2026",
+      "titulo": "Altera a Resolucao CGIBS 6/2026, que regulamenta o IBS — ajustes paralelos as alteracoes do Decreto 13.194/2026 no regulamento da CBS (documentos fiscais, DeRE, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, ZFM, regime automotivo e creditos de estoque de abertura)",
+      "familia": "RES-CGIBS",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-02",
+      "pasta_repo": "res-cgibs-23-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ibs",
+        "regulamento-ibs",
+        "altera-resolucao-cgibs-6",
+        "dere",
+        "servicos-financeiros",
+        "produtor-rural",
+        "mercado-imobiliario",
+        "cooperativas",
+        "zfm",
+        "regime-automotivo",
+        "estoque-de-abertura",
+        "cgibs",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 02/12/2026. Publicada no portal CGIBS e no DOU na mesma data em conjunto com o Decreto 13.194/2026. Fonte: https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf (noticia: https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
     }
   ]
 }

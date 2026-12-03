@@ -1,8 +1,8 @@
 # Catalogo de Legislacao Tributaria, Trabalhista e Societaria
 
-> **Versao:** 1.0 - **Atualizado em:** 2026-12-01
+> **Versao:** 1.0 - **Atualizado em:** 2026-12-03
 
-> **Cobertura:** 48 pecas indexadas (45 com texto integral no repo)
+> **Cobertura:** 52 pecas indexadas (45 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -28,6 +28,10 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Resolução CGSN 198/2026 | Altera a Resolução CGSN 140/2018 para atualizar as regras aplicáveis ao MEI — fixa o limite anual de receita bruta em R$ 110.000,00 a partir de 01/01/2027, permite até dois empregados e ajusta a transição do SIMEI | 2026-11-25 | [`res-cgsn-198-2026`](../res-cgsn-198-2026/) | [  ] |
 | Resolução CGIBS 21/2026 | Altera o Regimento Interno Procedimental do Comitê Gestor do IBS e institui a Comissão de Ética do órgão, definindo em caráter provisório suas competências, composição e regras de funcionamento | 2026-11-30 | [`res-cgibs-21-2026`](../res-cgibs-21-2026/) | [  ] |
 | Resolução CGIBS 22/2026 | Dispõe, em caráter provisório, sobre a competência para autorizar alterações orçamentárias e a abertura de créditos suplementares no âmbito do Comitê Gestor do IBS | 2026-11-30 | [`res-cgibs-22-2026`](../res-cgibs-22-2026/) | [  ] |
+| Portaria MF 3.543/2026 | Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis) | 2026-11-30 | [`portaria-mf-3543-2026`](../portaria-mf-3543-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 9/2026 | Regulamenta o Programa Nacional de Conformidade Tributaria (PNCT) para o periodo de transicao do IBS e da CBS em 2027 — estabelece diretrizes para prevenir litigios, harmonizar interpretacoes, estimular a autorregularizacao e oferecer assistencia tecnica de conformidade fiscal (protecao ao contribuinte de boa-fe) | 2026-12-01 | [`ato-conjunto-9-2026`](../ato-conjunto-9-2026/) | [  ] |
+| Decreto 13.194/2026 | Altera o Decreto 12.955/2026, que regulamenta a Contribuicao Social sobre Bens e Servicos — CBS (ajustes em documentos fiscais, substituicao de documentos, DeRE, pagamento antecipado, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, Zona Franca de Manaus, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`decreto-13194-2026`](../decreto-13194-2026/) | [  ] |
+| Resolução CGIBS 23/2026 | Altera a Resolucao CGIBS 6/2026, que regulamenta o IBS — ajustes paralelos as alteracoes do Decreto 13.194/2026 no regulamento da CBS (documentos fiscais, DeRE, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, ZFM, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`res-cgibs-23-2026`](../res-cgibs-23-2026/) | [  ] |
 
 ## 2. Tributario Federal (geral)
 
@@ -147,6 +151,10 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Resolução CGSN 198/2026 | Altera a Resolução CGSN 140/2018 para atualizar as regras aplicáveis ao MEI — fixa o limite anual de receita bruta em R$ 110.000,00 a partir de 01/01/2027, permite até dois empregados e ajusta a transição do SIMEI | 2026-11-25 | [`res-cgsn-198-2026`](../res-cgsn-198-2026/) | [  ] |
 | Resolução CGIBS 21/2026 | Altera o Regimento Interno Procedimental do Comitê Gestor do IBS e institui a Comissão de Ética do órgão, definindo em caráter provisório suas competências, composição e regras de funcionamento | 2026-11-30 | [`res-cgibs-21-2026`](../res-cgibs-21-2026/) | [  ] |
 | Resolução CGIBS 22/2026 | Dispõe, em caráter provisório, sobre a competência para autorizar alterações orçamentárias e a abertura de créditos suplementares no âmbito do Comitê Gestor do IBS | 2026-11-30 | [`res-cgibs-22-2026`](../res-cgibs-22-2026/) | [  ] |
+| Portaria MF 3.543/2026 | Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis) | 2026-11-30 | [`portaria-mf-3543-2026`](../portaria-mf-3543-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 9/2026 | Regulamenta o Programa Nacional de Conformidade Tributaria (PNCT) para o periodo de transicao do IBS e da CBS em 2027 — estabelece diretrizes para prevenir litigios, harmonizar interpretacoes, estimular a autorregularizacao e oferecer assistencia tecnica de conformidade fiscal (protecao ao contribuinte de boa-fe) | 2026-12-01 | [`ato-conjunto-9-2026`](../ato-conjunto-9-2026/) | [  ] |
+| Decreto 13.194/2026 | Altera o Decreto 12.955/2026, que regulamenta a Contribuicao Social sobre Bens e Servicos — CBS (ajustes em documentos fiscais, substituicao de documentos, DeRE, pagamento antecipado, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, Zona Franca de Manaus, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`decreto-13194-2026`](../decreto-13194-2026/) | [  ] |
+| Resolução CGIBS 23/2026 | Altera a Resolucao CGIBS 6/2026, que regulamenta o IBS — ajustes paralelos as alteracoes do Decreto 13.194/2026 no regulamento da CBS (documentos fiscais, DeRE, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, ZFM, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`res-cgibs-23-2026`](../res-cgibs-23-2026/) | [  ] |
 
 ---
 
