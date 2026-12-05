@@ -1,8 +1,8 @@
 # Catalogo de Legislacao Tributaria, Trabalhista e Societaria
 
-> **Versao:** 1.0 - **Atualizado em:** 2026-12-03
+> **Versao:** 1.0 - **Atualizado em:** 2026-12-05
 
-> **Cobertura:** 52 pecas indexadas (45 com texto integral no repo)
+> **Cobertura:** 55 pecas indexadas (45 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -32,6 +32,9 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 9/2026 | Regulamenta o Programa Nacional de Conformidade Tributaria (PNCT) para o periodo de transicao do IBS e da CBS em 2027 — estabelece diretrizes para prevenir litigios, harmonizar interpretacoes, estimular a autorregularizacao e oferecer assistencia tecnica de conformidade fiscal (protecao ao contribuinte de boa-fe) | 2026-12-01 | [`ato-conjunto-9-2026`](../ato-conjunto-9-2026/) | [  ] |
 | Decreto 13.194/2026 | Altera o Decreto 12.955/2026, que regulamenta a Contribuicao Social sobre Bens e Servicos — CBS (ajustes em documentos fiscais, substituicao de documentos, DeRE, pagamento antecipado, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, Zona Franca de Manaus, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`decreto-13194-2026`](../decreto-13194-2026/) | [  ] |
 | Resolução CGIBS 23/2026 | Altera a Resolucao CGIBS 6/2026, que regulamenta o IBS — ajustes paralelos as alteracoes do Decreto 13.194/2026 no regulamento da CBS (documentos fiscais, DeRE, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, ZFM, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`res-cgibs-23-2026`](../res-cgibs-23-2026/) | [  ] |
+| Ato Técnico Conjunto RFB/CGIBS 13/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026 | 2026-12-02 | [`ato-tecnico-conjunto-13-2026`](../ato-tecnico-conjunto-13-2026/) | [  ] |
+| Resolução CGIBS 24/2026 | Dispõe sobre o procedimento de licitações e contratações no âmbito do Comitê Gestor do IBS, autoriza a delegação de competência para ordenação de despesas e traz outras providências | 2026-12-02 | [`res-cgibs-24-2026`](../res-cgibs-24-2026/) | [  ] |
+| Ato Técnico Conjunto RFB/CGIBS 14/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS | 2026-12-04 | [`ato-tecnico-conjunto-14-2026`](../ato-tecnico-conjunto-14-2026/) | [  ] |
 
 ## 2. Tributario Federal (geral)
 
@@ -155,6 +158,9 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 9/2026 | Regulamenta o Programa Nacional de Conformidade Tributaria (PNCT) para o periodo de transicao do IBS e da CBS em 2027 — estabelece diretrizes para prevenir litigios, harmonizar interpretacoes, estimular a autorregularizacao e oferecer assistencia tecnica de conformidade fiscal (protecao ao contribuinte de boa-fe) | 2026-12-01 | [`ato-conjunto-9-2026`](../ato-conjunto-9-2026/) | [  ] |
 | Decreto 13.194/2026 | Altera o Decreto 12.955/2026, que regulamenta a Contribuicao Social sobre Bens e Servicos — CBS (ajustes em documentos fiscais, substituicao de documentos, DeRE, pagamento antecipado, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, Zona Franca de Manaus, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`decreto-13194-2026`](../decreto-13194-2026/) | [  ] |
 | Resolução CGIBS 23/2026 | Altera a Resolucao CGIBS 6/2026, que regulamenta o IBS — ajustes paralelos as alteracoes do Decreto 13.194/2026 no regulamento da CBS (documentos fiscais, DeRE, servicos financeiros, produtor rural, mercado imobiliario, cooperativas, ZFM, regime automotivo e creditos de estoque de abertura) | 2026-12-02 | [`res-cgibs-23-2026`](../res-cgibs-23-2026/) | [  ] |
+| Ato Técnico Conjunto RFB/CGIBS 13/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026 | 2026-12-02 | [`ato-tecnico-conjunto-13-2026`](../ato-tecnico-conjunto-13-2026/) | [  ] |
+| Resolução CGIBS 24/2026 | Dispõe sobre o procedimento de licitações e contratações no âmbito do Comitê Gestor do IBS, autoriza a delegação de competência para ordenação de despesas e traz outras providências | 2026-12-02 | [`res-cgibs-24-2026`](../res-cgibs-24-2026/) | [  ] |
+| Ato Técnico Conjunto RFB/CGIBS 14/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS | 2026-12-04 | [`ato-tecnico-conjunto-14-2026`](../ato-tecnico-conjunto-14-2026/) | [  ] |
 
 ---
 

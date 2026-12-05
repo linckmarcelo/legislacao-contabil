@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-03",
+    "atualizado_em": "2026-12-05",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1110,6 +1110,87 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 02/12/2026. Publicada no portal CGIBS e no DOU na mesma data em conjunto com o Decreto 13.194/2026. Fonte: https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf (noticia: https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
+    },
+    {
+      "codigo": "Ato Técnico Conjunto RFB/CGIBS 13/2026",
+      "titulo": "Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-02",
+      "pasta_repo": "ato-tecnico-conjunto-13-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ibs",
+        "cbs",
+        "documentos-fiscais-eletronicos",
+        "nf-e",
+        "ct-e",
+        "nfcom",
+        "bp-e",
+        "nf3-e",
+        "nfag",
+        "nfgas",
+        "nfs-e",
+        "dere",
+        "rfb-sufis-cgibs",
+        "producao-14-12-2026",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13/2026, assinado em 30/11/2026 e publicado no DOU em 02/12/2026. Fontes: https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf ; https://abmes.org.br/legislacoes/ato-tecnico-conjunto-rfb-sufis-cgbs-diretoria-executiva-no-13-5714 ; https://cgibs.gov.br/atos-tecnicos-conjuntos . Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Resolução CGIBS 24/2026",
+      "titulo": "Dispõe sobre o procedimento de licitações e contratações no âmbito do Comitê Gestor do IBS, autoriza a delegação de competência para ordenação de despesas e traz outras providências",
+      "familia": "RES-CGIBS",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "administrativo"
+      ],
+      "data": "2026-12-02",
+      "pasta_repo": "res-cgibs-24-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cgibs",
+        "licitacoes",
+        "contratacoes",
+        "ordenacao-despesas",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Resolução CGIBS nº 24/2026 assinada e publicada em 02/12/2026 no portal do CGIBS (https://cgibs.gov.br/resolucoes). Ato administrativo interno do Comitê Gestor do IBS que não trata diretamente de regras de IBS/CBS, mas integra o arcabouço institucional da Reforma Tributária. Confirmar número, data e ementa oficial no DOU antes da conversão. Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Técnico Conjunto RFB/CGIBS 14/2026",
+      "titulo": "Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-04",
+      "pasta_repo": "ato-tecnico-conjunto-14-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ibs",
+        "cbs",
+        "nf-e",
+        "nfc-e",
+        "bp-e",
+        "danfe",
+        "qrcode",
+        "documentos-fiscais-eletronicos",
+        "rfb-sufis-cgibs",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 14/2026, assinado em 03/12/2026 e publicado no DOU — Edição Extra — de 04/12/2026. Fonte: https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-notas-tecnicas-de-nf-e-nfc-108009 . Confirmar PDF oficial em https://cgibs.gov.br/atos-tecnicos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }
