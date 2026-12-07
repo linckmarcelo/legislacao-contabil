@@ -1,0 +1,20 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+I05k-10,65,"Se informada a Classificação para subapuração do IBS na ZFM (tag: tpCredPresIBSZFM,
+id:I05k):
+- Modelo igual a 65",Obrig.,1165,"Rejeição: Não é permitido informar a classificação para
+subapuração do IBS na ZFM na NFC-e modelo 65
+[nItem: 999]"
+I05k-20,55,"Se informada a Classificação para subapuração do IBS na ZFM (tag: tpCredPresIBSZFM,
+id:I05k):
+- UF do Emitente difere de AC-Acre, ou AM-Amazonas, ou RO-Rondônia, ou RR-
+Roraima, ou AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana)",Obrig.,1166,"Rejeição: Classificação para subapuração do IBS na
+ZFM informado indevidamente. [nItem: 999]"
+I05k-30,55,"Se não informada a Classificação para subapuração do IBS na ZFM (tag:
+tpCredPresIBSZFM, id:I05k):
+- Código da UF do Emitente do Documento Fiscal (tag: ide/cUF) igual a 13-AM e
+emitente com inscrição de indústria incentivada.
+Observação 01: Regra de Validação se aplica somente ao Amazonas.
+Observação 02: Implementação futura.",Obrig.,1167,"Rejeição: Classificação para subapuração do IBS na
+ZFM não informada [nItem: 999]"
+I07-10,65,Se informado nDPI (id: I07):,Obrig.,1303,Rejeição: Número do DPI não permitido na NFC-e
+,,- Modelo igual a 65,,,modelo 65 [nItem: 999]

@@ -1,0 +1,46 @@
+Campo,Modelo,Regra de Validação,col3,col4,Aplic.,Msg,Descrição Erro
+B09-20,55,"A critério da UF, após 30 dias (ou outro limite definido pela SEFAZ) somente será aceita
+NF-e emitida em contingência (tpEmis=2, 4, 5, 9).
+Exceção: Não se aplica se:
+- tpNFCredito=”01-Multa e juros”
+- ou tpNFDebito=”04-Multa e juros”
+- ou tpNFDebito=”06-Pagamento antecipado”
+Observação: Independentemente do Tipo de Emissão:
+- Aceita NF-e com atraso de até 7 dias, retornando cStat=”100-Autorizado Uso da NF-
+e”;
+- Aceita NF-e com atraso superior a 7 dias, retornando cStat=”150-Autorizado Uso da
+NF-e, autorização fora de prazo”;",,,Obrig.,228,Rejeição: Data de Emissão muito atrasada
+,,"NF-e emitida em contingência (tpEmis=2, 4, 5, 9).",,,,,
+,,Exceção: Não se aplica se:,,,,,
+,,,- tpNFCredito=”01-Multa e juros”,,,,
+,,,- ou tpNFDebito=”04-Multa e juros”,,,,
+,,,- ou tpNFDebito=”06-Pagamento antecipado”,,,,
+,,Observação: Independentemente do Tipo de Emissão:,,,,,
+,,,,"- Aceita NF-e com atraso de até 7 dias, retornando cStat=”100-Autorizado Uso da NF-",,,
+,,,,e”;,,,
+,,,,"- Aceita NF-e com atraso superior a 7 dias, retornando cStat=”150-Autorizado Uso da",,,
+,,,,"NF-e, autorização fora de prazo”;",,,
+B10a-10,65,"NFC-e com data de previsão de entrega (tag: dPrevEntrega, id: B10a)",,,Obrig.,1153,Rejeição: NFC-e com data de previsão de entrega
+B10a-20,55,"Se informado data de previsão de entrega (tag: dPrevEntrega, id: B10a):
+- Data de previsão de entrega (dPrevEntrega) superior a 3 meses a partir da data de
+saída da nota (tag: dhSaiEnt, id: B10)
+Observação: caso a data de saída (dhSaiEnt) não esteja preenchida, considerar a data
+de emissão (tag: dhEmi, id: B09).",,,Obrig.,1154,"Rejeição: Data de previsão de entrega posterior ao
+permitido"
+B10a-30,55,"Se informado data de previsão de entrega (tag: dPrevEntrega, id: B10a):
+- Data de previsão de entrega (dPrevEntrega) anterior à data de saída da nota (tag:
+dhSaiEnt, id: B10)
+Observação 01: caso a data de saída (dhSaiEnt) não esteja preenchida, considerar a
+data de emissão (tag: dhEmi, id: B09).
+Observação 02: não considerar a hora nesta validação, somente a data.",,,Obrig.,1155,"Rejeição: Data de previsão de entrega anterior ao
+permitido"
+B10a-40,55,"Se informado data de previsão de entrega (tag: dPrevEntrega, id: B10a):
+- Finalidade de emissão (tag: finNFe, id: B25) difere de “1” (NF-e normal) e “4”
+(Devolução de mercadoria)",,,Obrig.,1156,"Rejeição: Data de previsão de entrega não permitida
+para a finalidade de emissão informada"
+B10a-50,55,"Se modalidade do frete (tag: modFrete, id: X02) igual ""1"" (Contratação do Frete por conta
+do Destinatário - FOB), ""4"" (Transporte Próprio por conta do Destinatário) ou ""9"" (Sem
+Ocorrência de Transporte):
+- Proibido informar data de previsão de entrega (tag: dPrevEntrega, id: B10a)",,,Obrig.,1157,"Rejeição: Data de previsão de entrega não permitida
+para a modalidade de frete informada"
+B25-30,55,Se NF-e Complementar (tag: finNFe=2),,,Obrig.,254,Rejeição: NF-e não possui NF referenciada

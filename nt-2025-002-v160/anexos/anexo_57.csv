@@ -1,0 +1,46 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+,,"- Grupo gTransfCred (id: UB106, grupo: imposto/IBSCBS/gTransfCred) não informado",,,
+,,Observação 1: Consultar Tabela de Indicadores de CST do IBS e da CBS.,,,
+UB14-10,55/65,"Se cClassTrib (id: UB14, tag: IBSCBS/cClassTrib) for informado:
+- cClassTrib inexistente",Obrig.,1023,"Rejeição: Classificação Tributária do IBS/CBS
+informada inexistente [nItem: 999]"
+UB14-20,55/65,"Se cClassTrib (id: UB14, tag: IBSCBS/cClassTrib) for informado:
+- cClassTrib incompatível com CST (tag: IBSCBS/CST)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1024,Rejeição:
+UB14-25,55/65,"Se informada tag cClassTrib do IBS/CBS (tag: IBSCBS/cClassTrib):
+- cClassTrib informado possui indicador que não permite ser utilizado no respectivo
+modelo de DFe (indNFe = 0 para modelo 55 e indNFCe = 0 para modelo 65):
+Observação 1: Consultar Tabela de Indicadores de cClassTrib do IBS e CBS.",Obrig.,1025,"Rejeição: cClassTrib do IBS/CBS não permitido neste
+modelo de DFe [nItem: 999]"
+UB14-30,55,"Se cClassTrib (id: UB14, tag: IBSCBS/cClassTrib) for igual a 620004:
+- Percentual do índice de mistura do Etanol Anidro na Gasolina C (id: LA17, tag:
+comb/pBio) deve ser superior ao obrigatório correspondente ao respectivo código
+ANP (tag: cProdANP), observado o art. 179 IIa da LC 214/2025
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+Observação 2: Consultar Tabela Índice de mistura do Biocombustível publicada na aba
+“Documentos”, opção “Diversos” do Portal Nacional da Nota Fiscal Eletrônica.",Obrig.,1043,"Rejeição: Índice de mistura do Biocombustível inferior
+ao obrigatório para esta Classificação Tributária do
+IBS e CBS [nItem: 999]"
+UB14-50,55,"Se cClassTrib (id: UB14, tag: IBSCBS/cClassTrib) for igual a 620005:
+- Percentual do índice de mistura do Etanol Anidro na Gasolina C (id: LA17, tag:
+comb/pBio) deve ser inferior ao obrigatório correspondente ao respectivo código ANP
+(tag: cProdANP), observado o art. 179 IIb da LC 214/2025
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+Observação 2: Consultar Tabela Índice de mistura do Biocombustível publicada na aba
+“Documentos”, opção “Diversos” do Portal Nacional da Nota Fiscal Eletrônica.",Obrig.,1059,"Rejeição: Índice de mistura do Biocombustível
+superior ao obrigatório para esta Classificação
+Tributária do IBS e CBS [nItem: 999]"
+-- cClassTrib x tpNFCredito / tpNFDebito --,,,,,
+UB14-60,55,"Validar se cClassTrib é compatível com o tpNFDebito OU tpNFCredito, de acordo com a
+tabela abaixo:
+cClassTrib tpNFDebito tpNFCredito
+410030-Estorno de crédito por perda 07 -
+800001-Fusão, cisão ou incorporação 05 05
+800002-Transferência de crédito do associado 01 -
+810001-Crédito presumido IBS ZFM - 02
+811001-Anulação Crédito por Saída Imune/Isenta 02 -
+811002-Débito de NF não processada na apuração 03 -
+811003-Desenquadramento Simples Nacional 08 -
+-",Obrig.,1202,"Rejeição: cClassTrib incompatível com a finalidade da
+nota ou com o tipo de Nota de Débito ou Crédito
+[nItem: 999]"

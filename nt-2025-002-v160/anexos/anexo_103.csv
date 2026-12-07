@@ -1,0 +1,37 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+3BA02-68,55,"Se NF-e de Devolução (finNFe = 4): (NT 2022.005)
+- Se informado documento fiscal referenciado no cabeçalho (tag: refNFe):
+- Valor total do FCP interestadual da NF-e de Devolução (tag: vFCPUFDest, id:W04c)
+maior que o somatório do valor correspondente das NF-e referenciadas
+Exceção 1: A RV somente será aplicada se todas as NF-e referenciadas existirem no BD
+da SEFAZ.
+Exceção 2: A RV poderá não ser aplicada, se existirem documentos fiscais referenciados
+com modelo diferente de 55;
+Exceção 3: A RV não será aplicada se existirem NF de Produtor referenciada,
+inviabilizando a identificação do valor devolvido;
+Observação 1: Se a NF-e de devolução tiver muitas NF-e referenciadas, a conferência do
+valor pode prejudicar a performance do Ambiente de Autorização. Nesses casos, a
+SEFAZ Autorizadora poderá não aplicar essa RV. Por exemplo, limitar a aplicação da
+RV somente para as NF-e de devolução com até 5 NF-e referenciadas e/ou com NF-e
+referenciadas de até 3 meses anteriores.
+Observação 2: A devolução pode ocorrer para muitos itens de diferentes NF-e, Considerar
+uma tolerância de até R$ 1,00 na validação.",,Obrig.,581,"Rejeição: NF-e de devolução com valor do FCP da
+UF Destino superior a NF-e devolvida"
+3BA02-70,55,"Se NF-e de crédito (tag: finNFe=5) e tpNFCredito=”01-Multa e juros” ou tpNFCredito=”03-
+Retorno”:
+- Para cada NF-e referenciada (tag: refNFe):
+- Acessar BD NFE com Chave de Acesso referenciada (se mod=55)
+- Chave de acesso referenciada deve existir e não estar cancelada.
+Nota Explicativa: Em operação entre empresas, o fornecedor pode cobrar multa e juros do
+cliente e no valor cobrado de juros e multas, incide o IBS e a CBS. O fornecedor deve
+emitir uma nota de débito do tipo “multa e juros” para que o adquirente do regime
+regular possa se creditar do valor pago. Caso o fornecedor não emita a nota de débito,
+o adquirente tem como alternativa emitir uma nota de crédito, do tipo ”01-Multa e juros”
+para se creditar. Esse crédito é condicionado à emissão do evento “Aceite de débito na
+apuração por emissão de nota de crédito” pelo fornecedor e a quitação do débito
+correspondente em sua apuração.
+Exceção: Essa regra não se aplica no ambiente de homologação se a NF-e referenciada
+foi autorizada em autorizador diferente do atual.",,Obrig.,1095,"Rejeição: Chave de acesso referenciada deve existir e
+não estar cancelada [nRef: xxx]"
+,,Exceção: Essa regra não se aplica no ambiente de homologação se a NF-e referenciada,,,,
+,,,foi autorizada em autorizador diferente do atual.,,,

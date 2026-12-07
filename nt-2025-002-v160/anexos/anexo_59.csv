@@ -1,0 +1,47 @@
+Campo,col1,col2,Modelo,col4,col5,Regra de Validação,col7,col8,Aplic.,col10,col11,Msg,col13,col14,Descrição Erro,col16
+UB14-70,,,55,,,"Se informado tipo de nota de débito (tag: tpNFDebito):
+- Validar se tpNFDebito é compatível com o cClassTrib, de acordo com a tabela abaixo:
+tpNFDebito cClassTrib
+01=Transferência de créditos para Cooperativas; 800002
+02=Anulação de Crédito por Saídas Imunes/Isentas; 811001
+03=Débitos de notas fiscais não processadas na apuração; 811002
+04=Multa e juros; Não limitar
+05=Transferência de crédito na sucessão; 800001
+06=Pagamento antecipado; Não limitar
+07=Perda em estoque; 410030, 410029
+08=Desenquadramento do SN; 811003
+09=Retorno por recusa parcial na entrega Não limitar
+-",,,Obrig.,,,1200,,,"Rejeição: cClassTrib incompatível com o tipo de Nota
+de Débito [nItem: 999]",
+UB14-80,,,55,,,"Se informado tipo de nota de crédito (tag: tpNFCredito):
+- Validar se tpNFCredito é compatível com o cClassTrib, de acordo com a tabela
+abaixo:
+tpNFCredito cClassTrib
+01=Multa e Juros Não limitar
+02=Apropriação de crédito presumido de IBS sobre o saldo devedor 810001
+na ZFM (art. 450, § 1º, LC 214/25)
+03=Retorno por recusa total na entrega ou por não localização do Não limitar
+destinatário na tentativa de entrega
+04=Redução de valores ou quantidades Não limitar
+05=Transferência de crédito na sucessão 800001
+06=Retorno por recusa parcial na entrega Não limitar
+--",,,Obrig.,,,1201,,,"Rejeição: cClassTrib incompatível com o tipo de Nota
+de Crédito [nItem: 999]",
+,,,,,,,,,,,,,,,,
+,UB16-10,,,-x-,,[Regra removida na NT 2026.008 v1.00],,,,-x-,,,-x-,,-x-,
+,,,,,,,,,,,,,,,,
+UB16a-10,,,55,,,Se indBemMovelUsado diferente de “2-Venda de Bens de Capital” e diferente de “3-,,,Obrig.,,,1308,,,Rejeição: Grupo de Redução da Base de Cálculo,
+,,,,,,Revenda de Bens de Capital”:,,,,,,,,,informado indevidamente [nItem: 999],
+,,,,,,- Grupo de Redução da Base de Cálculo (grupo: gRedBC) informado indevidamente,,,,,,,,,,
+UB16a-20,,,55,,,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):",,,Obrig.,,,1309,,,Rejeição: Grupo de Redução da Base de Cálculo não,
+,,,,,,- Se indBemMovelUsado = “2-Bens de Capital” ou “3-Revenda de Bens de Capital”:,,,,,,,,,informado [nItem: 999],
+,,,,,,- Grupo de Redução da Base de Cálculo (grupo: gRedBC) não informado,,,,,,,,,,
+UB16a-30,,,55,,,Se informado grupo de Redução da Base de Cálculo (grupo: gRedBC):,,,Obrig.,,,1310,,,Rejeição: Nenhum valor informado no Grupo de,
+,,,,,,- Não informado vRedBCIBS e não informado vRedBCCBS,,,,,,,,,Redução da Base de Cálculo do IBS e CBS [nItem:,
+,,,,,,,,,,,,,,,999],
+UB16b-10,,,55,,,Se informado vRedBCIBS:,,,Obrig.,,,1311,,,Rejeição: Valor da Redução da Base de Cálculo do,
+,,,,,,"- vRedBCIBS maior que o valor da base de cálculo do IBS e CBS (tag: vBC, id: UB16)",,,,,,,,,IBS maior que a base de cálculo do IBS [nItem: 999],
+UB16c-10,,,55,,,Se informado vRedBCCBS:,,,Obrig.,,,1312,,,Rejeição: Valor da Redução da Base de Cálculo da,
+,,,,,,"- vRedBCCBS maior que o valor da base de cálculo do IBS e CBS (tag: vBC, id: UB16)",,,,,,,,,CBS maior que a base de cálculo da CBS [nItem: 999],
+UB18-10,,,55/65,,,Se informado grupo de IBS Estadual (gIBSUF):,,,Obrig.,,,1026,,,Rejeição: Alíquota do IBS da UF inválida [nItem: 999],
+,,,,,,-,Se ano da emissão menor que 2027,,,,,,,,,

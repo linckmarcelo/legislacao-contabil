@@ -1,0 +1,55 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+,,Observação 01: Consultar Tabela de Crédito Presumido do IBS e da CBS.,,,
+UB125-10,55,"Se informado Valor do Crédito Presumido do IBS (tag: gIBSCredPres/vCredPres) e
+cCredPres = “04-Aquisição de bens móveis de PF não contrib. para revenda (exemplo:
+veículos / brechó):
+- Valor do Crédito Presumido (tag: vCredPres) não pode ser superior a vProd",Obrig.,1107,"Rejeição: Valor do Crédito Presumido do IBS não
+pode ser superior a vProd [nItem: 999]"
+UB126-10,55,"Se informado Valor do Crédito Presumido em condição suspensiva (tag:
+gIBSCredPres/vCredPresCondSus):
+- Ano de emissão < 2033; ou
+- Código de classificação do crédito presumido (tag: gIBSCredPres/cCredPres) <> “04-
+Aquisição de bens móveis de PF não contrib. para revenda (exemplo: veículos /
+brechó)”
+Observação: Somente deverá ser informado a partir de 2033.",Obrig.,1056,"Rejeição: Valor do Crédito Presumido em condição
+suspensiva do IBS informado indevidamente [nItem:
+999]"
+UB127-10,55,"Se cCredPres (id: UB122) possui indicador que não permite o uso de crédito presumido
+para a CBS (ind_gCBSCredPres = 0):
+- Crédito presumido para a CBS informado indevidamente (grupo:
+IBSCBS/gCredPresOper/gCBSCredPres)
+Observação 01: Consultar Tabela de Crédito Presumido do IBS e da CBS.",Obrig.,1050,"Rejeição: Crédito Presumido para a CBS informado
+indevidamente [nItem: 999]"
+UB127-20,55,"Se cCredPres (id: UB122) possui indicador que exige o uso de crédito presumido para a
+CBS (ind_gCBSCredPres = 1):
+- Crédito presumido para a CBS não informado (grupo:
+IBSCBS/gCredPresOper/gCBSCredPres)
+Observação 01: Consultar Tabela de Crédito Presumido do IBS e da CBS.",Obrig.,1058,"Rejeição: Crédito Presumido para a CBS não
+informado [nItem: 999]"
+UB129-10,55,"Se informado Valor do Crédito Presumido da CBS (tag: gCBSCredPres/vCredPres) e
+cCredPres = “04-Aquisição de bens móveis de PF não contrib. para revenda (exemplo:
+veículos / brechó):
+- Valor do Crédito Presumido (tag: vCredPres) não pode ser superior a vProd",Obrig.,1124,"Rejeição: Valor do Crédito Presumido da CBS não
+pode ser superior a vProd [nItem: 999]"
+UB130-10,55,"Se informado Valor do Crédito Presumido em condição suspensiva (tag:
+gCBSCredPres/vCredPresCondSus):
+- Ano de emissão < 2027; ou
+- Código de classificação do crédito presumido (tag: gCBSCredPres/cCredPres) <> “04-
+Aquisição de bens móveis de PF não contrib. para revenda (veículos / brechó)”
+Observação: Somente deverá ser informado a partir de 2027.",Obrig.,1060,"Rejeição: Valor do Crédito Presumido da CBS
+informado indevidamente [nItem: 999]"
+UB131-10,65,"Se informado grupo do IBS da ZFM (grupo: gCredPresIBSZFM):
+- Modelo DFe = 65-NFCe",Obrig.,1138,"Rejeição: Não é permitido o uso de Crédito Presumido
+ZFM na NFC-e modelo 65 [nItem: 999]"
+UB131-20,55,"Se CST possui indicador que não permite o uso de crédito presumido para a ZFM
+(ind_gCredPresIBSZFM = 0):
+- Grupo gCredPresIBSZFM (id: UB131) informado indevidamente",Obrig.,1134,"Rejeição: CST do IBS/CBS informado não permite
+informação do grupo para apropriação de crédito
+presumido de IBS sobre o saldo devedor na ZFM
+[nItem: 999]"
+UB131-30,55,"Se CST possui indicador que obriga o uso de crédito presumido para a ZFM
+(ind_gCredPresIBSZFM = 1):
+- Não informado grupo gCredPresIBSZFM (id: UB131)",Obrig.,1135,"Rejeição: CST do IBS/CBS informado exige a
+informação do grupo para apropriação de crédito
+presumido de IBS sobre o saldo devedor na ZFM
+[nItem: 999]"

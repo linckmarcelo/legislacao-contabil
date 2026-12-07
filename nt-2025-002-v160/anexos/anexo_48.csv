@@ -1,0 +1,61 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+BB05-140,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Verificar duplicidade da NF-e referenciada (duplicidade de chave de acesso)",,Obrig.,1211,"Rejeição: DFe referenciado em operação com ente
+governamental em duplicidade [nOcor:nnn]"
+BB05-150,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Nota Fiscal referenciada com a mesma Chave de Acesso da Nota Fiscal atual",,Obrig.,1212,"Rejeição: DFe referenciado em operação com ente
+governamental com a mesma Chave de Acesso da
+Nota Fiscal atual [nOcor:nnn]"
+BB05-160,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Se Mês-Ano da Chave de Acesso superior a Abril/11:
+- Chave de Acesso referenciada com Tipo de Emissão Inválido (diferente de 1, 2, 3,
+4, 5, 6, 7, 9)",,Obrig.,1213,"Rejeição: DFe referenciado em operação com ente
+governamental com tipo de emissão inválido
+[nOcor:nnn]"
+BB05-170,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Acessar BD com Chave de Acesso referenciada:
+- Chave de acesso deve existir e não estar cancelada
+Exceção 1: NF-e referenciada pode não existir se UF da Chave Acesso diverge da Sefaz
+Autorizadora.
+Exceção 2: A NF-e referenciada pode não existir no caso de Emissão em Contingência
+(tpEmis = 2, 4 ou 5), desde que a Chave de Acesso da NF-e referenciada tenha o
+Ano-Mês de Emissão inferior a 1 mês da data atual ou desde que exista o EPEC.",,Obrig.,1214,"Rejeição: DFe referenciado em operação com ente
+governamental deve existir e não estar cancelada
+[nOcor:nnn]"
+,,,Autorizadora.,,,
+,,Exceção 2: A NF-e referenciada pode não existir no caso de Emissão em Contingência,,,,
+,,,"(tpEmis = 2, 4 ou 5), desde que a Chave de Acesso da NF-e referenciada tenha o",,,
+,,,Ano-Mês de Emissão inferior a 1 mês da data atual ou desde que exista o EPEC.,,,
+BB05-180,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- O emitente do DFe referenciado deve ter o mesmo CNPJ Base ou CPF do emitente
+deste documento fiscal
+Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de
+Acesso deve ser considerado o CNPJ Base ou CPF do Emitente.",,Obrig.,1215,"Rejeição: DFe referenciado em operação com ente
+governamental deve possuir o mesmo CNPJ base ou
+CPF do emitente do documento [nOcor:nnn]"
+BB05-190,55,"Se o tipo da operação com ente governamental for igual a 2-Recebimento do pagamento
+com fornecimento já realizado (tpOperGov=2):
+- Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- O DFe referenciado deve ser de operação com ente governamental e possuir tipo
+de operação igual a 1-Fornecimento com pagamento posterior (tpOperGov=1)",,Obrig.,1216,"Rejeição: DFe referenciado em operação com ente
+governamental deve ser de fornecimento com
+pagamento posterior [nOcor:nnn]"
+BB05-200,55,"Se o tipo da operação com ente governamental for igual a 3-Fornecimento com
+pagamento já realizado (tpOperGov=3):
+- Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):",,Obrig.,1217,"Rejeição: DFe referenciado em operação com ente
+governamental deve ser de recebimento do pagamento
+com fornecimento posterior [nOcor:nnn]"

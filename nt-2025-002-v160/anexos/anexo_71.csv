@@ -1,0 +1,56 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+UB65-10,55/65,"Se informado grupo de Redução de Alíquota da CBS (gCBS/gRed):
+- Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1):
+- Percentual de Redução de Alíquota (pRedAliq) não é válido para este cClassTrib
+(gIBSCBS/cClassTrib) difere do percentual de redução da CBS previsto na tabela
+para o cClassTrib do item
+- Se CST possui indicador que veda o uso de Redução de Alíquota (ind_gRed = 0):
+- Percentual de redução da alíquota em compra governamental (tag:
+gCompraGov/pRedutor) não informado ou gCBS/gRed/pRedAliq maior que zero
+Observação 1: Consultar Tabela de Indicadores de CST e a Tabela de cClassTrib do IBS
+e CBS.
+Observação 2: Para CST que exige redução (ind_gRed = 1), a alíquota deve respeitar o
+valor fixado na tabela de cClassTrib, independentemente de ser compra
+governamental.
+Observação 3: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0), porém o campo pRedAliq deve
+ser preenchido exclusivamente com 0 (zero).",,Obrig.,1063,"Rejeição: Percentual de redução de alíquota da CBS
+não é válido para este cClassTrib [nItem: 999]"
+,,"Observação 2: Para CST que exige redução (ind_gRed = 1), a alíquota deve respeitar o",,,,
+,,,"valor fixado na tabela de cClassTrib, independentemente de ser compra",,,
+,,,governamental.,,,
+,,"Observação 3: No caso de Compra Governamental (grupo gCompraGov informado), se",,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,
+,,,"indicador que veda o preenchimento (ind_gRed = 0), porém o campo pRedAliq deve",,,
+,,,ser preenchido exclusivamente com 0 (zero).,,,
+UB66-10,55/65,"Se informado grupo de Redução de Alíquota (gCBS/gRed):
+- Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de:
+- Se NÃO houver compra governamental (grupo gCompraGov não informado):
+pAliqEfet = pCBS × (1 - pRedAliq / 100).
+- Se houver compra governamental (grupo gCompraGov informado):
+pAliqEfet = pCBS × (1 - pRedAliq / 100) × (1 - gCompraGov/pRedutor / 100).
+Exemplo: Redução de 40% na alíquota:
+Alíquota vigente (A): 10%
+Redução na alíquota (R): 40%
+Redutor de compras governamentais (RG): 5%
+Alíquota Efetiva (E): E = A * (1 - R)*(1-RG)
+E = 10 * (1 - 0,4) *(1-0,05) = 5,7
+Observação: O cálculo da pAliqEfet deve considerar 4 casas decimais, com
+arredondamento na última casa decimal.",,Obrig.,1064,"Rejeição: Valor da Alíquota Efetiva da CBS calculado
+incorretamente [nItem: 999]"
+UB66a-10,55/65,"Se informado gCBS/gALCZFMCBS:
+- Inscrição do emitente na Suframa (tag: emit/ISUFEmit) não informada",,Obrig.,1190,"Rejeição: Inscrição do emitente na Suframa não
+informado"
+UB66a-20,55/65,"Se informado gCBS/gALCZFMCBS:
+- NCM do Produto (tag: prod/NCM) inicia por:
+a) 93 (armas e munições);
+b) 24 (fumos e derivados);
+c) 2203 a 2208 (bebidas alcoólicas);
+d) 8703 (automóveis de passageiros);
+e) 33, exceto 3303 a 3307 (produtos de perfumaria ou de toucador).
+- OU Emitente e destinatário não estão na mesma área incentivada (ou seja, emitente e
+destinatário não estão dentro da ZFM, ou emitente e destinatário não estão na mesma
+ALC), conforme relação abaixo:",,Obrig.,1191,"Rejeição: Grupo de operações em áreas incentivadas
+(ALC/ZFM) - CBS (alíquota zero) não permitido [nItem:
+999]"

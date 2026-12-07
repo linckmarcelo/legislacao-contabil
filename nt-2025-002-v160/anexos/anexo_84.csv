@@ -1,0 +1,47 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+,,"qCombPetro = qTrib × (1 - pBio / 100)
+qBioComb = qTrib × (1- pBio / 100) × (pBioObrig / 100) / (1 - pBioObrig / 100).
+- Se cProdANP diferente de Gasolina C e suas variações (cProdANP não consta na
+lista abaixo):
+vCBSMonoRet = qTrib × adRemCBS
+cProdANP Gasolina C = 320102001, 320102002, 320102003, 320102005, 320103001,
+320103002, 320103003, 320301001, 320301002.
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
+IBS e CBS conforme produto (adRemCBSCombPetro, adRemCBSBioComb,
+adRemCBS) (a ser publicada).
+Observação 3: Consultar Tabela de Código de Índice de Biocombustível do IBS e CBS
+conforme produto (pBioObrig).
+Observação 4: Implementação Futura.",,,
+UB99-10,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que exige o grupo de informações sobre mistura de
+EAC com gasolina A em percentual inferior ou superior ao obrigatório
+(ind_gpBioDiferenca = 1):
+- Não informado o grupo gpBioDiferenca da CBS Ad Rem (id: UB99, grupo:
+gCBSMonoAdRem/gpBioDiferenca)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1148,"Rejeição: Não informado o grupo de informações
+sobre mistura de EAC com gasolina A em percentual
+inferior ou superior ao obrigatório da CBS Monofásica
+Ad Rem [nItem: 999]"
+UB99-20,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que não permite o grupo de informações sobre mistura
+de EAC com gasolina A em percentual inferior ou superior ao obrigatório
+(ind_gpBioDiferenca = 0):
+- Informado indevidamente o grupo gpBioDiferenca da CBS Ad Rem (id: UB99,
+grupo: gCBSMonoAdRem/gpBioDiferenca)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1149,"Rejeição: Informado indevidamente o grupo de
+informações sobre mistura de EAC com gasolina A em
+percentual inferior ou superior ao obrigatório da CBS
+Monofásica Ad Rem [nItem: 999]"
+UB99a-10,55/65,"Se informado o grupo gpBioDiferenca da CBS Ad Rem (id: UB99, grupo:
+gCBSMonoAdRem/gpBioDiferenca):
+- qBCBioComb da CBS Ad Rem (id: UB99a) deve ser resultante de:
+- Se cClassTrib = 620004:
+qBCBioComb = qTrib × ( (pBio - pBioObrig) / 100) / (1 - pBioObrig / 100)
+- Se cClassTrib = 620005:
+qBCBioComb = qTrib × ( (pBioObrig - pBio) / 100) / (1 - pBioObrig / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar pBioObrig na tabela Índice de Mistura de Biocombustível
+usando o cProdANP (id: LA02) do item.",Obrig.,1256,"Rejeição: Quantidade de Biocombustível (EAC) a
+recolher ou a ressarcir da CBS Monofásica Ad Rem
+difere do calculado [nItem: 999]"

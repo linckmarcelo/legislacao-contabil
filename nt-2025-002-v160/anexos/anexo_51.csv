@@ -1,0 +1,15 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+E18-30,55,"Se Inscrição SUFRAMA do Destinatário informada (tag: dest/ISUF):
+- UF destinatário difere de AC-Acre, ou AM-Amazonas, ou RO-Rondônia, ou RR-
+Roraima, ou AP-Amapá (só para municípios 1600303-Macapá e 1600600-Santana)",Obrig.,251,"Rejeição: UF/Município destinatário não pertence a
+SUFRAMA"
+E22-10,55/65,Se informado grupo dest/gIdentificacaoAdicional:,Obrig.,1299,Rejeição: CPF adicional do Destinatário informado
+,,- Se Destinatário identificado pelo CPF (tag dest/CPF possui valor):,,,indevidamente
+,,- CPFAdicional do Destinatário (id: E22) informado indevidamente,,,
+E22-20,55/65,Se informado CPFAdicional do Destinatário (id: E22):,Obrig.,1300,Rejeição: CPF adicional do Destinatário inválido
+,,- CPFAdicional do Destinatário inválido,,,
+E23-10,55/65,Se informado grupo dest/gIdentificacaoAdicional:,Obrig.,1301,Rejeição: CNPJ adicional do Destinatário informado
+,,- Se Destinatário identificado pelo CNPJ (tag dest/CNPJ possui valor):,,,indevidamente
+,,- CNPJAdicional do Destinatário (id: E23) informado indevidamente,,,
+E23-20,55/65,Se informado CNPJAdicional do Destinatário (id: E23):,Obrig.,1302,Rejeição: CNPJ adicional do Destinatário inválido
+,,- CNPJAdicional do Destinatário inválido,,,

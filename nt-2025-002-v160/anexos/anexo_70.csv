@@ -1,0 +1,65 @@
+Campo,Modelo,Regra de Validação,col3,col4,Aplic.,Msg,Descrição Erro
+UB59-10,55/65,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):
+- Se CST possui indicador que exige o uso de diferimento (ind_gDif = 1):
+- Grupo de Diferimento não informado (grupo: gCBS/gDif)
+Observação: Consultar Tabela de Indicadores de CST do IBS e CBS.",,,Obrig.,1061,"Rejeição: CST do IBS/CBS informado obriga
+informação de diferimento da CBS [nItem: 999]"
+UB59-20,55/65,"Se CST possui indicador que não permite o uso de diferimento (ind_gDif = 0):
+- Grupo de Diferimento informado indevidamente (grupo: gCBS/gDif)
+Observação: Consultar Tabela de Indicadores de CST do IBS e CBS.",,,Obrig.,1090,"Rejeição: CST do IBS/CBS informado não permite
+informação de diferimento da CBS [nItem: 999]"
+UB61-10,55/65,"Se informado grupo do Diferimento (gCBS/gDif):
+- Valor do Diferimento (vDif) deverá ser resultante da Base de Cálculo x Percentual da
+CBS x Percentual do Diferimento:
+vDif = vBC x (pCBS / 100) x (pDif / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Em caso de preenchimento do grupo de redução (gCBS/gRed) a alíquota
+utilizada deverá ser a tag Alíquota Efetiva (gCBS/gRed/pAliqEfet) ao invés da pCBS.",,,Obrig.,1062,"Rejeição: Valor do Diferimento da CBS difere do
+calculado [nItem: 999]"
+UB62-10,65,"Se informado grupo de Devolução da CBS (gCBS/gDevTrib) na NFC-e:
+- Grupo de Devolução da CBS informado indevidamente",,,Obrig.,1187,"Rejeição: Grupo de Devolução da CBS informado
+indevidamente [nItem: 999]"
+UB62a-10,55,"Se informado grupo de Devolução da CBS (gCBS/gDevTrib):
+- Percentual de devolução da CBS (pDevTrib) não informado",,,Obrig.,1188,"Rejeição: Percentual de devolução da CBS não
+informado [nItem: 999]"
+UB63-10,55,"Se informado grupo de Devolução da CBS (gCBS/gDevTrib):
+- Valor da CBS devolvida (vDevTrib) deverá ser resultante da Base de Cálculo x
+Percentual da CBS x Percentual do tributo devolvido:
+vDevTrib = vBC x (pCBS / 100) x (pDevTrib / 100)
+Observação 1: Em caso de preenchimento do grupo de Redução de Alíquota
+(gCBS/gRed) a alíquota utilizada deverá ser a tag Alíquota Efetiva
+(gCBS/gRed/pAliqEfet) ao invés do pCBS.
+Observação 2: Aceitar uma tolerância de 0,01 a mais ou a menos.",,,Obrig.,1189,"Rejeição: Valor da CBS devolvida difere do calculado
+[nItem: 999]"
+UB64-10,55/65,"Se CST possui indicador que não permite o uso de redução de alíquota (ind_gRed = 0):
+- Grupo de Redução de Alíquota da CBS informado indevidamente (grupo: gCBS/gRed)
+Exceção: Percentual de redução da alíquota em compra governamental (tag:
+gCompraGov/pRedutor) informado e gCBS/gRed/pRedAliq igual a zero.
+Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
+Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0).",,,Obrig.,1028,"Rejeição: CST do IBS/CBS informado não permite
+informação de redução de alíquota da CBS [nItem:
+999]"
+,,Exceção: Percentual de redução da alíquota em compra governamental (tag:,,,,,
+,,,,,,,
+,,,gCompraGov/pRedutor) informado e gCBS/gRed/pRedAliq igual a zero.,,,,
+,,,,,,,
+,,Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).,,,,,
+,,Observação,,1,,,
+,,"Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,indicador que veda o preenchimento (ind_gRed = 0).,,,,
+UB64-20,55/65,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):
+- Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1), ou
+foi informado o grupo de compras governamentais (grupo: gCompraGov):
+- Grupo de Redução de Alíquota da CBS não informado (grupo: gCBS/gRed)
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
+Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0).",,,Obrig.,1079,"Rejeição: Não informado o grupo de redução de
+alíquota da CBS [nItem: 999]"
+,,"Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,indicador que veda o preenchimento (ind_gRed = 0).,,,,

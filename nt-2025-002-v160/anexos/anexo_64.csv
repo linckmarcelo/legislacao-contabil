@@ -1,0 +1,35 @@
+Campo,Modelo,Regra de Validação,col3,col4,Aplic.,Msg,Descrição Erro
+,,"Observação 2: Para CST que exige redução (ind_gRed = 1), a alíquota deve respeitar o
+valor fixado na tabela de cClassTrib, independentemente de ser compra
+governamental.
+Observação 3: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0), porém o campo pRedAliq deve
+ser preenchido exclusivamente com 0 (zero).",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,ser preenchido exclusivamente com 0 (zero).,,,,
+UB28-10,55/65,"Se informado grupo de Redução de Alíquota (gIBSUF/gRed):
+- Alíquota Efetiva (tag: pAliqEfet) deve ser o resultado de:
+- Se NÃO houver compra governamental (grupo gCompraGov não informado):
+pAliqEfet = pIBSUF × (1 - pRedAliq / 100).
+- Se houver compra governamental (grupo gCompraGov informado):
+pAliqEfet = pIBSUF × (1 - pRedAliq / 100) × (1 - gCompraGov/pRedutor / 100).
+Exemplo: Redução de 40% na alíquota:
+Alíquota vigente (A): 10%
+Redução na alíquota (R): 40%
+Redutor de compras governamentais (RG): 5%
+Alíquota Efetiva (E): E = A * (1 - R) * (1 - RG)
+E = 10 * (1 - 0,4) * (1 - 0,05) = 5,7
+Observação: O cálculo da pAliqEfet deve considerar 4 casas decimais, com
+arredondamento na última casa decimal.",,,Obrig.,1035,"Rejeição: Valor da Alíquota Efetiva do IBS da UF
+calculado incorretamente [nItem: 999]"
+UB35-10,55/65,"Se informado grupo IBS de competência das Unidades Federadas (gIBSUF):
+- Valor do IBS Estadual (vIBSUF) deverá ser resultante de:
+vIBSUF = ((gIBSCBS/vBC - vRedBCIBS) x (pIBSUF / 100)) - vDif - vDevTrib
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos
+Observação 2: Em caso de preenchimento do grupo de redução (gIBSUF/gRed) a
+alíquota utilizada deverá ser a tag Alíquota Efetiva (gIBSUF/gRed/pAliqEfet):
+vIBSUF = ((gIBSCBS/vBC - vRedBCIBS) x (pAliqEfet / 100)) - vDif – vDevTrib",,,Obrig.,1041,"Rejeição: Valor do IBS da UF difere do calculado
+[nItem: 999]"
+,,"Observação 3: Se não informado algum dos campos da fórmula, deverá ser considerado",,,,,
+,,,0 (zero).,,,,

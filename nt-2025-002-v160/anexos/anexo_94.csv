@@ -1,0 +1,34 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+VB01-05,55/65,"Se informado grupo gIBSCBS:
+- vItem não informado.
+Observação 1: Implementação Futura.
+Observação 1: Implementação em Homologação em 29/03/2027.
+Observação 2: Implementação em Produção em 26/04/2027.",Obrig.,1137,"Rejeição: Valor total do Item (vItem) não informado
+[nItem: 999]"
+,,Observação 1: Implementação Futura.,,,
+,,,,,
+,,Observação 1: Implementação em Homologação em 29/03/2027.,,,
+,,Observação 2: Implementação em Produção em 26/04/2027.,,,
+VB01-10,55/65,"Se vItem informado:
+Se não é operação de Faturamento Direto para veículos novos (tpOp = nulo ou tpOp <> 2,
+id:J02):
+- Valor total do Item (vItem) deve ser igual ao somatório:
+(+) vProd (contém vIBS, vCBS e vIS)
+(-) vDesc
+(-) vICMSDeson, se indDeduzDeson=1
+(+) vICMSST
+(+) vICMSMonoReten
+(+) vFCPST
+(+) vFrete
+(+) vSeg
+(+) vOutro
+(+) vII
+(+) vIPI
+(+) vIPIDevol
+(+) vServ
+(+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
+(+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT
+2020.005)
+[Regra alterada na NT 2026.008]
+Observação 1: Implementação Futura.",Obrig.,1105,"Rejeição: Valor total do Item (vItem) difere do
+somatório dos valores que o compõem [nItem: 999]"

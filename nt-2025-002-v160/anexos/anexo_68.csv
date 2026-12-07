@@ -1,0 +1,58 @@
+Campo,Modelo,Regra de Validação,col3,col4,col5,col6,col7,col8,col9,col10,col11,Aplic.,Msg,Descrição Erro
+,,"Condição 01: NCM do Produto (tag: prod/NCM) NÃO inicia por:
+a) 93 (armas e munições);
+b) 24 (fumos e derivados);
+c) 2203 a 2208 (bebidas alcoólicas);
+d) 8703 (automóveis de passageiros);
+e) 33, exceto 3303 a 3307 (produtos de perfumaria ou de toucador).
+Condição 02: Emitente e destinatário devem estar na mesma área incentivada (ou
+seja, emitente e destinatário dentro da ZFM, ou emitente e destinatário na mesma
+ALC), conforme relação abaixo:
+Município Emitente Município Destinatário
+ZFM 1301902-Itacoatiara (AM) 1301902-Itacoatiara (AM)
+1301902-Itacoatiara (AM) 1302603-Manaus (AM)
+1301902-Itacoatiara (AM) 1303569-Rio Preto da Eva (AM)
+1302603-Manaus (AM) 1301902-Itacoatiara (AM)
+1302603-Manaus (AM) 1302603-Manaus (AM)
+1302603-Manaus (AM) 1303569-Rio Preto da Eva (AM)
+1303569-Rio Preto da Eva (AM) 1301902-Itacoatiara (AM)
+1303569-Rio Preto da Eva (AM) 1302603-Manaus (AM)
+1303569-Rio Preto da Eva (AM) 1303569-Rio Preto da Eva (AM)
+ALC 1 1304062-Tabatinga (AM) 1304062-Tabatinga (AM)
+ALC 2 1100106-Guajará-Mirim (RO) 1100106-Guajará-Mirim (RO)
+ALC 3 1400100-Boa Vista (RR) 1400100-Boa Vista (RR)
+1400100-Boa Vista (RR) 1400159-Bonfim (RR)
+1400159-Bonfim (RR) 1400100-Boa Vista (RR)
+1400159-Bonfim (RR) 1400159-Bonfim (RR)
+ALC 4 1600303-Macapá (AP) 1600303-Macapá (AP)
+1600303-Macapá (AP) 1600600-Santana (AP)
+1600600-Santana (AP) 1600303-Macapá (AP)
+1600600-Santana (AP) 1600600-Santana (AP)
+ALC 5 1200104-Brasileia (AC) 1200104-Brasileia (AC)
+1200104-Brasileia (AC) 1200252-Epitaciolândia (AC)
+1200104-Brasileia (AC) 1200203-Cruzeiro do Sul (AC)
+1200252-Epitaciolândia (AC) 1200104-Brasileia (AC)",,,,,,,,,,,,
+,,,,,,,Município Emitente,,,Município Destinatário,,,,
+,,,ZFM,ZFM,,,1301902-Itacoatiara (AM),,,1301902-Itacoatiara (AM),,,,
+,,,,,,,1301902-Itacoatiara (AM),,,1302603-Manaus (AM),,,,
+,,,,,,,1301902-Itacoatiara (AM),,,1303569-Rio Preto da Eva (AM),,,,
+,,,,,,,1302603-Manaus (AM),,,1301902-Itacoatiara (AM),,,,
+,,,,,,,1302603-Manaus (AM),,,1302603-Manaus (AM),,,,
+,,,,,,,1302603-Manaus (AM),,,1303569-Rio Preto da Eva (AM),,,,
+,,,,,,,1303569-Rio Preto da Eva (AM),,,1301902-Itacoatiara (AM),,,,
+,,,,,,,1303569-Rio Preto da Eva (AM),,,1302603-Manaus (AM),,,,
+,,,,,,,1303569-Rio Preto da Eva (AM),,,1303569-Rio Preto da Eva (AM),,,,
+,,,,ALC 1,,,1304062-Tabatinga (AM),,,1304062-Tabatinga (AM),,,,
+,,,,ALC 2,,,1100106-Guajará-Mirim (RO),,,1100106-Guajará-Mirim (RO),,,,
+,,,ALC 3,ALC 3,,,1400100-Boa Vista (RR),,,1400100-Boa Vista (RR),,,,
+,,,,,,,1400100-Boa Vista (RR),,,1400159-Bonfim (RR),,,,
+,,,,,,,1400159-Bonfim (RR),,,1400100-Boa Vista (RR),,,,
+,,,,,,,1400159-Bonfim (RR),,,1400159-Bonfim (RR),,,,
+,,,ALC 4,,,,1600303-Macapá (AP),,,1600303-Macapá (AP),,,,
+,,,,,,,1600303-Macapá (AP),,,1600600-Santana (AP),,,,
+,,,,,,,1600600-Santana (AP),,,1600303-Macapá (AP),,,,
+,,,,,,,1600600-Santana (AP),,,1600600-Santana (AP),,,,
+,,,ALC 5,,,,1200104-Brasileia (AC),,,1200104-Brasileia (AC),,,,
+,,,,,,,1200104-Brasileia (AC),,,1200252-Epitaciolândia (AC),,,,
+,,,,,,,1200104-Brasileia (AC),,,1200203-Cruzeiro do Sul (AC),,,,
+,,,,,,,1200252-Epitaciolândia (AC),,,1200104-Brasileia (AC),,,,

@@ -1,0 +1,10 @@
+tpNFDebito,cClassTrib,col2,col3
+01=Transferência de créditos para Cooperativas;,800002,,
+02=Anulação de Crédito por Saídas Imunes/Isentas;,811001,,
+03=Débitos de notas fiscais não processadas na apuração;,811002,,
+04=Multa e juros;,Não limitar,,
+05=Transferência de crédito na sucessão;,800001,,
+06=Pagamento antecipado;,Não limitar,,
+07=Perda em estoque;,41003,"0, 410029",
+08=Desenquadramento do SN;,811003,,
+09=Retorno por recusa parcial na entrega,Não limitar,,

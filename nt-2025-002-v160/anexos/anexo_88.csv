@@ -1,0 +1,53 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+,,"- Se cProdANP igual a Gasolina C ou suas variações (cProdANP consta na lista
+abaixo):
+vCBSMonoRet = (qCombPetro × vRefCombPetro × (pAliqCBSCombPetro / 100)) +
+(qBioComb × vRefBioComb × (pAliqCBSBioComb / 100)), onde:
+qCombPetro = qTrib × (1 - pBio / 100)
+qBioComb = qTrib × (1 - pBio / 100) × (pBioObrig / 100) / (1 - pBioObrig / 100)).
+- Se cProdANP diferente de Gasolina C e suas variações (cProdANP não consta na
+lista abaixo):
+vCBSMonoRet = qTrib × (pAliqCBS / 100)
+cProdANP Gasolina C = 320102001, 320102002, 320102003, 320102005, 320103001,
+320103002, 320103003, 320301001, 320301002.
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
+IBS e CBS conforme produto (pAliqCBSCombPetro, pAliqCBSBioComb, pAliqCBS) (a
+ser publicada).
+Observação 3: Consultar Tabela de Código de Índice de Biocombustível do IBS e CBS
+conforme produto (pBioObrig).
+Observação 4: Consultar Tabela de Valores de Referência da Tributação Monofásica do
+IBS e CBS conforme produto (vRefCombPetro e vRefBioComb) (a ser publicada).
+Observação 5: Implementação Futura.",,,
+UB104-10,55/65,"Se informado o grupo gCBSMonoAdValorem (id: UB100):
+- Se cClassTrib possui indicador que exige o grupo de informações sobre mistura de
+EAC com gasolina A em percentual inferior ou superior ao obrigatório
+(ind_gpBioDiferenca = 1):
+- Não informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:
+gCBSMonoAdValorem/gpBioDiferenca)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1269,"Rejeição: Não informado o grupo de informações
+sobre mistura de EAC com gasolina A em percentual
+inferior ou superior ao obrigatório da CBS Monofásica
+Ad Valorem [nItem: 999]"
+UB104-20,55/65,"Se informado o grupo gCBSMonoAdValorem (id: UB100):
+- Se cClassTrib possui indicador que não permite o grupo de informações sobre mistura
+de EAC com gasolina A em percentual inferior ou superior ao obrigatório
+(ind_gpBioDiferenca = 0):
+- Informado indevidamente o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104,
+grupo: gCBSMonoAdValorem/gpBioDiferenca)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1270,"Rejeição: Informado indevidamente o grupo de
+informações sobre mistura de EAC com gasolina A em
+percentual inferior ou superior ao obrigatório da CBS
+Monofásica Ad Valorem [nItem: 999]"
+UB104a-10,55/65,"Se informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:
+gCBSMonoAdValorem/gpBioDiferenca):
+- qBCBioComb da CBS Ad Valorem (id: UB104a) deve ser resultante de:
+- Se cClassTrib = 620004:
+qBCBioComb = qTrib × ( (pBio - pBioObrig) / 100) / (1 - pBioObrig / 100)
+- Se cClassTrib = 620005:
+qBCBioComb = qTrib × ( (pBioObrig - pBio) / 100) / (1 - pBioObrig / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar pBioObrig na tabela Índice de Mistura de Biocombustível
+usando o cProdANP (id: LA02) do item.",Obrig.,1271,"Rejeição: Quantidade de Biocombustível (EAC) a
+recolher ou a ressarcir da CBS Monofásica Ad
+Valorem difere do calculado [nItem: 999]"

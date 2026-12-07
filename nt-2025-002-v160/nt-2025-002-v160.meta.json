@@ -1,0 +1,14 @@
+{
+  "tipo": "Nota Técnica NF-e",
+  "numero": "2025.002",
+  "ano": "2026",
+  "identificador": "NT NF-e 2025.002 v1.60",
+  "ementa": "Reforma Tributária do Consumo – Adequações NF-e / NFC-e. Nota Técnica 2025.002-RTC, versão 1.60, dezembro de 2026. Especifica campos, regras de validação, tabelas e layouts para a emissão de NF-e e NFC-e com destaque de IBS, CBS e IS na transição da Reforma Tributária do Consumo.",
+  "fonte_arquivo": "nt-2025-002-v160.pdf",
+  "sha256_16": "b69b3f471ca3c9b9",
+  "n_artigos": 0,
+  "n_artigos_vigentes": 0,
+  "n_redacoes_anteriores": 0,
+  "n_anexos_csv": 106,
+  "n_paginas": 97
+}

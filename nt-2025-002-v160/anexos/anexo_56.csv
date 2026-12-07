@@ -1,0 +1,47 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro,col6,col7
+UB13-10,55/65,"Se informada a tag CST do IBS/CBS (tag: IBSCBS/CST):
+- CST inexistente",Obrig.,1020,"Rejeição: CST do IBS/CBS informado inexistente
+[nItem: 999]",,
+UB13-20,55/65,Se CST do IBS/CBS (tag: IBSCBS/CST) informado possui indicador que não permite a,Obrig.,1021,Rejeição: Grupo gIBSCBS informado indevidamente,,
+,,informação do IBS/CBS (ind_gIBSCBS = 0):,,,[nItem: 999],,
+,,"- Grupo gIBSCBS informado indevidamente (id: UB15, grupo:",,,,,
+,,imposto/IBSCBS/gIBSCBS),,,,,
+,,Observação 1: Consultar Tabela de Indicadores de CST do IBS e da CBS.,,,,,
+UB13-30,55/65,"Se CST do IBS/CBS (tag: IBSCBS/CST) informado possui indicador que exige
+informação do IBS/CBS (ind_gIBSCBS = 1):
+- Grupo gIBSCBS não informado (id: UB15, grupo: imposto/IBSCBS/gIBSCBS)
+Exceção 1: A regra não se aplica caso:
+- Nota de Devolução de Mercadoria (tag: finNFe=4);
+- ou Nota de Crédito do tipo “03-Retorno por Recusa Total” (tag: tpNFCredito=03);
+- ou Nota de Crédito do tipo “06-Retorno por Recusa Parcial” (tag: tpNFCredito=06);
+- ou Nota de Débito do tipo “07-Perda em estoque” (tag: tpNFDebito=07);
+- ou Nota de Débito do tipo “09-Retorno por Recusa Parcial” (tag: tpNFDebito=09).
+Exceção 2: Esta RV não se aplica quando CRT=”1-Simples Nacional” e
+tpRegimeIBSCBS não informado.
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e da CBS.",Obrig.,1022,Rejeição: Grupo gIBSCBS não informado [nItem: 999],,
+UB13-39,55/65,Se CST do IBS/CBS (tag: IBSCBS/CST) informado possui indicador que não permite a,Obrig.,1151,Rejeição: Grupo gIBSCBSMono informado,,
+,,informação do IBS/CBS Monofásico (ind_gIBSCBSMono = 0):,,,indevidamente [nItem: 999],,
+,,"- Grupo gIBSCBSMono (id: UB84, grupo: imposto/IBSCBS/gIBSCBSMono) informado",,,,,
+,,indevidamente,,,,,
+,,Observação 1: Consultar Tabela de Indicadores de CST do IBS e da CBS.,,,,,
+UB13-40,55/65,"Se CST do IBS/CBS (tag: IBSCBS/CST) informado possui indicador que exige
+informação do IBS/CBS Monofásico (ind_gIBSCBSMono = 1):
+- Grupo gIBSCBSMono (id: UB84, grupo: imposto/IBSCBS/gIBSCBSMono) não
+informado
+Exceção: A regra não se aplica caso:
+- Nota de Devolução de Mercadoria (tag: finNFe=4);
+- ou Nota de Crédito do tipo “03-Retorno por Recusa Total” (tag: tpNFCredito=03);
+- ou Nota de Crédito do tipo “06-Retorno por Recusa Parcial” (tag: tpNFCredito=06);
+- ou Nota de Débito do tipo “07-Perda em estoque” (tag: tpNFDebito=07);
+- ou Nota de Débito do tipo “09-Retorno por Recusa Parcial” (tag: tpNFDebito=09).
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e da CBS.
+Observação 2: Implementação futura para produção.
+Observação 3: Implementação futura para homologação.",Obrig.,1116,"Rejeição: Grupo gIBSCBSMono não informado [nItem:
+999]",,
+UB13-44,55/65,Se CST do IBS/CBS (tag: IBSCBS/CST) possui indicador que não permite informação do,Obrig.,1131,Rejeição: Grupo de transferência de crédito,,
+,,grupo de Transferência de Crédito (ind_gTransfCred = 0):,,,incompatível com o CST [nItem: 999],,
+,,"- Grupo gTransfCred (id: UB106, grupo: imposto/IBSCBS/gTransfCred) informado",,,,,
+,,indevidamente,,,,,
+,,Observação 1: Consultar Tabela de Indicadores de CST do IBS e da CBS.,,,,,
+UB13-45,55/65,Se CST do IBS/CBS (tag: IBSCBS/CST) possui indicador que exige informação do grupo,Obrig.,1132,Rejeição: Grupo de transferência de crédito não,,
+,,de Transferência de Crédito (ind_gTransfCred = 1):,,,informado [nItem: 999],,

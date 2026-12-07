@@ -1,0 +1,55 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB96c-10,55/65,"Se informado o grupo gMonoPadrao da CBS Ad Rem (id: UB96, grupo:
+gCBSMonoAdRem/gMonoPadrao):
+- vCBSMono da CBS Ad Rem (id: UB96c, tag:
+gCBSMonoAdRem/gMonoPadrao/vCBSMono) deve ser resultante de:
+vCBSMono (id: UB96c) = qBCMono (id: UB96a) × adRemCBS (id: UB96b)
+Observação: Aceitar uma tolerância de 0,01 a mais ou a menos.",Obrig.,1249,"Rejeição: Valor da CBS Monofásica Padrão Ad Rem
+difere do calculado [nItem: 999]"
+UB97-10,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que exige Tributação Monofásica com Retenção
+(ind_gMonoReten = 1):
+- Não informado o grupo gMonoReten da CBS Ad Rem (id: UB97, grupo:
+gCBSMonoAdRem/gMonoReten)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1250,"Rejeição: Não informada a Tributação Monofásica de
+Combustível com Retenção da CBS Ad Rem [nItem:
+999]"
+UB97-20,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que não permite Tributação Monofásica de
+Combustível com Retenção (ind_gMonoReten = 0):
+- Informado indevidamente o grupo gMonoReten da CBS Ad Rem (id: UB97, grupo:
+gCBSMonoAdRem/gMonoReten)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1251,"Rejeição: Informada indevidamente a Tributação
+Monofásica de Combustível com Retenção da CBS Ad
+Rem [nItem: 999]"
+UB97c-10,55/65,"Se informado o grupo gMonoReten da CBS Ad Rem (id: UB97, grupo:
+gCBSMonoAdRem/gMonoReten)
+- vCBSMonoReten da CBS Ad Rem (id: UB97c, tag:
+gCBSMonoAdRem/gMonoReten/vCBSMonoReten) deve ser resultante de:
+vCBSMonoReten (id: UB97c) = qBCMonoReten (id: UB97a) × adRemCBSReten (id:
+UB97b)
+Observação: Aceitar uma tolerância de 0,01 a mais ou a menos.",Obrig.,1252,"Rejeição: Valor da CBS Monofásica Ad Rem com
+Retenção difere do calculado [nItem: 999]"
+UB98-10,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que exige Tributação Monofásica de Combustível
+cobrada anteriormente (ind_gMonoRet = 1):
+- Não informado o grupo gMonoRet da CBS Ad Rem (id: UB98, grupo:
+gCBSMonoAdRem/gMonoRet)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1253,"Rejeição: Não informada a Tributação Monofásica
+Retida Anteriormente da CBS Ad Rem [nItem: 999]"
+UB98-20,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que não permite Tributação Monofásica de
+Combustível cobrada anteriormente (ind_gMonoRet = 0):
+- Informado indevidamente o grupo gMonoRet da CBS Ad Rem (id: UB98, grupo:
+gCBSMonoAdRem/gMonoRet)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1254,"Rejeição: Informada indevidamente a Tributação
+Monofásica Retida Anteriormente da CBS Ad Rem
+[nItem: 999]"
+UB98a-10,,"Se informado o grupo gMonoRet da CBS Ad Rem (id: UB98, grupo:
+gCBSMonoAdRem/gMonoRet):
+- vCBSMonoRet da CBS Ad Rem (id: UB98a) deve ser resultante de:
+- Se cProdANP igual a Gasolina C ou suas variações (cProdANP consta na lista
+abaixo):
+vCBSMonoRet = (qCombPetro × adRemCBSCombPetro) + (qBioComb ×
+adRemCBSBioComb), onde:",Obrig.,1255,"Rejeição: Valor da CBS Monofásica Ad Rem retido
+anteriormente difere do calculado [nItem: 999]"

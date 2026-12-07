@@ -1,0 +1,36 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,Tam.,Observação,col10
+13,B09,dhEmi,Data e hora de emissão do Documento Fiscal,E,B01,D,1-1,,"Data e hora no formato UTC (Universal Coordinated Time):
+AAAA-MM-DDThh:mm:ssTZD
+Observação 1: Caso tpNFDebito=”06-Pagamento antecipado”, esta
+data corresponde à data do pagamento antecipado.
+Observação 2: Caso tpNFDebito=”04-Multa e juros” ou
+tpNFCredito=”01-Multa e juros”, esta data corresponde à data do
+pagamento da Multa e Juros.",
+,,,,,,,,,"Observação 1: Caso tpNFDebito=”06-Pagamento antecipado”, esta",
+,,,,,,,,,,data corresponde à data do pagamento antecipado.
+,,,,,,,,,Observação 2: Caso tpNFDebito=”04-Multa e juros” ou,
+,,,,,,,,,,"tpNFCredito=”01-Multa e juros”, esta data corresponde à data do"
+,,,,,,,,,,pagamento da Multa e Juros.
+...,...,...,...,...,...,...,...,...,...,
+14a,B10a,dPrevEntrega,"Data da previsão de entrega ou
+disponibilização do bem.",E,B01,D,0-1,10,"Formato: “AAAA-MM-DD”
+Observação: Não informar este campo para a NFC-e.",
+...,...,...,...,...,...,...,...,...,...,
+16,B12,cMunFG,"Código do Município de Ocorrência do Fato
+Gerador do ICMS",E,B01,N,1-1,7,"Informar o município de ocorrência do fato gerador do ICMS. Utilizar a
+Tabela de código de Município do IBGE",
+16a,B12a,cMunFGIBS,"Código do Município de consumo, fato
+gerador do IBS / CBS",E,B01,N,0-1,7,"Informar o município de ocorrência do fato gerador do IBS / CBS.
+Campo preenchido somente quando “indPres = 5 (Operação
+presencial, fora do estabelecimento)”, e não estiver preenchido o
+endereço do destinatário (grupo: E05) nem o local de entrega (grupo:
+G01).",
+29,B25,finNFe,Finalidade de emissão da NF-e,E,B01,N,1-1,1,"1=NF-e normal;
+2=NF-e complementar;
+3=NF-e de ajuste;
+4=Devolução de mercadoria.
+5=Nota de crédito;
+6=Nota de débito.",
+29.1,B25.1,tpNFDebito,Tipo de Nota de Débito,CE,B01,N,0-1,2,"01=Transferência de créditos para Cooperativas;
+02=Anulação de Crédito por Saídas Imunes/Isentas;
+03=Débitos de notas fiscais não processadas na apuração;",

@@ -1,0 +1,13 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,Tam.,Observação,col10,col11,col12
+262,P01,II,Grupo Imposto de Importação,CG,M01,,0-1,I,nformar apenas quando o item for sujeito ao II,,ou quando a,
+,,,,,,,,"o
+t",peração se tratar de internação da ZFM para o restante do,,,
+,,,,,,,,,erritório nacional.,,,
+263,P02,vBC,Valor BC do Imposto de Importação,E,P01,N,1-1,13v2,,,,
+264,P03,vDespAdu,Valor despesas aduaneiras,E,P01,N,1-1,13v2,,,,
+265,P04,vII,Valor Imposto de Importação,E,P01,N,1-1,"13v2
+r
+d",Quando a operação se tratar de internação da ZFM para o,,,
+,,,,,,,,,"estante do território nacional, preencher com o valor do impost",,,
+,,,,,,,,,e importação a recolher.,,,
+266,P05,vIOF,Valor Imposto sobre Operações Financeiras,E,P01,N,1-1,13v2,,,,

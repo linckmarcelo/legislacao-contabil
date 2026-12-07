@@ -1,0 +1,53 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+UB72d-10,55/65,"Se informado grupo da Tributação Regular (gIBSCBS/gTribRegular):
+- Valor do Tributo Regular da CBS (vTribRegCBS) deve ser resultante da Base de
+Cálculo x Alíquota Efetiva Regular da CBS:
+vTribRegCBS = gIBSCBS/vBC x (gTribRegular/pAliqEfetRegCBS / 100)
+Observação: Aceitar uma tolerância de 0,01 a mais ou a menos",,Obrig.,1068,"Rejeição: Valor do Tributo Regular da CBS difere do
+calculado [nItem: 999]"
+UB82a-10,55,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):",,Obrig.,1141,"Rejeição: Grupo de informações da composição do
+valor do IBS e da CBS em compras governamentais
+não informado [nItem: 999]"
+,,Exceção: A regra não se aplica para CST do IBS/CBS (tag: IBSCBS/CST) que possui,,,,
+,,,,,,
+,,,indicador que não permite a informação do IBS/CBS (ind_gIBSCBS = 0),,,
+,,,,,,
+UB82a-20,55,"Se grupo gTribCompraGov informado:
+- Soma dos valores de IBS e CBS do grupo gTribCompraGov (vTribIBSUF +
+vTribIBSMun + vTribCBS) difere do resultado de tag:gIBSUF/vIBSUF +
+tag:gIBSMun/vIBSMun + tag:gCBS/vCBS.
+Observação: Aceitar uma tolerância de 0,04 a mais ou a menos",,Obrig.,1142,"Rejeição: Soma dos valores de IBS e CBS em
+compras governamentais divergente [nItem: 999]"
+UB82a-30,55,"Se grupo compra governamental (grupo: gCompraGov) não informado:
+- Grupo de informações da composição do valor do IBS e da CBS em compras
+governamentais (ID:UB82a, grupo: gTribCompraGov) informado indevidamente",,Obrig.,1144,"Rejeição: Grupo de informações da composição do
+valor do IBS e da CBS em compras governamentais
+informado indevidamente [nItem: 999]"
+*** Tributação Monofásica: IBS Ad Rem,,,,,,
+UB85a-10,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) menor ou igual a 2028:
+- Informado indevidamente o grupo gIBSMonoAdRem (id: UB85a)",,Obrig.,1219,"Rejeição: Tributação Monofásica Ad Rem do IBS
+informada indevidamente [nItem: 999]
+Observação: Tributação Monofásica do IBS e CBS:
+Ano IBS CBS
+2026 AdValorem AdValorem
+2027 AdValorem AdRem
+2028 AdValorem AdRem
+2029 AdRem AdRem"
+UB85a-20,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) maior que 2028:
+- Se cClassTrib possui ind_gMonoPadrao=1 ou ind_gMonoReten=1 ou
+ind_gMonoRet=1 ou ind_gpBioDiferenca=1:
+- Não informado o grupo gIBSMonoAdRem (id: UB85a)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",,Obrig.,1220,"Rejeição: Não informada Tributação Monofásica Ad
+Rem do IBS [nItem: 999]
+Observação: Vide tabela acima."
+UB86-10,55/65,"Se informado o grupo gIBSMonoAdRem (id: UB85a):
+- Se cClassTrib possui indicador que exige Tributação Monofásica Padrão de
+Combustível (ind_gMonoPadrao = 1):
+- Não informado o grupo gMonoPadrao do IBS Ad Rem (id: UB86, grupo:
+gIBSMonoAdRem/gMonoPadrao)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",,Obrig.,1125,"Rejeição: Não informada a Tributação Monofásica
+Padrão de Combustível do IBS Ad Rem [nItem: 999]"

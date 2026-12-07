@@ -1,0 +1,36 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB01-10,55/65,"Não é permitido uso do Imposto Seletivo (grupo: imposto/IS) para este cClassTribIS.
+Nota: Implementação Futura.",Obrig.,1011,"Rejeição: Não é permitido uso do Imposto Seletivo
+para esta classificação da operação [nItem: 999]"
+UB01-20,55/65,"É exigido uso do Imposto Seletivo (grupo: imposto/IS) para este cClassTribIS.
+Nota: Implementação Futura.",Obrig.,1012,"Rejeição: É exigido o uso do Imposto Seletivo para
+esta classificação da operação [nItem: 999]"
+UB01-30,55/65,"É exigido uso do Imposto Seletivo (grupo: imposto/IS) para este NCM.
+Nota: Implementação Futura.",Obrig.,1013,"Rejeição: É exigido o uso do Imposto Seletivo para
+esta classificação da operação para este NCM [nItem:
+999]"
+UB02-10,55/65,"Se CST do Imposto Seletivo for informado, este deve existir na tabela de Código de
+Situação Tributária (tag: imposto/IS/CSTIS).
+Nota: Implementação Futura.",Obrig.,1014,"Rejeição: CST do Imposto Seletivo informado
+inexistente [nItem: 999]"
+UB03-10,55/65,"Se cClassTribIS for informado, este deve existir na tabela de Classificação Tributária do
+Imposto Seletivo (tag: imposto/IS/cClassTribIS)
+Nota: Implementação Futura.",Obrig.,1015,"Rejeição: Classificação Tributária do Imposto Seletivo
+informada inexistente [nItem: 999]"
+UB05-10,55/65,"-Valor da Base de cálculo do Imposto Seletivo (vBCIS) deve ser igual ao somatório de:
+(+) vProd
+(+) vServ
+(+) vFrete
+(+) vSeg
+(+) vOutro
+(+) vII
+(-) vDesc
+(-) vPIS
+(-) vCOFINS
+(-) vICMS
+(-) vICMSUFDest
+(-) vFCP
+(-) vFCPUFDest
+(-) vICMSMono",Obrig,1103,"Rejeição: Valor da Base de cálculo do Imposto
+Seletivo difere do somatório dos valores que a
+compõem [nItem: 999]"

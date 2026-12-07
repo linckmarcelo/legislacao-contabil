@@ -1075,11 +1075,9 @@
         "cooperativas",
         "zfm",
         "regime-automotivo",
-        "estoque-de-abertura",
-        "pendente-conversao"
+        "estoque-de-abertura"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado e publicado em 02/12/2026 (DOU Edicao Extra). Fonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm (noticia: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
+      "no_repo": true
     },
     {
       "codigo": "Resolução CGIBS 23/2026",
@@ -1105,11 +1103,9 @@
         "zfm",
         "regime-automotivo",
         "estoque-de-abertura",
-        "cgibs",
-        "pendente-conversao"
+        "cgibs"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 02/12/2026. Publicada no portal CGIBS e no DOU na mesma data em conjunto com o Decreto 13.194/2026. Fonte: https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf (noticia: https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
+      "no_repo": true
     },
     {
       "codigo": "Ato Técnico Conjunto RFB/CGIBS 13/2026",
@@ -1202,7 +1198,7 @@
         "tributario-federal"
       ],
       "data": "2026-12-04",
-      "pasta_repo": "nt-nfe-2025-002-v1-60",
+      "pasta_repo": "nt-2025-002-v160",
       "situacao": "vigente",
       "tags": [
         "nf-e",
@@ -1216,8 +1212,7 @@
         "split-payment",
         "v1.60"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial da NT (Portal Nacional da NF-e — https://dfe-portal.svrs.rs.gov.br/NFE/Documentos, arquivo NT_2025.002_v1.60_RTC_NF-e_IBS_CBS_IS.pdf) para rodar converter.py. Divulgada pela RFB em 04/12/2026 em antecipação ao Ato Técnico Conjunto RFB/SUFIS/CGIBS/DE nº 14/2026. Fontes: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria e https://www.idealsoftwares.com.br/idealnews/noticia.php?id=35084 . Detectada automaticamente em 2026-12-07 pela rotina 'Watch reforma tributária — pendências repo'."
+      "no_repo": true
     }
   ]
 }

@@ -1,0 +1,56 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB89a-10,55/65,"Se informado o grupo gpBioDiferenca do IBS Ad Rem (id: UB89, grupo:
+gIBSMonoAdRem/gpBioDiferenca):
+- qBCBioComb do IBS Ad Rem (id: UB89a) deve ser resultante de:
+- Se cClassTrib = 620004:
+qBCBioComb = qTrib × ( (pBio - pBioObrig) / 100) / (1 - pBioObrig / 100)
+- Se cClassTrib = 620005:
+qBCBioComb = qTrib × ( (pBioObrig - pBio) / 100) / (1 - pBioObrig / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar pBioObrig na tabela Índice de Mistura de Biocombustível
+usando o cProdANP (id: LA02) do item.",Obrig.,1226,"Rejeição: Quantidade de Biocombustível (EAC) a
+recolher ou a ressarcir do IBS Monofásico Ad Rem
+difere do calculado [nItem: 999]"
+UB89b-10,55/65,"Se informado o grupo gpBioDiferenca do IBS Ad Rem (id: UB89, grupo:
+gIBSMonoAdRem/gpBioDiferenca):
+- vIBSDiferenca do IBS Ad Rem (id: UB89b) deve ser resultante de:
+vIBSDiferenca = qBCBioComb (id: UB89a) × adRemIBSBioComb
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
+IBS e CBS conforme produto (a ser publicada).",Obrig.,1227,"Rejeição: Valor do IBS Monofásico Ad Rem
+correspondente a diferença em relação ao
+pBioObrigatorio difere do calculado [nItem: 999]"
+*** Tributação Monofásica: IBS Ad Valorem,,,,,
+UB90-10,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) maior que 2028:
+- Informado indevidamente o grupo gIBSMonoAdValorem (id: UB90)",Obrig.,1228,"Rejeição: Tributação Monofásica Ad Valorem do IBS
+informada indevidamente [nItem: 999]
+Observação: Tributação Monofásica do IBS e CBS:
+Ano IBS CBS
+2026 AdValorem AdValorem
+2027 AdValorem AdRem
+2028 AdValorem AdRem
+2029 AdRem AdRem"
+UB90-20,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) menor ou igual a 2028:
+- Se cClassTrib possui ind_gMonoPadrao=1 ou ind_gMonoReten=1 ou
+ind_gMonoRet=1 ou ind_gpBioDiferenca=1:
+- Não informado o grupo gIBSMonoAdValorem (id: UB90)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1229,"Rejeição: Não informada Tributação Monofásica Ad
+Valorem do IBS [nItem: 999]
+Observação: Vide tabela acima."
+UB91-10,55/65,"Se informado o grupo gIBSMonoAdValorem (id: UB90):
+- Se cClassTrib possui indicador que exige Tributação Monofásica Padrão de
+Combustível (ind_gMonoPadrao = 1):
+- Não informado o grupo gMonoPadrao do IBS Ad Valorem (id: UB91, grupo:
+gIBSMonoAdValorem/gMonoPadrao)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1230,"Rejeição: Não informada a Tributação Monofásica
+Padrão de Combustível do IBS Ad Valorem [nItem:
+999]"
+UB91-20,55/65,"Se informado o grupo gIBSMonoAdValorem (id: UB90):
+- Se cClassTrib possui indicador que não permite Tributação Monofásica Padrão de
+Combustível (ind_gMonoPadrao = 0):",Obrig.,1231,"Rejeição: Informada indevidamente a Tributação
+Monofásica Padrão de Combustível do IBS Ad
+Valorem [nItem: 999]"

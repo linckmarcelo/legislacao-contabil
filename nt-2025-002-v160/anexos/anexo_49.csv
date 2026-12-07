@@ -1,0 +1,35 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+C17-30,55/65,"Se IE informada com “ISENTO"" e tpEmis <> 3-NFF:
+- Se Modelo = 65 ou Série difere da faixa 890-919 (NT 2018.001)",Obrig.,554,"Rejeição: IE do Emitente informada como ISENTO
+indevidamente"
+C22-10,55/65,"Se Inscrição do emitente na SUFRAMA (emit/ISUFEmit) informada:
+- Município do Emitente (tag: emit/cMun) diferente de:
+ZFM: 1302603-Manaus, 1303569-Rio Preto da Eva, 1301902-Itacoatiara
+ALC: 1304062-Tabatinga (AM), 1600303-Macapá (AP), 1600600-Santana (AP),
+1100106-Guajará-Mirim (RO), 1400100-Boa Vista (RR), 1400159-Bonfim (RR),
+1200104-Brasileia (AC), 1200252-Epitaciolândia (AC), 1200203-Cruzeiro do Sul (AC)",Obrig.,1185,"Rejeição: Município do Emitente não pertence à área
+incentivada - CBS"
+C22-20,55/65,"Se Inscrição do emitente na SUFRAMA (emit/ISUFEmit) informada:
+- Inscrição com dígito verificador inválido",Obrig.,1186,"Rejeição: Inscrição do emitente na Suframa com dígito
+verificador inválido"
+C24-10,55/65,Se informado grupo emit/gIdentificacaoAdicional:,Obrig.,1291,Rejeição: CPF adicional do Emitente informado
+,,- Se Emitente identificado pelo CPF (tag emit/CPF possui valor):,,,indevidamente
+,,- CPFAdicional do Emitente (id: C24) informado indevidamente,,,
+C24-20,55/65,Se informado CPFAdicional do Emitente (id: C24):,Obrig.,1292,Rejeição: CPF adicional do Emitente inválido
+,,- CPFAdicional do Emitente inválido,,,
+C25-10,55/65,Se informado grupo emit/gIdentificacaoAdicional:,Obrig.,1293,Rejeição: CNPJ adicional do Emitente informado
+,,- Se Emitente identificado pelo CNPJ (tag emit/CNPJ possui valor):,,,indevidamente
+,,- CNPJAdicional do Emitente (id: C25) informado indevidamente,,,
+C25-20,55/65,Se informado CNPJAdicional do Emitente (id: C25):,Obrig.,1294,Rejeição: CNPJ adicional do Emitente inválido
+,,- CNPJAdicional do Emitente inválido,,,
+C26-10,65,Se informado o grupo de informações de Contranota de Produtor Rural (grupo:,Obrig.,1295,Rejeição: Não é permitido o uso do Grupo de
+,,gContranotaPR):,,,informações de Contranota de Produtor Rural na NFC-e
+,,- Modelo DFe = 65-NFCe,,,modelo 65
+C26-20,55,Se Tipo de operação diferente de entrada (tag: tpNF <> 0) ou Finalidade de emissão,Obrig.,1296,Rejeição: Grupo de informações de Contranota de
+,,diferente de normal (tag: finNFe <> 1):,,,Produtor Rural informado indevidamente
+,,- Grupo gContranotaPR informado indevidamente,,,
+C27-10,55,Se informado o grupo de informações de Contranota de Produtor Rural (grupo:,Obrig.,1297,Rejeição: Indicador do tipo de operação da contranota
+,,gContranotaPR):,,,de produtor rural exige Nota Fiscal referenciada de
+,,"- Se cIndOpCN igual a 1, 2 ou 3:",,,saída
+,,- Não informada ao menos uma NF-e referenciada (tag: NFref/refNFe) de saída (tag:,,,
+,,tpNF=1),,,

@@ -1,0 +1,45 @@
+Campo,Modelo,Regra de Validação,col3,col4,col5,col6,col7,col8,col9,col10,col11,Aplic.,Msg,Descrição Erro
+,,ou NF-e de Crédito do tipo 1-Multa e Juros (tag: tpNFCredito=1),,,,,,,,,,,,
+,,ou NF-e de Crédito do tipo 3-Retorno (tag: tpNFCredito=3),,,,,,,,,,,,
+,,ou NF-e de Crédito do tipo 4-Redução de Valores (tag: tpNFCredito=4):,,,,,,,,,,,,
+,,- Não informado NF referenciada (tag: NFref),,,,,,,,,,,,
+B25-40,55,Se NF-e Complementar (tag: finNFe=2),,,,,,,,,,Obrig.,255,Rejeição: NF-e possui mais de uma NF referenciada
+,,ou NF-e de Devolução (tag: finNFe=4),,,,,,,,,,,,
+,,ou NF-e de Crédito do tipo 1-Multa e Juros (tag: tpNFCredito=1),,,,,,,,,,,,
+,,ou NF-e de Crédito do tipo 3-Retorno (tag: tpNFCredito=3),,,,,,,,,,,,
+,,ou NF-e de Crédito do tipo 4-Redução de Valores (tag: tpNFCredito=4):,,,,,,,,,,,,
+,,- NF referenciada com mais de uma ocorrência (tag: NFref),,,,,,,,,,,,
+B25-50,55,Se finNFe=”2-NF-e complementar”,,,,,,,,,,Obrig.,269,Rejeição: CNPJ/CPF Emitente da NF-e difere do
+,,ou tpNFCredito=”3-Retorno por recusa na entrega”,,,,,,,,,,,,CNPJ/CPF da NF Referenciada
+,,ou tpNFCredito=”4-Redução de Valores”:,,,,,,,,,,,,
+,,- CNPJ/CPF emitente da NF Referenciada difere do CNPJ/CPF emitente desta NF-e,,,,,,,,,,,,
+,,(NT 2018.001),,,,,,,,,,,,
+B25-60,55,Se NF-e complementar,,(tag: finNFe=2),,,,,,,,Obrig.,678,Rejeição: NF referenciada com UF diferente desta NF-e
+,,ou NF-e de Crédito do tipo 3-Retorno (tag: tpNFCredito=3),,,,,,,,,,,,
+,,ou NF-e de Crédito do tipo 4-Redução de Valores (tag: tpNFCredito=4):,,,,,,,,,,,,
+,,- UF da NF-e referenciada diferente da UF do emitente (NT 2013/003),,,,,,,,,,,,
+B25-65,55,Se NF-e de Crédito do tipo 2-Apropriação de Crédito Presumido de IBS sobre o saldo,,,,,,,,,,Obrig.,1027,Rejeição: NF referenciada informada indevidamente
+,,devedor na ZFM (tag: tpNFCredito=2):,,,,,,,,,,,,
+,,- Informado NF referenciada (tag: NFref),,,,,,,,,,,,
+B25-80,55,Se finalidade da NF-e igual a crédito ou débito (tag: finNFe=5 ou 6) ou tpOperGov=2-,,,,,,,,,,Obrig.,1001,Rejeição: NF-e com finalidade de débito ou crédito
+,,Recebimento do pagamento:,,,,,,,,,,,,somente para IBS/CBS
+,,"- Informado ICMS (tag: ICMS), ISSQN (tag: ISSQN), IPI (tag: IPI), II (tag: II), PIS (tag:",,,,,,,,,,,,
+,,"PIS), PIS ST (tag: PISST), COFINS (tag: COFINS), COFINS ST (tag: COFINSST),",,,,,,,,,,,,
+,,ICMS UF Destino (tag: ICMSUFDest) ou Imposto Devolvido (tag: impostoDevol).,,,,,,,,,,,,
+,,Exceção 1: a regra acima não se aplica para:,,,,,,,,,,,,
+,,- tpNFCredito=03-Retorno por Recusa Total na Entrega ou Por Não Localização do,,,,,,,,,,,,
+,,Destinatário na Tentativa de Entrega;,,,,,,,,,,,,
+,,- tpNFCredito=04-Redução de valores;,,,,,,,,,,,,
+,,- tpNFCredito=06-Retorno por recusa parcial na entrega;,,,,,,,,,,,,
+,,- tpNFDebito=07-Perda em estoque;,,,,,,,,,,,,
+,,,- tpNFDebito=09-Retorno por recusa parcial na entrega.,,,,,,,,,,,
+,,"Exceção 2: tpNFDebito=”06-Pagamento Antecipado” permite a informação do PIS,",,,,,,,,,,,,
+,,"PISST, COFINS e COFINSST em NF-e com data de emissão em 2026.",,,,,,,,,,,,
+,,Exceção 3: tpNFDebito=”06-Pagamento Antecipado” permite a informação do IPI.,,,,,,,,,,,,
+,,Exceção 4: tpNFDebito=”06-Pagamento Antecipado” permite a informação do grupo,,,,,,,,,,,,
+,,ICMS/ICMSPrevistoPagtoAntecip (id: NB01). (NT 2026.008),,,,,,,,,,,,
+B25-90,55/65,Se finalidade da NF-e diferente de crédito e débito (tag: finNFe <> 5 e 6):,,,,,,,,,,Obrig.,1002,Rejeição: NF-e sem informação de ICMS / ISSQN
+,,- Não informado ICMS (tag: ICMS) e não informado ISSQN (tag: ISSQN).,,,,,,,,,,,,
+,,Exceção: A regra acima não se aplica caso tpOperGov=2-Recebimento do pagamento.,,,,,,,,,,,,
+B25-100,55,Se NF-e de crédito (tag: finNFe = 5-NFe de Crédito):,,,,,,,,,,Obrig.,1003,Rejeição: NF-e de crédito faz referência a documento
+,,- NF-e referenciada (tag: NFref/,,,refNFe,,,) com modelo <> 55.,,,,,,fiscal diferente de NF-e modelo 55

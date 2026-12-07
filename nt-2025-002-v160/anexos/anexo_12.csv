@@ -1,0 +1,14 @@
+#,Campo,Ele,Pai,Tipo,Ocor.,Tam.,Descrição/Observação
+Os campos a seguir são obrigatórios no caso de homologação da inutilização cStat=102.,,,,,,,
+Os campos de dhRecbto e nProt não serão preenchidos em caso de erro,,,,,,,
+DR10,ano,E,DR03,N,0-1,2,Ano de inutilização da numeração
+DR11,CNPJ,E,DR03,C,0-1,14,CNPJ do emitente
+DR12,mod,E,DR03,N,0-1,2,Modelo da NF-e
+DR13,serie,E,DR03,N,0-1,1-3,Série da NF-e
+DR14,nNFIni,E,DR03,N,0-1,1-9,Número da NF-e inicial a ser inutilizada
+DR15,nNFFin,E,DR03,N,0-1,1-9,Número da NF-e final a ser inutilizada
+DR16,dhRecbto,E,DR03,D,1-1,-,"Preenchido com a data e hora do processamento (informado também no caso de rejeição).
+Formato: “AAAA-MM-DDThh:mm:ssTZD” (UTC - Universal Coordinated Time)."
+DR17,nProt,E,DR03,N,0-1,"15, 17",Número do Protocolo de Inutilização (vide item 5.8).
+DR18,Signature,G,DR01,xml,0-1,-,Assinatura XML do grupo identificado pelo atributo “Id”. A decisão de assinar a mensagem fica a critério da UF
+,,,,,,,interessada.

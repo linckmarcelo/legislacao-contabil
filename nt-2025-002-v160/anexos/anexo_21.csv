@@ -1,0 +1,29 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,Tam.,Observação,col10,col11
+104.11,I05k,tpCredPresIBSZFM,"Classificação para subapuração do IBS na
+ZFM",E,I01,N,0-1,1,"Classificação conforme percentuais definidos no art. 450, § 1º, da
+LC 214/25 para o cálculo do crédito presumido:
+0 - Sem Crédito Presumido
+1 - Bens de consumo final (55%)
+2 - Bens de capital (75%)
+3 - Bens intermediários (90,25%)
+4 - Bens de informática e outros definidos em legislação (100%)",,
+...,...,...,...,...,...,...,...,...,...,,
+106,I07,nDPI,Número do DPI - Demonstrativo de,E,I01,N,0-1,15,Preencher com número do Demonstrativo de Produto Internado,,
+,,,Produto Internado,,,,,,para fins de controle de internação de mercadorias da ZFM para o,,
+,,,,,,,,,restante do território nacional.,,
+,,,,,,,,,"Formato: AAAANNNNNNNNNND, onde:",,
+,,,,,,,,,• AAAA = Ano de criação do demonstrativo;,,
+,,,,,,,,,• NNNNNNNNNN = Número Sequencial;,,
+,,,,,,,,,• D = Dígito Verificador.,,
+...,...,...,...,...,...,...,...,...,...,,
+116c,I17c,indBemMovelUsado,"Indicador de fornecimento de bem móvel
+usado",E,I01,N,0-1,1,1 - Aquisição ou revenda de Bem Móvel Usado: somente para,,
+,,,,,,,,,,aquisição ou fornecimento de bem móvel usado adquirido de,
+,,,,,,,,,,pessoa física que não seja contribuinte ou que seja inscrita,
+,,,,,,,,,,"como MEI, nos termos do art. 171 da LC 214/25.",
+,,,,,,,,,"2 - Venda de Bens de Capital Usados: máquinas, veículos e",,
+,,,,,,,,,,"equipamentos usados adquiridos, nos termos do art. 406 da LC",
+,,,,,,,,,,214/25.,
+,,,,,,,,,"3 - Revenda de Bens de Capital: máquinas, veículos e",,
+,,,,,,,,,,"equipamentos usados adquiridos, nos termos do art. 407 da LC",
+,,,,,,,,,,214/25.,

@@ -1,0 +1,5 @@
+Grupo VD. Grupo de notas de antecipação de pagamento,col1,col2,col3,col4,col5
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+VD01-10,65,Se informado o grupo de NF-e de Antecipação de Pagamento (tag: gPagAntecipado):,Obrig.,1146,Rejeição: Nota Fiscal de Antecipação de Pagamento
+,,- Modelo DFe = 65-NFCe,,,referenciada indevidamente [nItem: 999]
+,,,,,

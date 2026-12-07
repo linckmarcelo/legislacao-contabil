@@ -1,0 +1,65 @@
+Campo,Modelo,Regra de Validação,col3,col4,Aplic.,Msg,Descrição Erro
+UB22-10,55/65,"Se CST possui indicador que não permite o uso de diferimento (ind_gDif = 0):
+- Grupo de Diferimento informado indevidamente (grupo: gIBSUF/gDif)
+Observação: Consultar Tabela de Indicadores de CST do IBS e CBS.",,,Obrig.,1029,"Rejeição: CST do IBS/CBS informado não permite
+informação de diferimento Estadual [nItem: 999]"
+UB22-20,55/65,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):
+- Se CST possui indicador que exige o uso de diferimento (ind_gDif = 1):
+- Grupo de Diferimento não informado (grupo: gIBSUF/gDif)
+Observação: Consultar Tabela de Indicadores de CST do IBS e CBS.",,,Obrig.,1030,"Rejeição: CST do IBS/CBS informado obriga
+informação de diferimento Estadual [nItem: 999]"
+UB23-10,55/65,"Se informado grupo do Diferimento (gIBSUF/gDif):
+- Valor do Diferimento (vDif) deverá ser resultante da Base de Cálculo x Percentual do
+IBS da UF x Percentual do Diferimento:
+vDif = vBC x (pIBSUF / 100) x (pDif / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos
+Observação 2: Em caso de preenchimento do grupo de redução (gIBSUF/gRed) a
+alíquota utilizada deverá ser a tag Alíquota Efetiva (gIBSUF/gRed/pAliqEfet) ao invés
+do pIBSUF.",,,Obrig.,1031,"Rejeição: Valor do Diferimento da UF difere do
+calculado [nItem: 999]"
+UB24-10,55/65,"Se informado grupo de Devolução do IBS da UF (gIBSUF/gDevTrib):
+- Grupo de Devolução do IBS da UF informado indevidamente",,,Obrig.,1111,"Rejeição: Grupo de Devolução do IBS da UF
+informado indevidamente [nItem: 999]"
+UB26-10,55/65,"Se CST possui indicador que não permite o uso de Redução de Alíquota (ind_gRed = 0):
+- Grupo de Redução de Alíquota informado indevidamente (grupo: gIBSUF/gRed)
+Exceção: Percentual de redução da alíquota em compra governamental (tag:
+gCompraGov/pRedutor) informado e gIBSUF/gRed/pRedAliq igual a zero.
+Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
+Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0).",,,Obrig.,1032,"Rejeição: CST do IBS/CBS informado não permite
+informação de redução de alíquota Estadual [nItem:
+999]"
+,,Exceção: Percentual de redução da alíquota em compra governamental (tag:,,,,,
+,,,,,,,
+,,,gCompraGov/pRedutor) informado e gIBSUF/gRed/pRedAliq igual a zero.,,,,
+,,,,,,,
+,,Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).,,,,,
+,,Observação,,1,,,
+,,"Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,indicador que veda o preenchimento (ind_gRed = 0).,,,,
+UB26-20,55/65,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):
+- Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1), ou
+foi informado o grupo de compras governamentais (tag: gCompraGov):
+- Grupo de Redução de Alíquota Estadual não informado (grupo: gIBSUF/gRed)
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
+Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0).",,,Obrig.,1033,"Rejeição: Não informado o grupo de redução de
+alíquota Estadual [nItem: 999]"
+,,"Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,indicador que veda o preenchimento (ind_gRed = 0).,,,,
+UB27-10,55/65,"Se informado grupo de Redução de Alíquota do IBS da UF (gIBSUF/gRed):
+- Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1):
+- Percentual de Redução de Alíquota (pRedAliq) não é válido para este cClassTrib
+(gIBSCBS/cClassTrib) difere do percentual de redução do IBS Estadual previsto
+na tabela para o cClassTrib do item
+- Se CST possui indicador que veda o uso de Redução de Alíquota (ind_gRed = 0):
+- Percentual de redução da alíquota em compra governamental (tag:
+gCompraGov/pRedutor) não informado ou gIBSUF/gRed/pRedAliq maior que zero
+Observação 1: Consultar Tabela de Indicadores de CST e a Tabela de cClassTrib do IBS
+e CBS.",,,Obrig.,1034,"Rejeição: Percentual de redução de alíquota da UF
+não é válido para este cClassTrib [nItem: 999]"

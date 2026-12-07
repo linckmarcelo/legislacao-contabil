@@ -1,0 +1,19 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+VD01-20,55,Se informado o grupo de NF-e de Antecipação de Pagamento no Item (tag:,Obrig.,1338,Rejeição: Informada Nota Fiscal de Antecipação de
+,,"gPagAntecipado, id: VD01):",,,Pagamento no item e no cabeçalho [nItem: 999]
+,,- Grupo de notas de antecipação de pagamento do cabeçalho (id: BC01) informado,,,
+,,indevidamente.,,,
+VD03-05,55,Se informado o grupo de NF-e de Antecipação de Pagamento (tag: gPagAntecipado):,Obrig.,1339,Rejeição: Informado mais de uma vez uma mesma
+,,- Informado mais de uma vez uma mesma chave de acesso,,,chave de acesso de Antecipação de Pagamento [nItem:
+,,(tag: gPagAntecipado/gRefNFe/refNFe),,,999]
+VD03-10,55,Se informado o grupo de NF-e de Antecipação de Pagamento (tag: gPagAntecipado):,Obrig.,1340,Rejeição: Nota Fiscal de Antecipação de Pagamento
+,,- Para cada ocorrência do grupo gRefNFe:,,,com Chave de Acesso inválida [nItem: 999]
+,,"- Chave de acesso referenciada (id: VD03, tag: refNFe) inválida (UF, Ano/Mês,",,,
+,,"CNPJ/CPF, DV, ...)",,,
+VD03-20,55,Se informado o grupo de NF-e de Antecipação de Pagamento (tag: gPagAntecipado):,Obrig.,1341,Rejeição: Chave de Acesso da Nota Fiscal de
+,,- Para cada ocorrência do grupo gRefNFe:,,,Antecipação de Pagamento com modelo diferente de
+,,"- Chave de acesso referenciada (id: VD03, tag: refNFe) com modelo diferente de 55",,,55 [nItem: 999]
+VD03-30,55,Se informado o grupo de NF-e de Antecipação de Pagamento (tag: gPagAntecipado):,Obrig.,1342,Rejeição: Referenciada Nota Fiscal de antecipação de
+,,- Para cada ocorrência do grupo gRefNFe:,,,pagamento com a mesma Chave de Acesso da Nota
+,,"- Chave de acesso referenciada (id: VD03, tag: refNFe) igual a Chave de Acesso da",,,Fiscal atual [nItem: 999]
+,,Nota Fiscal atual,,,

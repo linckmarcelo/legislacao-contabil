@@ -1,0 +1,12 @@
+#,Campo,Ele,Pai,Tipo,Ocor.,Tam.,Descrição/Observação
+DR01,retInutNFe,Raiz,-,-,-,-,TAG raiz da Resposta
+DR02,versao,A,DR01,N,1-1,1-2v2,Versão do leiaute
+DR03,infInut,G,DR01,-,1-1,-,Dados da resposta - TAG a ser assinada
+DR04,Id,ID,DR03,C,0-1,17,"Identificador da TAG a ser assinada, somente precisa ser informado se a UF assinar a resposta. Em caso de assina-
+tura da resposta pela SEFAZ preencher o campo com o Nro do Protocolo, precedido com o literal “ID”."
+DR05,tpAmb,E,DR03,N,1-1,1,Identificação do Ambiente: 1 – Produção/2 – Homologação
+DR06,verAplic,E,DR03,C,1-1,1-20,Versão do Aplicativo que processou o pedido de inutilização.
+,,,,,,,A versão deve ser iniciada com a sigla da UF nos casos de WS próprio ou a sigla SVAN ou SVRS nos demais casos.
+DR07,cStat,E,DR03,N,1-1,3-4,Código do status da resposta (vide item 5.2).
+DR08,xMotivo,E,DR03,C,1-1,1-255,Descrição literal do status da resposta.
+DR09,cUF,E,DR03,N,1-1,2,Código da UF que atendeu a solicitação

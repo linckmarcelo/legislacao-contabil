@@ -1,0 +1,42 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,col8,col9,Tam.,Observação
+355.1,W31,ISTot,Grupo total do imposto seletivo,G,W01,-,0-1,,,-,O grupo de valores totais da NF-e deve ser informado com o
+,,,,,,,,,,,somatório do campo correspondente dos itens.
+,,,,,,,,,,,
+,,,,,,,,,,,"O IS é “por fora”, portanto seu valor deve ser adicionado ao"
+,,,,,,,,,,,valor total da NF.
+355.3,W33,vIS,Total do imposto seletivo,E,W31,N,1-1,,,13v2,
+355.4,W34,IBSCBSTot,Totais da NF-e com IBS e CBS,G,W01,-,0-1,,,-,O grupo de valores totais da NF-e deve ser informado com o
+,,,,,,,,,,,somatório do campo correspondente dos itens.
+,,,,,,,,,,,
+,,,,,,,,,,,"O IBS e a CBS são “por fora”, por isso seus valores devem"
+,,,,,,,,,,,ser adicionados ao valor total da NF.
+355.5,W35,vBCIBSCBS,Valor total da BC do IBS e da CBS,E,W34,N,,0,-1,13v2,
+355.6,W36,gIBS,Grupo total do IBS,G,W34,-,0-1,,,-,
+355.7,W37,gIBSUF,Grupo total do IBS da UF,G,W36,-,1-1,,,-,
+355.8,W38,vDif,Valor total do diferimento,E,W37,N,1-1,,,13v2,
+355.9,W39,vDevTrib,Valor total de devolução de tributos,E,W37,N,1-1,,,13v2,
+355.11,W41,vIBSUF,Valor total do IBS da UF,E,W37,N,1-1,,,13v2,
+355.12,W42,gIBSMun,Grupo total do IBS do Município,G,W36,-,1-1,,,-,
+355.13,W43,vDif,Valor total do diferimento,E,W42,N,1-1,,,13v2,
+355.14,W44,vDevTrib,Valor total de devolução de tributos,E,W42,N,1-1,,,13v2,
+355.16,W46,vIBSMun,Valor total do IBS do Município,E,W42,N,1-1,,,13v2,
+,,-x-,,,,,,,,,
+355.17,W47,vIBS,Valor total do IBS,E,W36,N,1-1,,,13v2,
+355.18,W48,vCredPres,Valor total do crédito presumido,E,W36,N,1-1,,,13v2,
+355.19,W49,vCredPresCondSus,"Valor total do crédito presumido em condição
+suspensiva.",E,W36,N,1-1,,,13v2,
+355.20,W50,gCBS,Grupo total da CBS,G,W34,-,0-1,,,-,
+355.23,W53,vDif,Valor total do diferimento,E,W50,N,1-1,,,13v2,
+355.24,W54,vDevTrib,Valor total de devolução de tributos,E,W50,N,1-1,,,13v2,
+355.26,W56,vCBS,Valor total da CBS,E,W50,N,1-1,,,13v2,
+355.26a,W56a,vCredPres,Valor total do crédito presumido,E,W50,N,1-1,,,13v2,
+355.26b,W56b,vCredPresCondSus,"Valor total do crédito presumido em condição
+suspensiva.",E,W50,N,1-1,,,13v2,
+355.27,W57,gMono,Grupo total da Monofasia,G,W34,-,0-1,,,-,
+355.28,W58,vIBSMono,Total do IBS monofásico,E,W57,N,1-1,,,13v2,
+355.29,W59,vCBSMono,Total da CBS monofásica,E,W57,N,1-1,,,13v2,
+355.29a,W59a,vIBSMonoReten,Total do IBS monofásico sujeito à retenção,E,W57,N,1-1,,,13v2,
+355.29b,W59b,vCBSMonoReten,Total da CBS monofásica sujeita à retenção,E,W57,N,1-1,,,13v2,
+355.29c,W59c,vIBSMonoRet,Total do IBS monofásico retido anteriormente,E,W57,N,1-1,,,13v2,
+355.29d,W59d,vCBSMonoRet,Total da CBS monofásica retida anteriormente,E,W57,N,1-1,,,13v2,
+355.29e,W59e,gEstornoCred,Grupo total do Estorno de Crédito,G,W34,-,0-1,,,-,

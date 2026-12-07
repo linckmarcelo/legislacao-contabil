@@ -1,0 +1,50 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+,,"(-) vISSQN
+Exceção 1: Não subtrair o valor do PIS por Substituição Tributária (PIST/vPIS) quando
+compor o valor total da NF-e (se indSomaPISST=1);
+Exceção 2: Não subtrair o valor do COFINS por Substituição Tributária
+(COFINSST/vCOFINS) quando compor o valor total da NF-e (se
+indSomaCOFINSST=1).
+Nota: Implementação Futura.",,,
+UB06-10,55/65,"Se CSTIS informado exigir grupo do Imposto Seletivo e exigir a alíquota (tag: pIS)
+diferente de Zero, mas informada alíquota (tag: pIS) do imposto seletivo igual a zero. (tag:
+imposto/IS/pIS).
+Nota: Implementação Futura.",Obrig.,1016,"Rejeição: CST do Imposto Seletivo obriga informação
+de alíquota de Imposto Seletivo [nItem: 999]"
+UB07-10,55-65,"Se CSTIS informado exigir grupo do Imposto Seletivo e exigir a alíquota específica (tag:
+imposto/IS/pISEspec) diferente de Zero e NCM do item for 2401, 2402, 2403, 2404, 2203,
+2204, 2205, 2206, 2208.
+Nota: Implementação Futura.",Obrig.,1017,"Rejeição: Obrigatório informação de alíquota
+específica de Imposto Seletivo [nItem: 999]"
+UB08-10,55/65,"Se CSTIS informado exigir grupo do Imposto Seletivo (grupo: imposto/IS) e unidade
+tributável (tag: imposto/IS/uTrib) e quantidade tributável (tag: imposto/IS/qTrib) não
+informadas ou iguais a zero.
+Nota: Implementação Futura.",Obrig.,1018,"Rejeição: Unidade tributável (uTrib) e Quantidade
+tributável (qTrib) do imposto seletivo não informados
+[nItem: 999]"
+UB11-10,55/65,"Se informado imposto seletivo (tag: imposto/IS):
+Valor do IS (vIS) = BC (tag: vBCIS) * (Alq (tag: pIS) / 100)
+Observação 1: Se informada alíquota específica (tag: IS/pISEspec):
+Valor do IS (vIS) = BC (tag: vBCIS) * (Alq (tag: pIS) / 100) + qtd (tag: IS/qTrib) * (Alq
+(tag: IS/pISEspec) / 100)
+Observação 2: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Nota: Implementação Futura.",Obrig.,1019,"Rejeição: Valor do Imposto Seletivo difere do
+calculado [nItem: 999]"
+UB12-05,55/65,Se finNFe=”3-NF-e de ajuste”:,Obrig.,1307,Rejeição: Grupo IBSCBS informado indevidamente
+,,- Grupo de imposto IBS e CBS (grupo: det/imposto/IBSCBS) informado indevidamente,,,[nItem: 999]
+,,Observação: implementação futura para produção.,,,
+UB12-10,55/65,"Não informado grupo de imposto IBS e CBS (grupo: det/imposto/IBSCBS)
+Exceção 1: Não se aplica à NFe de devolução de mercadorias (tag: finNFe = 4) ou NFe
+complementar (tag: finNFe = 2) que referencia NFe com data de emissão anterior a
+2027.
+Nota: No caso de NF-e de Devolução de mercadorias (tag: finNFe = 4), a chave de
+acesso pode estar referenciada no cabeçalho (grupo: NFref, id: BA01) ou no item
+(grupo: DFeReferenciado, id: VC01).
+Exceção 2: Não se aplica caso informado campo cProdANP (id: LA02) e produto está
+presente na Tabela de Combustíveis Sujeitos à Tributação Monofásica (coluna
+cProdANP).
+Observação 1: implementação em homologação para NFe com data de emissão maior
+ou igual a 01/07/2026 e emitente com CRT 3=Regime Normal.
+Observação 2: implementação futura para produção.
+Observação 3: Tabela de Combustíveis Sujeitos à Tributação Monofásica publicada na
+aba “Documentos”, opção “Diversos” do Portal Nacional da Nota Fiscal Eletrônica.",Obrig.,1115,Rejeição: Grupo IBSCBS não informado [nItem: 999]

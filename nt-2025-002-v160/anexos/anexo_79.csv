@@ -1,0 +1,50 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+,,"- Informado indevidamente o grupo gMonoPadrao do IBS Ad Valorem (id: UB91,
+grupo: gIBSMonoAdValorem/gMonoPadrao)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",,,
+UB91c-10,55/65,"Se informado o grupo gMonoPadrao do IBS Ad Valorem (id: UB91, grupo:
+gIBSMonoAdValorem/gMonoPadrao):
+- vIBSMonoUF do IBS Ad Valorem (id: UB91c, tag:
+gIBSMonoAdValorem/gMonoPadrao/vIBSMonoUF) deve ser resultante de:
+vIBSMonoUF (id: UB91c) = vBCMono (id: UB91a) × (pAliqMonoUF (id: UB91b) / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.",Obrig.,1232,"Rejeição: Valor do IBS Monofásico Padrão Ad
+Valorem Estadual difere do calculado [nItem: 999]"
+UB91e-10,55/65,"Se informado o grupo gMonoPadrao do IBS Ad Valorem (id: UB91, grupo:
+gIBSMonoAdValorem/gMonoPadrao):
+- vIBSMonoMun do IBS Ad Valorem (id: UB91e, tag:
+gIBSMonoAdValorem/gMonoPadrao/vIBSMonoMun) deve ser resultante de:
+vIBSMonoMun (id: UB91e) = vBCMono (id: UB91a) × (pAliqMonoMun (id: UB91d) /
+100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.",Obrig.,1233,"Rejeição: Valor do IBS Monofásico Padrão Ad
+Valorem Municipal difere do calculado [nItem: 999]"
+UB91f-10,55/65,"Se informado o grupo gMonoPadrao do IBS Ad Valorem (id: UB91, grupo:
+gIBSMonoAdValorem/gMonoPadrao):
+- vIBSMono do IBS Ad Valorem (id: UB91f, tag:
+gIBSMonoAdValorem/gMonoPadrao/vIBSMono) deve ser resultante de:
+vIBSMono (id: UB91f) = vIBSMonoUF (id: UB91c) + vIBSMonoMun (id: UB91e)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.",Obrig.,1234,"Rejeição: Valor do IBS Monofásico Padrão Ad
+Valorem difere do calculado [nItem: 999]"
+UB92-10,55/65,"Se informado o grupo gIBSMonoAdValorem (id: UB90):
+- Se cClassTrib possui indicador que exige Tributação Monofásica com Retenção
+(ind_gMonoReten = 1):
+- Não informado o grupo gMonoReten do IBS Ad Valorem (id: UB92, grupo:
+gIBSMonoAdValorem/gMonoReten)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1235,"Rejeição: Não informada a Tributação Monofásica de
+Combustível com Retenção do IBS Ad Valorem
+[nItem: 999]"
+UB92-20,55/65,"Se informado o grupo gIBSMonoAdValorem (id: UB90):
+- Se cClassTrib possui indicador que não permite Tributação Monofásica de
+Combustível com Retenção (ind_gMonoReten = 0):
+- Informado indevidamente o grupo gMonoReten do IBS Ad Valorem (id: UB92, grupo:
+gIBSMonoAdValorem/gMonoReten)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1236,"Rejeição: Informada indevidamente a Tributação
+Monofásica de Combustível com Retenção do IBS Ad
+Valorem [nItem: 999]"
+UB92c-10,55/65,"Se informado o grupo gMonoReten do IBS Ad Valorem (id: UB92, grupo:
+gIBSMonoAdValorem/gMonoReten)
+- vIBSMonoReten do IBS Ad Valorem (id: UB92c, tag:
+gIBSMonoAdValorem/gMonoReten/vIBSMonoReten) deve ser resultante de:
+vIBSMonoReten (id: UB92c) = vBCMonoReten (id: UB92a) × (pAliqMonoReten (id:
+UB92b) / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.",Obrig.,1237,"Rejeição: Valor do IBS Monofásico Ad Valorem com
+Retenção difere do calculado [nItem: 999]"

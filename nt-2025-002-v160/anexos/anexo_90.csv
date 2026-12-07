@@ -1,0 +1,49 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB112-30,55,"Se informado grupo “gAjusteCompet” (id: UB112):
+- Valor do IBS (gAjusteCompet/vIBS, id: UB114) ou Valor da CBS (gAjusteCompet/vCBS,
+id: UB115) deve ser maior que zero.",Obrig.,1171,"Rejeição: Valor do IBS ou da CBS deve ser maior que
+zero no ajuste de competência [nItem: 999]"
+UB116-10,55/65,"Se cClassTrib possui indicador que veda o preenchimento do grupo de informações do
+estorno de crédito (ind_gEstornoCred = 0):
+- Grupo “gEstornoCred” (id: UB116) informado indevidamente
+Exceção: Esta RV não se aplica no caso de tpNFDebito=07-Perda em estoque.
+Observação: Consultar tabela de cClassTrib.",Obrig.,1172,"Rejeição: Grupo de Estorno de Crédito informado
+indevidamente [nItem: 999]"
+UB116-20,55,"Se cClassTrib possui indicador que obriga o preenchimento do grupo de informações do
+estorno de crédito (ind_gEstornoCred = 1), ou tpNFDebito=07-Perda em estoque:
+- Não informado grupo “gEstornoCred” (id: UB116)
+Observação: Consultar tabela de cClassTrib.",Obrig.,1173,"Rejeição: Grupo de Estorno de Crédito não informado
+[nItem: 999]"
+UB116-30,55,"Se informado grupo “gEstornoCred” (id: UB116):
+- Valor do IBS (gEstornoCred /vIBS, id: UB117) ou Valor da CBS (gEstornoCred/vCBS,
+id: UB118) deve ser maior que zero.
+Exceção: Esta RV não se aplica no caso de tpNFDebito=07-Perda em estoque.",Obrig.,1174,"Rejeição: Valor do IBS ou da CBS deve ser maior que
+zero no estorno de crédito [nItem: 999]"
+UB116-40,55,Se não informado grupo “gEstornoCred” (id: UB116):,Obrig.,1317,Rejeição: Nota de Perda em Estoque sem informação
+,,- Se tpNFDebito=”07-Perda em estoque”:,,,de estorno de crédito e sem informação de ICMS
+,,- Grupo ICMS não informado (tag: ICMS),,,[nItem: 999]
+UB118a-10,55,Se informado grupo “gEstornoCred” (id: UB116):,Obrig.,1318,Rejeição: Data da perda não informada [nItem: 999]
+,,"- Se tpNFDebito = 07-Perda em estoque (Perecimento, Perda, Furto, Roubo):",,,
+,,"- Não informado a data de perda (id: UB118a, tag: dPerda)",,,
+UB118a-20,55,Se informado grupo “gEstornoCred” (id: UB116):,Obrig.,1319,Rejeição: Data da perda informada indevidamente
+,,"- Se tpNFDebito <> 07-Perda em estoque (Perecimento, Perda, Furto, Roubo):",,,[nItem: 999]
+,,"- Data da perda (id: UB118a, tag: dPerda) informada indevidamente",,,
+UB118a-30,55,Se informado grupo “gEstornoCred” (id: UB116):,Obrig.,1320,Rejeição: Data da perda menor que a data permitida
+,,"- Se informada a data da perda (id: UB118a, tag: dPerda):",,,[nItem: 999]
+,,"- Data da perda (id: UB118a, tag: dPerda) menor que 2027-01-01",,,
+UB118a-40,55,Se informado grupo “gEstornoCred” (id: UB116):,Obrig.,1321,Rejeição: Data da perda maior que a data atual [nItem:
+,,"- Se informada a data da perda (id: UB118a, tag: dPerda):",,,999]
+,,"- Data da perda (id: UB118a, tag: dPerda) maior que a data atual",,,
+UB120-10,65,"Se informado grupo de Crédito Presumido da Operação (tag: IBSCBS/gCredPresOper):
+- Modelo DFe = 65-NFCe",Obrig.,1049,"Rejeição: Não é permitido o uso de Crédito Presumido
+na NFC-e modelo 65 [nItem: 999]"
+UB120-20,55,"Se cClassTrib possui indicador que não permite o uso de crédito presumido na operação
+(ind_gCredPresOper = 0):
+- Crédito presumido na operação informado indevidamente (grupo:
+IBSCBS/gCredPresOper)
+Exceção: Essa regra não se aplica no fornecimento de bem móvel usado (tag:
+indBemMovelUsado=1).
+Observação 01: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+Observação 02: O valor ""1"" do indicador ind_gCredPresOper significa que o contribuinte
+pode utilizar o crédito presumido, sem obrigatoriedade (permite, mas não exige).",Obrig.,1175,"Rejeição: Grupo de Crédito Presumido na Operação
+informado indevidamente [nItem: 999]"

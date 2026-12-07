@@ -1,0 +1,17 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,Tam.,Observação
+29.z1,BB01,gCompraGov,Grupo de Compra Governamental,G,B01,-,0-1,,
+29.z2,BB02,tpEnteGov,Tipo de ente governamental,E,BB01,N,1-1,1,"Para administração pública direta e suas autarquias e fundações:
+1=União
+2=Estado
+3=Distrito Federal
+4=Município
+5=Consórcio Público
+6=Comitê Gestor do IBS"
+29.z3,BB03,pRedutor,"Percentual de redução da alíquota em
+compra governamental",E,BB01,N,1-1,3v2-4,Conforme o art. 472/370 da LC 214/2025.
+29.z4,BB04,tpOperGov,Tipo de operação com o ente governamental,E,BB01,N,1-1,1,"1=Fornecimento com pagamento posterior;
+2=Recebimento do pagamento com fornecimento já realizado;
+3=Fornecimento com pagamento já realizado;
+4=Recebimento do pagamento com fornecimento posterior;"
+29.z5,BB05,refDFeAnt,"Chave de acesso do documento fiscal
+anterior",E,BB01,C,0-99,44,

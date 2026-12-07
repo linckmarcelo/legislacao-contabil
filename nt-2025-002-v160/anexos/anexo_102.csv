@@ -1,0 +1,59 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+W48-10,55/65,"O total do Crédito Presumido do IBS deverá ser a soma do campo vCredPres do IBS
+informados nos itens",Obrig.,1086,"Rejeição: Total de Crédito Presumido do IBS UF difere
+da soma dos itens"
+W53-10,55/65,"O total do Diferimento da CBS deverá ser a soma do campo vDif da CBS informados nos
+itens",Obrig.,1088,"Rejeição: Total de Diferimento da CBS difere da soma
+dos itens"
+W54-10,55/65,"O total devolvido da CBS deverá ser a soma do campo vDevTrib da CBS informados nos
+itens",Obrig.,1089,"Rejeição: Total Devolvido da CBS difere da soma dos
+itens"
+W56-10,55/65,O total da CBS deverá ser a soma do campo vCBS informados nos itens,Obrig.,1091,Rejeição: Total de CBS difere da soma dos itens
+W56a-10,55/65,"O total do Crédito Presumido da CBS deverá ser a soma do campo vCredPres da CBS
+informados nos itens",Obrig.,1087,"Rejeição: Total de Crédito Presumido da CBS difere da
+soma dos itens"
+W58-10,55/65,"O total do IBS monofásico deverá ser a soma dos campos vIBSMono informados nos
+itens",Obrig.,1092,"Rejeição: Total do IBS monofásico difere da soma dos
+itens"
+W59-10,55/65,"O total da CBS monofásica deverá ser a soma dos campos vCBSMono informados nos
+itens",Obrig.,1093,"Rejeição: Total da CBS monofásica difere da soma dos
+itens"
+W59a-10,55/65,"O total do IBS monofásico sujeito à retenção deverá ser a soma dos campos
+vIBSMonoReten informados nos itens",Obrig.,1120,"Rejeição: Total do IBS monofásico sujeito a retenção
+difere da soma dos itens"
+W59b-10,55/65,"O total da CBS monofásica sujeita à retenção deverá ser a soma dos campos
+vCBSMonoReten informados nos itens",Obrig.,1121,"Rejeição: Total da CBS monofásica sujeita a retenção
+difere da soma dos itens"
+W59c-10,55/65,"O total do IBS monofásico retido anteriormente deverá ser a soma dos campos
+vIBSMonoRet informados nos itens",Obrig.,1122,"Rejeição: Total do IBS monofásico retido anteriormente
+difere da soma dos itens"
+W59d-10,55/65,"O total da CBS monofásica retida anteriormente deverá ser a soma dos campos
+vCBSMonoRet informados nos itens",Obrig.,1123,"Rejeição: Total da CBS monofásica retida
+anteriormente difere da soma dos itens"
+W59f-10,55/65,"O total do IBS estornado deverá ser a soma dos campos “gEstornoCred/vIBS” informados
+nos itens",Obrig.,1176,"Rejeição: Total do IBS estornado difere da soma dos
+itens"
+W59g-10,55/65,"O total da CBS estornada deverá ser a soma dos campos “gEstornoCred/vCBS”
+informados nos itens",Obrig.,1177,"Rejeição: Total da CBS estornada difere da soma dos
+itens"
+W60-05,55/65,"Se informado grupo IBSCBSTot:
+- vNFTot não informado.
+Observação: Implementação futura.
+Observação 1: Implementação em Homologação em 29/03/2027.
+Observação 2: Implementação em Produção em 26/04/2027.",Obrig.,1004,"Rejeição: Valor total da NF-e com IBS / CBS / IS
+(vNFTot) não informado"
+,,Observação: Implementação futura.,,,
+,,,,,
+,,Observação 1: Implementação em Homologação em 29/03/2027.,,,
+,,Observação 2: Implementação em Produção em 26/04/2027.,,,
+W60-10,55/65,"Se vNFTot informado:
+- O total geral do DFe (tag: vNFTot) deverá ser a soma do total dos itens (vItem, tag
+VB01).
+Observação: Implementação futura.
+Observação 1: Implementação em Homologação em 29/03/2027.
+Observação 2: Implementação em Produção em 26/04/2027.",Obrig.,1094,"Rejeição: Total da NFe difere da soma do total dos
+itens da Nota"
+,,Observação: Implementação futura.,,,
+,,,,,
+,,Observação 1: Implementação em Homologação em 29/03/2027.,,,
+,,Observação 2: Implementação em Produção em 26/04/2027.,,,

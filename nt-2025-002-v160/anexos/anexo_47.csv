@@ -1,0 +1,56 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+BB05-40,55,"Se o tipo da operação com ente governamental for igual a 3-Fornecimento com
+pagamento já realizado (tpOperGov=3):
+- Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) não informada",Obrig.,1198,"Rejeição: Não referenciado DFe anterior em operação
+com ente governamental na operação de fornecimento
+com pagamento já realizado"
+BB05-50,55,"Se o tipo da operação com ente governamental for igual a 4-Recebimento do pagamento
+com fornecimento posterior (tpOperGov=4):
+- Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) informada indevidamente",Obrig.,1199,"Rejeição: Referenciado indevidamente DFe anterior em
+operação com ente governamental na operação de
+recebimento do pagamento com fornecimento posterior"
+BB05-60,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Chave de acesso com tamanho diferente de 44 caracteres",Obrig.,1203,"Rejeição: DFe referenciado em operação com ente
+governamental com tamanho inválido [nOcor:nnn]"
+BB05-70,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Dígito Verificador da Chave de Acesso inválido",Obrig.,1204,"Rejeição: DFe referenciado em operação com ente
+governamental com Dígito Verificador inválido
+[nOcor:nnn]"
+BB05-80,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Chave de Acesso referenciada com UF inválida",Obrig.,1205,"Rejeição: DFe referenciado em operação com ente
+governamental com UF inválida [nOcor:nnn]"
+BB05-90,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Chave de Acesso referenciada com Ano Emissão < 06 ou > que o Ano corrente",Obrig.,1206,"Rejeição: DFe referenciado em operação com ente
+governamental com Ano inválido [nOcor:nnn]"
+BB05-100,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Chave de Acesso referenciada com Mês Emissão < 01 ou > 12",Obrig.,1207,"Rejeição: DFe referenciado em operação com ente
+governamental com Mês inválido [nOcor:nnn]"
+BB05-110,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Série = [0-909] e CNPJ zerado ou dígito inválido, ou
+- Série = [910-969] e CPF zerado ou dígito inválido
+Observação: Caso tpEmis = 3-NFF, considerar o 5º dígito do número da nota (nNF) para
+determinar se CNPJ/CPF na Chave de Acesso:
+CNPJ: 5º dígito do nNF = “1”, CPF: 5º dígito do nNF = “2”",Obrig.,1208,"Rejeição: DFe referenciado em operação com ente
+governamental com CNPJ/CPF inválido [nOcor:nnn]"
+BB05-120,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Modelo da NF-e referenciada diferente de 55",Obrig.,1209,"Rejeição: DFe referenciado em operação com ente
+governamental com Modelo inválido [nOcor:nnn]"
+BB05-130,55,"Se informado chave de acesso do documento fiscal anterior no grupo de compras
+governamentais (gCompraGov/refDFeAnt):
+- Para cada chave de acesso referenciada (refDFeAnt):
+- Chave de Acesso referenciada com Número zerado",Obrig.,1210,"Rejeição: DFe referenciado em operação com ente
+governamental com Número inválido [nOcor:nnn]"

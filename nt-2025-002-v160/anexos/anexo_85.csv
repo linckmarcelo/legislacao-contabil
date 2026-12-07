@@ -1,0 +1,59 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB99b-10,55/65,"Se informado o grupo gpBioDiferenca da CBS Ad Rem (id: UB99, grupo:
+gCBSMonoAdRem/gpBioDiferenca):
+- vCBSDiferenca da CBS Ad Rem (id: UB99b) deve ser resultante de:
+vCBSDiferenca = qBCBioComb (id: UB99a) × adRemCBSBioComb
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
+IBS e CBS conforme produto (a ser publicada).",Obrig.,1257,"Rejeição: Valor da CBS Monofásica Ad Rem
+correspondente a diferença em relação ao
+pBioObrigatorio difere do calculado [nItem: 999]"
+*** Tributação Monofásica: CBS Ad Valorem,,,,,
+UB100-10,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) maior que 2026:
+- Informado indevidamente o grupo gCBSMonoAdValorem (id: UB100)
+Exceção 1: Não se aplica para as condições abaixo caso exista NF-e/NFC-e
+Referenciada no cabeçalho (grupo: NFref, id: BA01) com data de emissão anterior a
+2027:
+- finNFe=”2-NFe Complementar”
+- ou finNFe=”4-Devolução de mercadorias”
+- ou tpNFCredito=”03-Retorno por recusa total na entrega ou por não localização do
+destinatário na tentativa de entrega”
+Exceção 2: Não se aplica para as condições abaixo caso exista NF-e/NFC-e
+Referenciada no Item (grupo: DFeReferenciado, id: VC01) com data de emissão
+anterior a 2027:
+- finNFe=”4-Devolução de mercadorias”
+- ou tpNFCredito=”06=Retorno por recusa parcial na entrega”
+- ou tpNFDebito=”09=Retorno por recusa parcial na entrega”",Obrig.,1258,"Rejeição: Tributação Monofásica Ad Valorem da CBS
+informada indevidamente [nItem: 999]
+Observação: Tributação Monofásica do IBS e CBS:
+Ano IBS CBS
+2026 AdValorem AdValorem
+2027 AdValorem AdRem
+2028 AdValorem AdRem
+2029 AdRem AdRem"
+UB100-20,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) menor ou igual a 2026:
+- Se cClassTrib possui ind_gMonoPadrao=1 ou ind_gMonoReten=1 ou
+ind_gMonoRet=1 ou ind_gpBioDiferenca=1:
+- Não informado o grupo gCBSMonoAdValorem (id: UB100)
+Exceção: Essa regra não se aplica para a CBS no ambiente de Homologação caso o
+grupo gCBSMonoAdRem (id: UB95a) esteja informado.
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1259,"Rejeição: Não informada Tributação Monofásica Ad
+Valorem da CBS [nItem: 999]
+Observação: Vide tabela acima."
+UB101-10,55/65,"Se informado o grupo gCBSMonoAdValorem (id: UB100):
+- Se cClassTrib possui indicador que exige Tributação Monofásica Padrão de
+Combustível (ind_gMonoPadrao = 1):
+- Não informado o grupo gMonoPadrao da CBS Ad Valorem (id: UB101, grupo:
+gCBSMonoAdValorem/gMonoPadrao)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1260,"Rejeição: Não informada a Tributação Monofásica
+Padrão de Combustível da CBS Ad Valorem [nItem:
+999]"
+UB101-20,55/65,"Se informado o grupo gCBSMonoAdValorem (id: UB100):
+- Se cClassTrib possui indicador que não permite Tributação Monofásica Padrão de
+Combustível (ind_gMonoPadrao = 0):",Obrig.,1261,"Rejeição: Informada indevidamente a Tributação
+Monofásica Padrão de Combustível da CBS Ad
+Valorem [nItem: 999]"

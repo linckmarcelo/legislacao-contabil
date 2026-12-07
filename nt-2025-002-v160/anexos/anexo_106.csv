@@ -1,0 +1,17 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+5E17-90,55,Se não informado o grupo de informações de Contranota de Produtor Rural (grupo:,Obrig.,1345,Rejeição: Grupo de informações de Contranota de
+,,gContranotaPR):,,,Produtor Rural não informado
+,,- Se informada IE do Destinatário:,,,
+,,- Se NF-e de entrada (tag: tpNF=0):,,,
+,,- Se finalidade de emissão normal (tag: finNFe=1):,,,
+,,- Acessar o CCC (chave: UF Dest. + CNPJ/CPF + IE informados no grupo dest.,,,
+,,Desconsiderar CCC.cSitIE=9-Exclusão lógica):,,,
+,,- Destinatário é Produtor Rural (CCC/tpIE=5-Produtor Rural):,,,
+,,Observação: Implementação futura.,,,
+5E17-100,55,Se informado o grupo de informações de Contranota de Produtor Rural (grupo:,Obrig.,1346,Rejeição: Informado grupo de informações de
+,,gContranotaPR):,,,Contranota de Produtor Rural para Destinatário não
+,,- Se informada IE do Destinatário:,,,Produtor Rural
+,,- Acessar o CCC (chave: UF Dest. + CNPJ/CPF + IE informados no grupo dest.,,,
+,,Desconsiderar CCC.cSitIE=9-Exclusão lógica):,,,
+,,- Destinatário não é Produtor Rural (CCC/tpIE<>5),,,
+,,Observação: Implementação futura em Produção.,,,

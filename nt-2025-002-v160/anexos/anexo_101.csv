@@ -1,0 +1,53 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+,,"- Total do vNF (id:W16) difere do somatório de:
+(+) vProd (id:W07)
+(-) vDesc (id:W10)
+(-) vICMSDeson (id:W04a)
+(+) vFrete (id:W08)
+(+) vSeg (id:W09)
+(+) vOutro (id:W15)
+(+) vII (id:W11)
+(+) vIPI (id:W12)
+(+) vServ (id:W18) (*3) (NT 2011/005)
+(+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
+(+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1
+Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3"").
+Exceção 3: Não rejeitar caso não tenha sido subtraído o vICMSDeson (N28a) do valor
+total da NF-e nos itens com indDeduzDeson = 0 (N28b) ou não preenchidos.
+Exceção 4: Não considerar o vII (id: W11) no cálculo nas operações de internação
+(campo nDPI informado).",,,,
+,,Exceção 4: Não considerar o vII (id: W11) no cálculo nas operações de internação,,,,
+,,,(campo nDPI informado).,,,
+W31-10,55/65,"Se grupo de totais do IS (tag: total/ISTot) informado:
+- Nenhum item possui Imposto Seletivo informado",,Obrig.,1073,Rejeição: Total de IS informado indevidamente
+W31-20,55/65,"Se grupo de totais do IS (tag: total/ISTot) não informado:
+- Pelo menos um item possui Imposto Seletivo informado",,Obrig.,1117,Rejeição: Total de IS não informado
+W33-10,55/65,"O total do Imposto Seletivo (tag: total/ISTot) deverá ser a soma dos campos vIS
+informados nos itens (tag: det/imposto/IS/vIS).
+Nota: Implementação Futura.",,Obrig.,1075,"Rejeição: Total do Imposto Seletivo difere da soma dos
+itens"
+W34-10,55/65,"Se grupo de totais do IBS e da CBS (tag: total/IBSCBSTot) informado:
+- Nenhum item possui IBS / CBS informado (id: UB12, tag: IBSCBS)",,Obrig.,1118,Rejeição: Total de IBS e CBS informado indevidamente
+W34-20,55/65,"Se grupo de totais do IBS e da CBS (tag: total/IBSCBSTot) não informado:
+- Pelo menos um item possui IBS / CBS informado (id: UB12, tag: IBSCBS)",,Obrig.,1119,Rejeição: Total de IBS e CBS não informado
+W35-10,55/65,O total da BC do IBS e da CBS de deverá ser a soma dos campos vBC (tag:,,Obrig.,1076,Rejeição: Total da BC do IBS e da CBS difere da soma
+,,,,,,
+,,gIBSCBS/vBC) informados nos itens,,,,dos itens
+,,,,,,
+W38-10,55/65,"O total do diferimento do IBS UF deverá ser a soma do campo vDif do IBS UF informados
+nos itens",,Obrig.,1077,"Rejeição: Total de Diferimento do IBS UF difere da
+soma dos itens"
+W39-10,55/65,"O total devolvido do IBS UF deverá ser a soma do campo vDevTrib do IBS UF informados
+nos itens",,Obrig.,1078,"Rejeição: Total Devolvido do IBS UF difere da soma
+dos itens"
+W41-10,55/65,O total do IBS UF deverá ser a soma do campo vIBSUF informados nos itens,,Obrig.,1080,Rejeição: Total de IBS UF difere da soma dos itens
+W43-10,55/65,"O total do Diferimento do IBS Municipal deverá ser a soma do campo vDif do IBS
+Municipal informados nos itens",,Obrig.,1081,"Rejeição: Total de Diferimento do IBS Municipal difere
+da soma dos itens"
+W44-10,55/65,"O total devolvido do IBS Municipal deverá ser a soma do campo vDevTrib do IBS
+Municipal informados nos itens",,Obrig.,1082,"Rejeição: Total Devolvido do IBS Municipal difere da
+soma dos itens"
+W46-10,55/65,O total do IBS Municipal deverá ser a soma do campo vIBSMun informados nos itens,,Obrig.,1084,"Rejeição: Total de IBS Municipal difere da soma dos
+itens"
+W47-10,55/65,"O total do IBS deverá ser a soma do valor do IBS (tag: gIBSCBS/vIBS) informado nos
+itens",,Obrig.,1085,Rejeição: Total do IBS difere da soma do vIBS dos itens

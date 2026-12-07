@@ -1,0 +1,49 @@
+Campo,Modelo,Regra de Validação,col3,col4,Aplic.,Msg,Descrição Erro
+,,"Observação 1: Consultar Tabela de Indicadores de CST e a Tabela de cClassTrib do IBS
+e CBS.
+Observação 2: Para CST que exige redução (ind_gRed = 1), a alíquota deve respeitar o
+valor fixado na tabela de cClassTrib, independentemente de ser compra
+governamental.
+Observação 3: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0), porém o campo pRedAliq deve
+ser preenchido exclusivamente com 0 (zero).",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,ser preenchido exclusivamente com 0 (zero).,,,,
+UB47-10,55/65,"Se informado grupo de Redução de Alíquota (gIBSMun/gRed):
+- Alíquota Efetiva (tag: pAliqEfet) deve ser igual ao resultado de:
+- Se NÃO houver compra governamental (grupo gCompraGov não informado):
+pAliqEfet = pIBSMun × (1 - pRedAliq / 100).
+- Se houver compra governamental (grupo gCompraGov informado):
+pAliqEfet = pIBSMun × (1 - pRedAliq / 100) × (1 - gCompraGov/pRedutor / 100).
+Exemplo: Redução de 40% na alíquota:
+Alíquota vigente (A): 10%
+Redução na alíquota (R): 40%
+Redutor de compras governamentais (RG): 5%
+Alíquota Efetiva (E): E = A * (1 - R)*(1-RG)
+E = 10 * (1 - 0,4) *(1-0,05) = 5,7
+Observação: O cálculo da pAliqEfet deve considerar 4 casas decimais, com
+arredondamento na última casa decimal.",,,Obrig.,1047,"Rejeição: Valor da Alíquota Efetiva do IBS do
+Município calculado incorretamente [nItem: 999]"
+UB54-10,55/65,"Se informado grupo IBS de competência do Município (gIBSMun):
+- Valor do IBS Municipal (vIBSMun) deverá ser resultante de:
+vIBSMun = ((gIBSCBS/vBC - vRedBCIBS) x (pIBSMun / 100)) - vDif – vDevTrib
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Em caso de preenchimento do grupo de redução (gIBSMun/gRed) a
+alíquota utilizada deverá ser a tag Alíquota Efetiva (gIBSMun/gRed/pAliqEfet):
+vIBSMun = ((gIBSCBS/vBC - vRedBCIBS) x (pAliqEfet / 100)) - vDif – vDevTrib",,,Obrig.,1052,"Rejeição: Valor do IBS Municipal difere do calculado
+[nItem: 999]"
+,,"Observação 3: Se não informado algum dos campos da fórmula, deverá ser considerado",,,,,
+,,,0 (zero).,,,,
+UB54a-10,55/65,Se informado gIBSCBS:,,,Obrig.,1150,Rejeição: Valor do IBS do Item (vIBS) difere do
+,,- Valor do IBS do Item (vIBS) deverá ser resultante da soma do vIBSUF e vIBSMun.,,,,,calculado [nItem: 999]
+,,Caso utilizado cCredPres que possui indicador de dedução do Crédito Presumido,,,,,
+,,"(indDeduzCredPres=1), o vCredPres deve ser subtraído.",,,,,
+,,vIBS = vIBSUF + vIBSMun – vCredPres (se indDeduzCredPres=1),,,,,
+UB56-10,55/65,"Alíquota da CBS (tag: pCBS) deve ser igual a 0,9% para documento com data de
+emissão no ano de 2025 e 2026. Art. 346 da LC 214/2025.
+Exceção 1: Se o cClassTrib possuir indicador de Tributação Regular (ind_gTribRegular =
+1), o pCBS deve ser igual a zero.
+Exceção 2: A regra não se aplica caso tpNFCredito=04-Redução de valores.
+Exceção 3: A Alíquota da CBS (tag: pCBS) pode ser igual a zero quando as duas
+condições abaixo forem atendidas:",,,Obrig.,1037,Rejeição: Alíquota da CBS inválida [nItem: 999]

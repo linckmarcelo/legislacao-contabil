@@ -1,0 +1,46 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,Tam.,Observação,col10
+,,,,,,,,,"com alíquota zero da CBS, conforme",
+,,,,,,,,,"arts. 451 e 466 da LC 214/2025, quando",
+,,,,,,,,,fornecedor e destinatário estiverem nessas,
+,,,,,,,,,"áreas, distinguindo a existência de processo",
+,,,,,,,,,aprovado na Suframa.,
+324.66b,UB66b,tpALCZFMCBS,Tipo de aplicação da alíquota zero da CBS,E,UB66a,N,1-1,1,"Deve ser informado:
+1 - quando o fornecedor e o destinatário estiverem
+localizados em área incentivada, a operação estiver
+amparada por alíquota zero da CBS e não se tratar
+de operação industrial com processo aprovado na
+Suframa para o item;
+2 - quando o fornecedor e o destinatário estiverem
+localizados em área incentivada, a operação estiver
+amparada por alíquota zero da CBS e se tratar de
+operação industrial com processo aprovado na
+Suframa para o item.",
+324.66c,UB66c,nProcSuframa,"Número do processo na Suframa para o item
+comercializado",E,UB66a,C,0-1,8-12,"Inscrição específica e aprovação de projeto técnico-
+econômico pelo Conselho de Administração da
+Suframa, nos termos do Art. 442. II (ZFM) e Art.
+459. II (ALC) da LC 214/2025.
+Observação: Número da portaria/ano referente ao
+Produto.",
+,,,,,,,,,Observação: Número da portaria/ano referente ao,
+,,,,,,,,,,Produto.
+324.66d,UB66d,pAliqEfetRegCBS,Percentual efetivo sem a redução,E,UB66a,N,1-1,3v2-4,"Alíquota efetiva de referência da CBS aplicável à
+operação fora de áreas ou regimes incentivados.",
+324.66e,UB66e,vTribRegCBS,Valor efetivo sem a redução,E,UB66a,N,1-1,13v2,"Valor da CBS calculado para a operação fora de
+áreas ou regimes incentivados",
+,,-x-,,,,,,,,
+324.67,UB67,vCBS,Valor da CBS,E,UB55,N,1-1,13v2,,
+324.68,UB68,gTribRegular,Grupo de informações da Tributação Regular,G,UB15,-,0-1,-,Grupo de informações da Tributação Regular.,
+,,,,,,,,,Informar como seria a tributação caso não,
+,,,,,,,,,cumprida a condição resolutória/suspensiva.,
+,,,,,,,,,"Exemplo 1: Art. 445, §4 da LC 214/2025.",
+,,,,,,,,,Operações com ZFM e ALC.,
+,,,,,,,,,Exemplo 2: Operações com suspensão do tributo.,
+,,,,,,,,,Observação: a obrigatoriedade ou vedação do,
+,,,,,,,,,preenchimento deste grupo está condicionada,
+,,,,,,,,,ao indicador “ind_gTribRegular” da tabela de,
+,,,,,,,,,cClassTrib do IBS e da CBS.,
+324.69,UB69,CSTReg,Código de Situação Tributária do IBS e CBS,E,UB68,N,1-1,3,Utilizar tabela CST do IBS/CBS,
+324.70,UB70,cClassTribReg,Código de Classificação Tributária do IBS e CBS,E,UB68,N,1-1,6,Utilizar tabela cClassTrib,
+324.71,UB71,pAliqEfetRegIBSUF,Valor da alíquota do IBS da UF (em percentual),E,UB68,N,1-1,3v2-4,,
+324.72,UB72,vTribRegIBSUF,Valor do Tributo do IBS da UF,E,UB68,N,1-1,13v2,,

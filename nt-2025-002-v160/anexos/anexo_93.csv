@@ -1,0 +1,20 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB131-40,55,"Se informado grupo do IBS da ZFM (grupo: gCredPresIBSZFM):
+- Tipo de Nota de Crédito (tag: tpNFCredito) diferente de 02 - Apropriação de crédito
+presumido de IBS sobre o saldo devedor na ZFM (art. 450, § 1º, LC 214/25)",Obrig.,1158,"Rejeição: Tipo de Nota de Crédito não permite o grupo
+para apropriação de crédito presumido de IBS sobre o
+saldo devedor na ZFM [nItem: 999]"
+UB131-50,55,"Se não informado grupo do IBS da ZFM (grupo: gCredPresIBSZFM):
+- Tipo de Nota de Crédito (tag: tpNFCredito) igual a 02 - Apropriação de crédito presumido
+de IBS sobre o saldo devedor na ZFM (art. 450, § 1º, LC 214/25)",Obrig.,1159,"Rejeição: Tipo de Nota de Crédito exige o grupo para
+apropriação de crédito presumido de IBS sobre o
+saldo devedor na ZFM [nItem: 999]"
+UB132-10,55,"Se informado Ano e mês referência do período de apuração (ID: UB132, tag:
+gCredPresIBSZFM/competApur):
+- Ano/Mês informado superior ao Ano/Mês atual.",Obrig.,1160,"Rejeição: Ano e mês referência do período de
+apuração superior ao ano e mês atual [nItem: 999]"
+UB133-10,55,"Se informado grupo gCredPresIBSZFM (id: UB131):
+- Há dois ou mais itens com o mesmo Tipo de Classificação para o cálculo do crédito
+presumido na ZFM (mesmo valor na tag tpCredPresIBSZFM, id: UB133)",Obrig.,1136,"Rejeição: Não é possível repetir o Tipo de
+Classificação para o cálculo do crédito presumido na
+ZFM neste DFe [nItem: 999]"
