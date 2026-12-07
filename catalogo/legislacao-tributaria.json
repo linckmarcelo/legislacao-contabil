@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-05",
+    "atualizado_em": "2026-12-07",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1191,6 +1191,33 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 14/2026, assinado em 03/12/2026 e publicado no DOU — Edição Extra — de 04/12/2026. Fonte: https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-notas-tecnicas-de-nf-e-nfc-108009 . Confirmar PDF oficial em https://cgibs.gov.br/atos-tecnicos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "NT NF-e 2025.002 v1.60",
+      "titulo": "NF-e/NFC-e: versão 1.60 da NT 2025.002-RTC amplia flexibilidade para IBS/CBS/IS (novos campos opcionais, correção de validações, cronograma 14/12/2026, 22/03/2027 e 26/04/2027)",
+      "familia": "NT",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-04",
+      "pasta_repo": "nt-nfe-2025-002-v1-60",
+      "situacao": "vigente",
+      "tags": [
+        "nf-e",
+        "nfc-e",
+        "ibs",
+        "cbs",
+        "imposto-seletivo",
+        "nota-tecnica",
+        "rtc",
+        "reforma-tributaria",
+        "split-payment",
+        "v1.60"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial da NT (Portal Nacional da NF-e — https://dfe-portal.svrs.rs.gov.br/NFE/Documentos, arquivo NT_2025.002_v1.60_RTC_NF-e_IBS_CBS_IS.pdf) para rodar converter.py. Divulgada pela RFB em 04/12/2026 em antecipação ao Ato Técnico Conjunto RFB/SUFIS/CGIBS/DE nº 14/2026. Fontes: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria e https://www.idealsoftwares.com.br/idealnews/noticia.php?id=35084 . Detectada automaticamente em 2026-12-07 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }

@@ -1,8 +1,8 @@
 # Catalogo de Legislacao Tributaria, Trabalhista e Societaria
 
-> **Versao:** 1.0 - **Atualizado em:** 2026-12-05
+> **Versao:** 1.0 - **Atualizado em:** 2026-12-07
 
-> **Cobertura:** 55 pecas indexadas (45 com texto integral no repo)
+> **Cobertura:** 56 pecas indexadas (45 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -35,6 +35,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Técnico Conjunto RFB/CGIBS 13/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026 | 2026-12-02 | [`ato-tecnico-conjunto-13-2026`](../ato-tecnico-conjunto-13-2026/) | [  ] |
 | Resolução CGIBS 24/2026 | Dispõe sobre o procedimento de licitações e contratações no âmbito do Comitê Gestor do IBS, autoriza a delegação de competência para ordenação de despesas e traz outras providências | 2026-12-02 | [`res-cgibs-24-2026`](../res-cgibs-24-2026/) | [  ] |
 | Ato Técnico Conjunto RFB/CGIBS 14/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS | 2026-12-04 | [`ato-tecnico-conjunto-14-2026`](../ato-tecnico-conjunto-14-2026/) | [  ] |
+| NT NF-e 2025.002 v1.60 | NF-e/NFC-e: versão 1.60 da NT 2025.002-RTC amplia flexibilidade para IBS/CBS/IS (novos campos opcionais, correção de validações, cronograma 14/12/2026, 22/03/2027 e 26/04/2027) | 2026-12-04 | [`nt-nfe-2025-002-v1-60`](../nt-nfe-2025-002-v1-60/) | [  ] |
 
 ## 2. Tributario Federal (geral)
 
@@ -161,6 +162,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Técnico Conjunto RFB/CGIBS 13/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026 | 2026-12-02 | [`ato-tecnico-conjunto-13-2026`](../ato-tecnico-conjunto-13-2026/) | [  ] |
 | Resolução CGIBS 24/2026 | Dispõe sobre o procedimento de licitações e contratações no âmbito do Comitê Gestor do IBS, autoriza a delegação de competência para ordenação de despesas e traz outras providências | 2026-12-02 | [`res-cgibs-24-2026`](../res-cgibs-24-2026/) | [  ] |
 | Ato Técnico Conjunto RFB/CGIBS 14/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS | 2026-12-04 | [`ato-tecnico-conjunto-14-2026`](../ato-tecnico-conjunto-14-2026/) | [  ] |
+| NT NF-e 2025.002 v1.60 | NF-e/NFC-e: versão 1.60 da NT 2025.002-RTC amplia flexibilidade para IBS/CBS/IS (novos campos opcionais, correção de validações, cronograma 14/12/2026, 22/03/2027 e 26/04/2027) | 2026-12-04 | [`nt-nfe-2025-002-v1-60`](../nt-nfe-2025-002-v1-60/) | [  ] |
 
 ---
 
