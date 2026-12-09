@@ -160,9 +160,11 @@ class DOUClient:
 
     IN_WEB_BASE_URL = "https://www.in.gov.br/web/dou/-/"
     IN_API_BASE_URL = "https://www.in.gov.br/consulta/-/buscar/dou"
+    # HTTP headers são latin-1 only — nada de em-dash ou aspas tipográficas.
     USER_AGENT = (
-        "legislacao-contabil/watch-reforma (+https://github.com/"
-        "linckmarcelo/legislacao-contabil) — baseado em Ro-DOU"
+        "legislacao-contabil/watch-reforma "
+        "(+https://github.com/linckmarcelo/legislacao-contabil) "
+        "baseado em Ro-DOU"
     )
 
     def __init__(self, timeout: int = 10, user_agent: Optional[str] = None):
