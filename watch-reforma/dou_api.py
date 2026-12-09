@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta
@@ -288,10 +289,39 @@ class DOUClient:
                 id="_br_com_seatecnologia_in_buscadou_BuscaDouPortlet_params",
             )
             if script_tag is None:
+                # Diagnóstico: salva a página inteira num arquivo e imprime pistas
+                # (status, content-type, tamanho, title, primeiros 800 chars).
+                # O caminho vai para a env DOU_DEBUG_DIR, default /tmp.
+                debug_dir = os.environ.get("DOU_DEBUG_DIR", "/tmp")
+                os.makedirs(debug_dir, exist_ok=True)
+                stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+                dump_path = os.path.join(debug_dir, f"dou_debug_{stamp}.html")
+                try:
+                    with open(dump_path, "wb") as f:
+                        f.write(page.content)
+                except OSError as exc:
+                    logging.warning("Falha ao salvar debug HTML em %s: %s",
+                                    dump_path, exc)
+                    dump_path = "(não salvo)"
+
+                title_tag = soup.find("title")
+                title_text = title_tag.text.strip() if title_tag else "(sem <title>)"
+                body_bytes = page.content or b""
+                snippet = body_bytes[:800].decode("utf-8", errors="replace")
+
+                logging.error("DOU parse-fail — status: %s | content-type: %s | "
+                              "bytes: %d | title: %r | debug: %s",
+                              page.status_code,
+                              page.headers.get("Content-Type", "?"),
+                              len(body_bytes),
+                              title_text,
+                              dump_path)
+                logging.error("Primeiros 800 chars da resposta:\n%s", snippet)
+
                 raise RuntimeError(
                     "Buscador do DOU mudou de estrutura: tag de parâmetros "
                     "'_br_com_seatecnologia_in_buscadou_BuscaDouPortlet_params' "
-                    "não encontrada."
+                    f"não encontrada. HTML salvo em {dump_path} para inspeção."
                 )
 
             data = json.loads(script_tag.contents[0])["jsonArray"]
