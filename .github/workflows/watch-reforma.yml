@@ -44,8 +44,10 @@ jobs:
         id: scan
         env:
           DAYS: ${{ github.event.inputs.days || '3' }}
+          DOU_DEBUG_DIR: ${{ runner.temp }}/dou-debug
         run: |
-          python3 watch-reforma/scan.py --days "$DAYS" --json > /tmp/candidatos.json
+          mkdir -p "$DOU_DEBUG_DIR"
+          python3 watch-reforma/scan.py --verbose --days "$DAYS" --json > /tmp/candidatos.json
           COUNT=$(python3 -c 'import json; print(len(json.load(open("/tmp/candidatos.json"))))')
           echo "count=$COUNT" >> "$GITHUB_OUTPUT"
           echo "## Resultado da varredura" >> "$GITHUB_STEP_SUMMARY"
@@ -59,6 +61,18 @@ jobs:
                 print(f"- `{c[\"codigo_normalizado\"]}` — {c[\"titulo\"]}")
             ' >> "$GITHUB_STEP_SUMMARY"
           fi
+
+      # Quando o scan quebra por não achar a tag do portlet, ele dumpa o HTML
+      # em DOU_DEBUG_DIR. Subimos como artifact para inspecionar e adaptar o
+      # parser em um ciclo.
+      - name: Upload DOU debug HTML on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dou-debug-${{ github.run_id }}
+          path: ${{ runner.temp }}/dou-debug/
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Open/update issue with candidates
         if: steps.scan.outputs.count != '0'

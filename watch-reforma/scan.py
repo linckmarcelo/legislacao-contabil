@@ -305,7 +305,18 @@ def main(argv: Optional[list[str]] = None) -> int:
     ap = argparse.ArgumentParser(description="Varre o DOU em busca de normas da reforma tributária.")
     ap.add_argument("--days", type=int, default=3, help="Janela em dias (default: 3).")
     ap.add_argument("--json", action="store_true", help="Imprime JSON em vez do resumo legível.")
+    ap.add_argument("--verbose", "-v", action="store_true",
+                    help="Logging detalhado (DOU payloads, parse-fail dumps).")
     args = ap.parse_args(argv)
+
+    # Logging básico: INFO para -v, WARNING caso contrário. O ERROR do parse-fail
+    # sempre aparece — ele precisa aparecer no log da Action para diagnóstico.
+    import logging as _logging
+    _logging.basicConfig(
+        level=_logging.INFO if args.verbose else _logging.WARNING,
+        format="%(levelname)s: %(message)s",
+        stream=sys.stderr,
+    )
 
     candidatos = scan(days=args.days)
 
