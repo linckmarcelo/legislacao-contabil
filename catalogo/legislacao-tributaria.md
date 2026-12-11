@@ -1,8 +1,8 @@
 # Catalogo de Legislacao Tributaria, Trabalhista e Societaria
 
-> **Versao:** 1.0 - **Atualizado em:** 2026-12-09
+> **Versao:** 1.0 - **Atualizado em:** 2026-12-11
 
-> **Cobertura:** 57 pecas indexadas (48 com texto integral no repo)
+> **Cobertura:** 58 pecas indexadas (48 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -37,6 +37,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Técnico Conjunto RFB/CGIBS 14/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS | 2026-12-04 | [`ato-tecnico-conjunto-14-2026`](../ato-tecnico-conjunto-14-2026/) | [  ] |
 | NT NF-e 2025.002 v1.60 | NF-e/NFC-e: versão 1.60 da NT 2025.002-RTC amplia flexibilidade para IBS/CBS/IS (novos campos opcionais, correção de validações, cronograma 14/12/2026, 22/03/2027 e 26/04/2027) | 2026-12-04 | [`nt-2025-002-v160`](../nt-2025-002-v160/) | [OK] |
 | Ato Conjunto RFB/CGIBS 10/2026 | Postergação do pagamento da CBS e do IBS devidos na importação de bens materiais em remessas internacionais sujeitas ao Regime de Tributação Simplificada (RTS) | 2026-12-07 | [`ato-conjunto-rfb-cgibs-10-2026`](../ato-conjunto-rfb-cgibs-10-2026/) | [  ] |
+| NT NF-e 2025.002 v1.61 | NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189) | 2026-12-09 | [`nt-2025-002-v161`](../nt-2025-002-v161/) | [  ] |
 
 ## 2. Tributario Federal (geral)
 
@@ -165,6 +166,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Técnico Conjunto RFB/CGIBS 14/2026 | Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS | 2026-12-04 | [`ato-tecnico-conjunto-14-2026`](../ato-tecnico-conjunto-14-2026/) | [  ] |
 | NT NF-e 2025.002 v1.60 | NF-e/NFC-e: versão 1.60 da NT 2025.002-RTC amplia flexibilidade para IBS/CBS/IS (novos campos opcionais, correção de validações, cronograma 14/12/2026, 22/03/2027 e 26/04/2027) | 2026-12-04 | [`nt-2025-002-v160`](../nt-2025-002-v160/) | [OK] |
 | Ato Conjunto RFB/CGIBS 10/2026 | Postergação do pagamento da CBS e do IBS devidos na importação de bens materiais em remessas internacionais sujeitas ao Regime de Tributação Simplificada (RTS) | 2026-12-07 | [`ato-conjunto-rfb-cgibs-10-2026`](../ato-conjunto-rfb-cgibs-10-2026/) | [  ] |
+| NT NF-e 2025.002 v1.61 | NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189) | 2026-12-09 | [`nt-2025-002-v161`](../nt-2025-002-v161/) | [  ] |
 
 ---
 

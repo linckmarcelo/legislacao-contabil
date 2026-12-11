@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-09",
+    "atualizado_em": "2026-12-11",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1238,6 +1238,34 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Conjunto RFB/CGIBS nº 10, assinado em 04/12/2026 e publicado no DOU em 07/12/2026 (Edição Extra). Dispõe sobre a postergação do pagamento da CBS e do IBS devidos na importação de bens materiais em remessas internacionais sujeitas ao Regime de Tributação Simplificada (RTS) — pagamento pode ocorrer até o 21º dia seguinte ao pagamento ao correio (remessa postal) ou à liberação registrada no Siscomex Remessa (courier certificado como OEA). Fonte: https://www.legisweb.com.br/noticia/?id=35111 . Confirmar PDF oficial em https://cgibs.gov.br/atos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-09 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "NT NF-e 2025.002 v1.61",
+      "titulo": "NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189)",
+      "familia": "NT",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-09",
+      "pasta_repo": "nt-2025-002-v161",
+      "situacao": "vigente",
+      "tags": [
+        "nf-e",
+        "nfc-e",
+        "ibs",
+        "cbs",
+        "imposto-seletivo",
+        "nota-tecnica",
+        "rtc",
+        "reforma-tributaria",
+        "credito-presumido",
+        "v1.61",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial da NT para rodar converter.py. Nota Técnica 2025.002, versão 1.61 (RTC), publicada no Portal da NF-e em 09/12/2026. Promove ajustes em regras de validação: cria a regra UB122-12 para códigos de crédito presumido, altera outras regras e remove as validações responsáveis pelas rejeições 1188 e 1189 — vigência imediata em produção. Fonte: https://dfe-portal.svrs.rs.gov.br/NFe/Documentos . Detectada automaticamente em 2026-12-11 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }
