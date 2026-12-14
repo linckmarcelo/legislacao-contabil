@@ -957,7 +957,7 @@
     },
     {
       "codigo": "Resolução CGSN 198/2026",
-      "titulo": "Altera a Resolução CGSN 140/2018 para atualizar as regras aplicáveis ao MEI — fixa o limite anual de receita bruta em R$ 110.000,00 a partir de 01/01/2027, permite até dois empregados e ajusta a transição do SIMEI",
+      "titulo": "Novo MEI 2027 — altera Res. CGSN 140/2018 para incorporar as regras da LC 238/2026: novo teto de R$ 110.000/ano, até 2 empregados e regra de transição para quem estourou o limite em 2026 (Art. 144-G).",
       "familia": "RES-CGSN",
       "ambito": "federal",
       "assunto": [
@@ -966,17 +966,17 @@
         "tributario-federal"
       ],
       "data": "2026-11-25",
-      "pasta_repo": "res-cgsn-198-2026",
+      "pasta_repo": "resolucao-cgsn-198-2026",
       "situacao": "vigente",
       "tags": [
         "mei",
         "microempreendedor-individual",
         "simples-nacional",
         "simei",
-        "pendente-conversao"
+        "MEI 2027",
+        "LC 238/2026"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 16/11/2026 e publicada em 25/11/2026 (DOU Secao 1, edicao extra). Fontes: in.gov.br/web/dou/-/resolucao-cgsn-n-198-de-16-de-novembro-de-2026-746245817; atlaspublico.com.br/noticias/cgsn-atualiza-regras-do-mei-na-resolucao-198-limite-de-rs-105277; mgcontecnica.com.br/2026/11/26/comite-gestor-do-simples-nacional-altera-regras-aplicaveis-ao-microempreendedor-individual-mei/. Detectada automaticamente em 2026-11-27 pela rotina 'Watch reforma tributaria - pendencias repo'."
+      "no_repo": true
     },
     {
       "codigo": "Portaria MF 3.543/2026",

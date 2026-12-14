@@ -2,7 +2,7 @@
 
 > **Versao:** 1.0 - **Atualizado em:** 2026-12-14
 
-> **Cobertura:** 64 pecas indexadas (51 com texto integral no repo)
+> **Cobertura:** 64 pecas indexadas (52 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -26,7 +26,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Resolução CGIBS 19/2026 | Resolução do Comitê Gestor do IBS nº 19, de 12 de novembro de 2026 (ementa a confirmar com PDF) | 2026-11-12 | [`res-cgibs-19-2026`](../res-cgibs-19-2026/) | [  ] |
 | Resolução CGSN 196/2026 | Altera a Resolução CGSN 140/2018 e a Resolução CGSN 190/2026 — adapta o Simples Nacional ao IBS e CBS (regime de caixa, crédito ao adquirente, opção regime regular, novas tabelas Anexos I a V) | 2026-11-16 | [`res-cgsn-196-2026`](../res-cgsn-196-2026/) | [OK] |
 | LC 239/2026 | Confere ao Poder Executivo federal novos instrumentos de gestão fiscal — eleva o acréscimo do Lucro Presumido (IRPJ/CSLL) de 10% para 20% sobre a parcela da receita bruta anual que exceder R$ 5 milhões e aplica redutor de 20% a benefícios fiscais federais (altera as LC 200, 176, 235, 224 e as Leis 11.540 e 9.796) | 2026-11-24 | [`lc-239-2026`](../lc-239-2026/) | [OK] |
-| Resolução CGSN 198/2026 | Altera a Resolução CGSN 140/2018 para atualizar as regras aplicáveis ao MEI — fixa o limite anual de receita bruta em R$ 110.000,00 a partir de 01/01/2027, permite até dois empregados e ajusta a transição do SIMEI | 2026-11-25 | [`res-cgsn-198-2026`](../res-cgsn-198-2026/) | [  ] |
+| Resolução CGSN 198/2026 | Novo MEI 2027 — altera Res. CGSN 140/2018 para incorporar as regras da LC 238/2026: novo teto de R$ 110.000/ano, até 2 empregados e regra de transição para quem estourou o limite em 2026 (Art. 144-G). | 2026-11-25 | [`resolucao-cgsn-198-2026`](../resolucao-cgsn-198-2026/) | [OK] |
 | Portaria MF 3.543/2026 | Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis) | 2026-11-30 | [`portaria-mf-3543-2026`](../portaria-mf-3543-2026/) | [OK] |
 | Resolução CGIBS 21/2026 | Altera o Regimento Interno Procedimental do Comitê Gestor do IBS e institui a Comissão de Ética do órgão, definindo em caráter provisório suas competências, composição e regras de funcionamento | 2026-11-30 | [`res-cgibs-21-2026`](../res-cgibs-21-2026/) | [  ] |
 | Resolução CGIBS 22/2026 | Dispõe, em caráter provisório, sobre a competência para autorizar alterações orçamentárias e a abertura de créditos suplementares no âmbito do Comitê Gestor do IBS | 2026-11-30 | [`res-cgibs-22-2026`](../res-cgibs-22-2026/) | [  ] |
@@ -161,7 +161,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Resolução CGIBS 19/2026 | Resolução do Comitê Gestor do IBS nº 19, de 12 de novembro de 2026 (ementa a confirmar com PDF) | 2026-11-12 | [`res-cgibs-19-2026`](../res-cgibs-19-2026/) | [  ] |
 | Resolução CGSN 196/2026 | Altera a Resolução CGSN 140/2018 e a Resolução CGSN 190/2026 — adapta o Simples Nacional ao IBS e CBS (regime de caixa, crédito ao adquirente, opção regime regular, novas tabelas Anexos I a V) | 2026-11-16 | [`res-cgsn-196-2026`](../res-cgsn-196-2026/) | [OK] |
 | LC 239/2026 | Confere ao Poder Executivo federal novos instrumentos de gestão fiscal — eleva o acréscimo do Lucro Presumido (IRPJ/CSLL) de 10% para 20% sobre a parcela da receita bruta anual que exceder R$ 5 milhões e aplica redutor de 20% a benefícios fiscais federais (altera as LC 200, 176, 235, 224 e as Leis 11.540 e 9.796) | 2026-11-24 | [`lc-239-2026`](../lc-239-2026/) | [OK] |
-| Resolução CGSN 198/2026 | Altera a Resolução CGSN 140/2018 para atualizar as regras aplicáveis ao MEI — fixa o limite anual de receita bruta em R$ 110.000,00 a partir de 01/01/2027, permite até dois empregados e ajusta a transição do SIMEI | 2026-11-25 | [`res-cgsn-198-2026`](../res-cgsn-198-2026/) | [  ] |
+| Resolução CGSN 198/2026 | Novo MEI 2027 — altera Res. CGSN 140/2018 para incorporar as regras da LC 238/2026: novo teto de R$ 110.000/ano, até 2 empregados e regra de transição para quem estourou o limite em 2026 (Art. 144-G). | 2026-11-25 | [`resolucao-cgsn-198-2026`](../resolucao-cgsn-198-2026/) | [OK] |
 | Portaria MF 3.543/2026 | Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis) | 2026-11-30 | [`portaria-mf-3543-2026`](../portaria-mf-3543-2026/) | [OK] |
 | Resolução CGIBS 21/2026 | Altera o Regimento Interno Procedimental do Comitê Gestor do IBS e institui a Comissão de Ética do órgão, definindo em caráter provisório suas competências, composição e regras de funcionamento | 2026-11-30 | [`res-cgibs-21-2026`](../res-cgibs-21-2026/) | [  ] |
 | Resolução CGIBS 22/2026 | Dispõe, em caráter provisório, sobre a competência para autorizar alterações orçamentárias e a abertura de créditos suplementares no âmbito do Comitê Gestor do IBS | 2026-11-30 | [`res-cgibs-22-2026`](../res-cgibs-22-2026/) | [  ] |
