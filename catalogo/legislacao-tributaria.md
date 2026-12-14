@@ -2,7 +2,7 @@
 
 > **Versao:** 1.0 - **Atualizado em:** 2026-12-14
 
-> **Cobertura:** 64 pecas indexadas (52 com texto integral no repo)
+> **Cobertura:** 64 pecas indexadas (53 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -43,7 +43,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 11/2026 | Estabelece os procedimentos para estimação e comprovação do valor de mercado de imóveis sem valor de referência no Sinter em 31/12/2026, para fins do redutor de ajuste do IBS e da CBS | 2026-12-11 | [`ato-conjunto-rfb-cgibs-11-2026`](../ato-conjunto-rfb-cgibs-11-2026/) | [  ] |
 | Ato Técnico Conjunto RFB/CGIBS 15/2026 | Aprova, pela RFB e pelo CGIBS, a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008 — especificações técnicas e regras de negócio da NFS-e para IBS e CBS | 2026-12-11 | [`ato-tecnico-conjunto-15-2026`](../ato-tecnico-conjunto-15-2026/) | [  ] |
 | IN RFB 2.355/2026 | Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS | 2026-12-11 | [`in-rfb-2355-2026`](../in-rfb-2355-2026/) | [  ] |
-| Resolução Senado 61/2026 | Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) em 10,5% para 2027 (alíquota aplicada 10,4% em 2027 e 2028, com 0,1 p.p. compensado pelo IBS). Reforma Tributária do Consumo. | 2026-12-11 | [`res-senado-61-2026`](../res-senado-61-2026/) | [  ] |
+| Resolução Senado 61/2026 | Fixa alíquota de referência da CBS para 2027 em 10,5% nominal (aplicada 10,4% por desconto de 0,1 pp em 2027-2028) e redutor de 39,7% para compras públicas. | 2026-12-11 | [`resolucao-senado-61-2026`](../resolucao-senado-61-2026/) | [OK] |
 
 ## 2. Tributario Federal (geral)
 
@@ -178,7 +178,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 11/2026 | Estabelece os procedimentos para estimação e comprovação do valor de mercado de imóveis sem valor de referência no Sinter em 31/12/2026, para fins do redutor de ajuste do IBS e da CBS | 2026-12-11 | [`ato-conjunto-rfb-cgibs-11-2026`](../ato-conjunto-rfb-cgibs-11-2026/) | [  ] |
 | Ato Técnico Conjunto RFB/CGIBS 15/2026 | Aprova, pela RFB e pelo CGIBS, a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008 — especificações técnicas e regras de negócio da NFS-e para IBS e CBS | 2026-12-11 | [`ato-tecnico-conjunto-15-2026`](../ato-tecnico-conjunto-15-2026/) | [  ] |
 | IN RFB 2.355/2026 | Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS | 2026-12-11 | [`in-rfb-2355-2026`](../in-rfb-2355-2026/) | [  ] |
-| Resolução Senado 61/2026 | Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) em 10,5% para 2027 (alíquota aplicada 10,4% em 2027 e 2028, com 0,1 p.p. compensado pelo IBS). Reforma Tributária do Consumo. | 2026-12-11 | [`res-senado-61-2026`](../res-senado-61-2026/) | [  ] |
+| Resolução Senado 61/2026 | Fixa alíquota de referência da CBS para 2027 em 10,5% nominal (aplicada 10,4% por desconto de 0,1 pp em 2027-2028) e redutor de 39,7% para compras públicas. | 2026-12-11 | [`resolucao-senado-61-2026`](../resolucao-senado-61-2026/) | [OK] |
 
 ---
 

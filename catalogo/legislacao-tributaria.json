@@ -1397,7 +1397,7 @@
     },
     {
       "codigo": "Resolução Senado 61/2026",
-      "titulo": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) em 10,5% para 2027 (alíquota aplicada 10,4% em 2027 e 2028, com 0,1 p.p. compensado pelo IBS). Reforma Tributária do Consumo.",
+      "titulo": "Fixa alíquota de referência da CBS para 2027 em 10,5% nominal (aplicada 10,4% por desconto de 0,1 pp em 2027-2028) e redutor de 39,7% para compras públicas.",
       "familia": "RESOLUCAO-SENADO",
       "ambito": "federal",
       "assunto": [
@@ -1405,17 +1405,22 @@
         "tributario-federal"
       ],
       "data": "2026-12-11",
-      "pasta_repo": "res-senado-61-2026",
+      "pasta_repo": "resolucao-senado-61-2026",
       "situacao": "vigente",
       "tags": [
         "aliquota-referencia",
         "cbs",
         "senado-federal",
         "reforma-tributaria",
-        "pendente-conversao"
+        "CBS",
+        "alíquota 2027",
+        "10,5%",
+        "10,4%",
+        "redutor 39,7%",
+        "compras públicas",
+        "Senado"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Publicada no DOU em 11/12/2026. Fixa a alíquota de referência da CBS em 10,5% para 2027 (aplicada 10,4%, com 0,1 p.p. compensado pelo IBS a 0,1%). Fontes: noticias.iob.com.br/aliquota-cbs-reforma-tributaria. Detectada manualmente em 14/12/2026 — ainda não indexada."
+      "no_repo": true
     }
   ]
 }
