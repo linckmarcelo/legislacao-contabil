@@ -979,6 +979,30 @@
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 16/11/2026 e publicada em 25/11/2026 (DOU Secao 1, edicao extra). Fontes: in.gov.br/web/dou/-/resolucao-cgsn-n-198-de-16-de-novembro-de-2026-746245817; atlaspublico.com.br/noticias/cgsn-atualiza-regras-do-mei-na-resolucao-198-limite-de-rs-105277; mgcontecnica.com.br/2026/11/26/comite-gestor-do-simples-nacional-altera-regras-aplicaveis-ao-microempreendedor-individual-mei/. Detectada automaticamente em 2026-11-27 pela rotina 'Watch reforma tributaria - pendencias repo'."
     },
     {
+      "codigo": "Portaria MF 3.543/2026",
+      "titulo": "Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis)",
+      "familia": "PORTARIA",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-11-30",
+      "pasta_repo": "portaria-mf-3543-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cbs",
+        "combustiveis",
+        "gasolina",
+        "diesel",
+        "biodiesel",
+        "glp",
+        "aliquotas-cbs",
+        "portaria-mf"
+      ],
+      "no_repo": true
+    },
+    {
       "codigo": "Resolução CGIBS 21/2026",
       "titulo": "Altera o Regimento Interno Procedimental do Comitê Gestor do IBS e institui a Comissão de Ética do órgão, definindo em caráter provisório suas competências, composição e regras de funcionamento",
       "familia": "RES-CGIBS",
@@ -1021,32 +1045,8 @@
       "pendencia": "Aguardando PDF oficial para rodar converter.py. Ementa provisoria obtida via leitura automatica do portal CGIBS. Fonte: https://www.cgibs.gov.br/upload/arquivos/202611/30153545-resolucao-22-2026-cgibs-alteracoes-orcamentarias-v2.pdf (listagem em https://www.cgibs.gov.br/resolucoes). Ato administrativo interno do Comite Gestor do IBS, nao trata diretamente de regras de IBS/CBS, mas integra o arcabouco institucional da Reforma Tributaria. Confirmar numero, data e ementa oficial no DOU antes da conversao. Detectada automaticamente em 2026-12-01 pela rotina 'Watch reforma tributaria - pendencias repo'."
     },
     {
-      "codigo": "Portaria MF 3.543/2026",
-      "titulo": "Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis)",
-      "familia": "PORTARIA",
-      "ambito": "federal",
-      "assunto": [
-        "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-11-30",
-      "pasta_repo": "portaria-mf-3543-2026",
-      "situacao": "vigente",
-      "tags": [
-        "cbs",
-        "combustiveis",
-        "gasolina",
-        "diesel",
-        "biodiesel",
-        "glp",
-        "aliquotas-cbs",
-        "portaria-mf"
-      ],
-      "no_repo": true
-    },
-    {
       "codigo": "Ato Conjunto RFB/CGIBS 9/2026",
-      "titulo": "Regulamenta o Programa Nacional de Conformidade Tributaria (PNCT) para o periodo de transicao do IBS e da CBS em 2027 — estabelece diretrizes para prevenir litigios, harmonizar interpretacoes, estimular a autorregularizacao e oferecer assistencia tecnica de conformidade fiscal (protecao ao contribuinte de boa-fe)",
+      "titulo": "Regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para transição IBS/CBS em 2027 — prevenção de litígios, harmonização interpretativa, autorregularização e assistência técnica.",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
@@ -1064,10 +1064,41 @@
         "contribuinte-boa-fe",
         "transicao-2027",
         "rfb-cgibs",
+        "PNCT"
+      ],
+      "no_repo": true
+    },
+    {
+      "codigo": "Ato Técnico Conjunto RFB/CGIBS 13/2026",
+      "titulo": "Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-02",
+      "pasta_repo": "ato-tecnico-conjunto-13-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ibs",
+        "cbs",
+        "documentos-fiscais-eletronicos",
+        "nf-e",
+        "ct-e",
+        "nfcom",
+        "bp-e",
+        "nf3-e",
+        "nfag",
+        "nfgas",
+        "nfs-e",
+        "dere",
+        "rfb-sufis-cgibs",
+        "producao-14-12-2026",
         "pendente-conversao"
       ],
       "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado em 01/12/2026, publicado no DOU de 02/12/2026. Fonte: https://www.legisweb.com.br/legislacao/?id=505405 (PDF em https://cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf). Detectada automaticamente em 2026-12-03 pela rotina 'Watch reforma tributaria - pendencias repo'."
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13/2026, assinado em 30/11/2026 e publicado no DOU em 02/12/2026. Fontes: https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf ; https://abmes.org.br/legislacoes/ato-tecnico-conjunto-rfb-sufis-cgbs-diretoria-executiva-no-13-5714 ; https://cgibs.gov.br/atos-tecnicos-conjuntos . Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
     },
     {
       "codigo": "Decreto 13.194/2026",
@@ -1124,38 +1155,6 @@
         "cgibs"
       ],
       "no_repo": true
-    },
-    {
-      "codigo": "Ato Técnico Conjunto RFB/CGIBS 13/2026",
-      "titulo": "Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026",
-      "familia": "ATO CONJUNTO",
-      "ambito": "federal",
-      "assunto": [
-        "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-02",
-      "pasta_repo": "ato-tecnico-conjunto-13-2026",
-      "situacao": "vigente",
-      "tags": [
-        "ibs",
-        "cbs",
-        "documentos-fiscais-eletronicos",
-        "nf-e",
-        "ct-e",
-        "nfcom",
-        "bp-e",
-        "nf3-e",
-        "nfag",
-        "nfgas",
-        "nfs-e",
-        "dere",
-        "rfb-sufis-cgibs",
-        "producao-14-12-2026",
-        "pendente-conversao"
-      ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13/2026, assinado em 30/11/2026 e publicado no DOU em 02/12/2026. Fontes: https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf ; https://abmes.org.br/legislacoes/ato-tecnico-conjunto-rfb-sufis-cgbs-diretoria-executiva-no-13-5714 ; https://cgibs.gov.br/atos-tecnicos-conjuntos . Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
     },
     {
       "codigo": "Resolução CGIBS 24/2026",
@@ -1258,34 +1257,6 @@
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Conjunto RFB/CGIBS nº 10, assinado em 04/12/2026 e publicado no DOU em 07/12/2026 (Edição Extra). Dispõe sobre a postergação do pagamento da CBS e do IBS devidos na importação de bens materiais em remessas internacionais sujeitas ao Regime de Tributação Simplificada (RTS) — pagamento pode ocorrer até o 21º dia seguinte ao pagamento ao correio (remessa postal) ou à liberação registrada no Siscomex Remessa (courier certificado como OEA). Fonte: https://www.legisweb.com.br/noticia/?id=35111 . Confirmar PDF oficial em https://cgibs.gov.br/atos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-09 pela rotina 'Watch reforma tributária — pendências repo'."
     },
     {
-      "codigo": "NT NF-e 2025.002 v1.61",
-      "titulo": "NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189)",
-      "familia": "NT",
-      "ambito": "federal",
-      "assunto": [
-        "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-09",
-      "pasta_repo": "nt-2025-002-v161",
-      "situacao": "vigente",
-      "tags": [
-        "nf-e",
-        "nfc-e",
-        "ibs",
-        "cbs",
-        "imposto-seletivo",
-        "nota-tecnica",
-        "rtc",
-        "reforma-tributaria",
-        "credito-presumido",
-        "v1.61",
-        "pendente-conversao"
-      ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial da NT para rodar converter.py. Nota Técnica 2025.002, versão 1.61 (RTC), publicada no Portal da NF-e em 09/12/2026. Promove ajustes em regras de validação: cria a regra UB122-12 para códigos de crédito presumido, altera outras regras e remove as validações responsáveis pelas rejeições 1188 e 1189 — vigência imediata em produção. Fonte: https://dfe-portal.svrs.rs.gov.br/NFe/Documentos . Detectada automaticamente em 2026-12-11 pela rotina 'Watch reforma tributária — pendências repo'."
-    },
-    {
       "codigo": "Ato Conjunto RFB/CGIBS 12/2026",
       "titulo": "Dispõe sobre a emissão e procedimentos relativos aos 18 documentos fiscais eletrônicos vinculados ao IBS e à CBS (NF-e, NFC-e, NFS-e, CT-e, CT-e OS, BP-e, BP-e TM, MDF-e, NF3-e, NFCom, GNRE, outros), com regras transitórias para produtores rurais",
       "familia": "ATO CONJUNTO",
@@ -1315,31 +1286,32 @@
       "no_repo": true
     },
     {
-      "codigo": "IN RFB 2.355/2026",
-      "titulo": "Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS",
-      "familia": "IN",
+      "codigo": "NT NF-e 2025.002 v1.61",
+      "titulo": "NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189)",
+      "familia": "NT",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
         "tributario-federal"
       ],
-      "data": "2026-12-11",
-      "pasta_repo": "in-rfb-2355-2026",
+      "data": "2026-12-09",
+      "pasta_repo": "nt-2025-002-v161",
       "situacao": "vigente",
       "tags": [
+        "nf-e",
+        "nfc-e",
+        "ibs",
         "cbs",
-        "pis",
-        "cofins",
-        "creditos-remanescentes",
-        "puc",
-        "pedido-utilizacao-creditos",
-        "compensacao",
-        "transicao-reforma-tributaria",
-        "in-rfb",
+        "imposto-seletivo",
+        "nota-tecnica",
+        "rtc",
+        "reforma-tributaria",
+        "credito-presumido",
+        "v1.61",
         "pendente-conversao"
       ],
       "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Instrução Normativa RFB nº 2.355, assinada em 04/12/2026 e publicada no DOU em 11/12/2026 — Edição Extra. Altera a IN RFB nº 2.055/2021 para criar o PUC (Pedido para Utilização de Créditos), mecanismo pelo qual o contribuinte declara os saldos credores remanescentes de PIS/Pasep e Cofins e os utiliza para compensar débitos da CBS a partir de 2027, com regras de retificação e cancelamento. Fonte: https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214 . Confirmar PDF oficial na Imprensa Nacional antes da conversão. Detectada automaticamente em 2026-12-13 pela rotina 'Watch reforma tributária — pendências repo'."
+      "pendencia": "Aguardando PDF oficial da NT para rodar converter.py. Nota Técnica 2025.002, versão 1.61 (RTC), publicada no Portal da NF-e em 09/12/2026. Promove ajustes em regras de validação: cria a regra UB122-12 para códigos de crédito presumido, altera outras regras e remove as validações responsáveis pelas rejeições 1188 e 1189 — vigência imediata em produção. Fonte: https://dfe-portal.svrs.rs.gov.br/NFe/Documentos . Detectada automaticamente em 2026-12-11 pela rotina 'Watch reforma tributária — pendências repo'."
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 11/2026",
@@ -1395,6 +1367,33 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 15, assinado em 09/12/2026 e publicado no DOU em 11/12/2026 (Seção 1, página 118). Aprova a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008, com especificações técnicas e regras de negócio da NFS-e para destaque de CBS e IBS (inclui novos parâmetros no DANFSe). Fontes: https://www.comunidadecontabilbrasil.com/noticias/post/rfb-e-cgibs-aprovam-nova-versao-da-documentacao-tecnica-da-nfs-e-com-ZO6qXSPYMlzXdpm e https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nota-tecnica-da-nfs-e-com-110072 . Confirmar PDF oficial em https://cgibs.gov.br/atos-tecnicos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-13 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "IN RFB 2.355/2026",
+      "titulo": "Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS",
+      "familia": "IN",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-11",
+      "pasta_repo": "in-rfb-2355-2026",
+      "situacao": "vigente",
+      "tags": [
+        "cbs",
+        "pis",
+        "cofins",
+        "creditos-remanescentes",
+        "puc",
+        "pedido-utilizacao-creditos",
+        "compensacao",
+        "transicao-reforma-tributaria",
+        "in-rfb",
+        "pendente-conversao"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Instrução Normativa RFB nº 2.355, assinada em 04/12/2026 e publicada no DOU em 11/12/2026 — Edição Extra. Altera a IN RFB nº 2.055/2021 para criar o PUC (Pedido para Utilização de Créditos), mecanismo pelo qual o contribuinte declara os saldos credores remanescentes de PIS/Pasep e Cofins e os utiliza para compensar débitos da CBS a partir de 2027, com regras de retificação e cancelamento. Fonte: https://atlaspublico.com.br/noticias/receita-federal-cria-pedido-para-usar-creditos-de-pis-e-110214 . Confirmar PDF oficial na Imprensa Nacional antes da conversão. Detectada automaticamente em 2026-12-13 pela rotina 'Watch reforma tributária — pendências repo'."
     },
     {
       "codigo": "Resolução Senado 61/2026",
