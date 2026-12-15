@@ -2,14 +2,16 @@
   "tipo": "PeR",
   "numero": null,
   "ano": "2026",
-  "identificador": "PeR CNPJ para Pessoas Físicas 2026",
-  "ementa": "Guia de perguntas e respostas da RFB sobre o CNPJ para Pessoas Físicas (PRPF — Produtor Rural Pessoa Física e PFAE — Pessoa Física com Atividade Econômica), inscrição cadastral vinculada ao IBS e à CBS na Reforma Tributária do Consumo. Versão 1.0, novembro de 2026.",
+  "versao": "1.2",
+  "identificador": "PeR CNPJ para Pessoas Físicas 2026 (v1.2)",
+  "ementa": "Guia de perguntas e respostas da RFB sobre o CNPJ para Pessoas Físicas (PRPF — Produtor Rural Pessoa Física e PFAE — Pessoa Física com Atividade Econômica), inscrição cadastral vinculada ao IBS e à CBS na Reforma Tributária do Consumo. Versão 1.2, dezembro de 2026.",
   "fonte_arquivo": "per-cnpj-pf-2026.pdf",
-  "sha256_16": "4fdd0e6f229e0c23",
-  "n_perguntas": 49,
-  "n_artigos": 49,
-  "n_artigos_vigentes": 49,
-  "n_redacoes_anteriores": 0,
-  "n_anexos_csv": 1,
-  "n_paginas": 12
+  "sha256_16": "1625b619f284d7f4",
+  "n_perguntas": 58,
+  "secoes": {
+    "Informações Gerais": 9,
+    "PFAE": 23,
+    "PRPF": 26
+  },
+  "n_paginas": 17
 }

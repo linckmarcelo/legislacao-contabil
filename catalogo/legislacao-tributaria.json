@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-14",
+    "atualizado_em": "2026-12-15",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -865,8 +865,8 @@
       "no_repo": true
     },
     {
-      "codigo": "PeR CNPJ para Pessoas Físicas 2026",
-      "titulo": "Guia RFB de perguntas e respostas sobre CNPJ para Pessoas Físicas (PRPF e PFAE) — inscrição cadastral vinculada ao IBS e à CBS na Reforma Tributária do Consumo (Versão 1.0, novembro/2026)",
+      "codigo": "PeR CNPJ para Pessoas Físicas 2026 (v1.2)",
+      "titulo": "Guia RFB de 58 perguntas e respostas sobre o CNPJ para Pessoas Físicas — PRPF (Produtor Rural PF) e PFAE (Pessoa Física com Atividade Econômica) — vinculado ao IBS/CBS na Reforma Tributária. Versão 1.2 (dez/2026).",
       "familia": "PER",
       "ambito": "federal",
       "assunto": [
