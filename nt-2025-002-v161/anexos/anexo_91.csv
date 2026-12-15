@@ -1,0 +1,42 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB120-20,55,"Se cClassTrib possui indicador que não permite o uso de crédito presumido na operação
+(ind_gCredPresOper = 0):
+- Crédito presumido na operação informado indevidamente (grupo:
+IBSCBS/gCredPresOper)
+Exceção 1: Essa regra não se aplica no fornecimento de bem móvel usado (tag:
+indBemMovelUsado=1).",Obrig.,1175,"Rejeição: Grupo de Crédito Presumido na Operação
+informado indevidamente [nItem: 999]"
+,,Exceção 2: Essa regra não se aplica caso informada a Inscrição do Emitente da Suframa,,,
+,,"(tag: ISUFEmit, id: C22) e cCredPres igual a 07, 10, 11 ou 13.
+Observação 01: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.
+Observação 02: O valor ""1"" do indicador ind_gCredPresOper significa que o contribuinte
+pode utilizar o crédito presumido, sem obrigatoriedade (permite, mas não exige).",,,
+UB122-10,55,"Se informado cCredPres da operação (tag: IBSCBS/gCredPresOper/cCredPres, id:
+UB122):
+- cCredPres inexistente
+Observação: Consultar tabela de Crédito Presumido do IBS e da CBS.",Obrig.,1055,"Rejeição: Código de Crédito Presumido (cCredPres)
+da Operação inexistente [nItem: 999]"
+UB122-12,55,"Se informado cCredPres da operação (tag: IBSCBS/gCredPresOper/cCredPres, id:",Obrig.,1368,Rejeição: Código de Crédito Presumido (cCredPres)
+,,UB122):,,,da Operação não permitido [nItem: 999]
+,,- Se “Apropria via NF” = 0,,,
+,,- cCredPres não permitido,,,
+,,Observação: Consultar Tabela de Crédito Presumido do IBS e da CBS.,,,
+UB122-20,55,"Se informado cCredPres da operação (tag: IBSCBS/gCredPresOper/cCredPres, id:",Obrig.,1322,Rejeição: cClassTrib incompatível com o cCredPres
+,,UB122):,,,informado [nItem: 999]
+,,- Se cCredPres = “03” (aquisição com destino à reciclagem):,,,
+,,- cClassTrib diferente de 410016 (Fornecimento ou aquisição de resíduos),,,
+,,Observação 01: Consultar Tabela de Crédito Presumido do IBS e da CBS.,,,
+,,Observação 02: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.,,,
+UB122-30,55,"Se informado cCredPres da operação (tag: IBSCBS/gCredPresOper/cCredPres, id:",Obrig.,1322,Rejeição: cClassTrib incompatível com o cCredPres
+,,UB122):,,,informado [nItem: 999]
+,,- Se cCredPres diferente de “03” (aquisição com destino à reciclagem):,,,
+,,- cClassTrib = 410016 (Fornecimento ou aquisição de resíduos),,,
+,,Observação 01: Consultar Tabela de Crédito Presumido do IBS e da CBS.,,,
+,,Observação 02: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.,,,
+UB122-40,55,"Se informado cCredPres da operação (tag: IBSCBS/gCredPresOper/cCredPres, id:",Obrig.,1323,Rejeição: cCredPres informado exige
+,,UB122):,,,indBemMovelUsado igual a 1 [nItem: 999]
+,,- Se cCredPres = “04” (aquisição de bens móveis usados):,,,
+,,- indBemMovelUsado não informado ou diferente de “1-Bem Móvel Usado”,,,
+,,Observação: Consultar Tabela de Crédito Presumido do IBS e da CBS.,,,
+UB122a-05,55,Se informada a Declaração de Pagamento ao Fornecedor (campo: xDecPag):,Obrig.,215,Rejeição: Falha no esquema XML
+,,- Valor informado em “xDecPag” não corresponde ao literal esperado,,,Observação: Validação realizada pelo Schema XML

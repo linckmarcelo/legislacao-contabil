@@ -1,0 +1,54 @@
+#,ID,Campo,Descrição,col4,col5,Ele,Pai,Tipo,Ocor.,Tam.,Observação,col12,col13
+324.123,UB123,gIBSCredPres,Grupo de Informações do Crédito Presumido,,,G,UB120,-,0-1,-,Grupo de Informações do Crédito Presumido do,,
+,,,referente ao IBS,,,,,,,,"IBS, quando aproveitado pelo emitente do",,
+,,,,,,,,,,,documento.,,
+,,,,,,,,,,,Observação: a obrigatoriedade ou vedação do,,
+,,,,,,,,,,,preenchimento deste grupo está condicionada ao,,
+,,,,,,,,,,,indicador “ind_gIBSCredPres” da tabela de,,
+,,,,,,,,,,,cCredPres do IBS e da CBS.,,
+324.124,UB124,pCredPres,Percentual do Crédito Presumido,,,E,UB123,N,1-1,3v2-4,,,
+324.125,UB125,vCredPres,Valor do Crédito Presumido,,,CE,UB123,N,1-1,13v2,,,
+324.126,UB126,vCredPresCondSus,"Valor do Crédito Presumido em condição
+suspensiva.",,,CE,UB123,N,1-1,13v2,"Valor do Crédito Presumido em Condição
+Suspensiva. Preencher apenas para cCredPres com",,
+,,,,,,,,,,,,,Preencher apenas para cCredPres com
+,,,,,,,,,,,,,
+,,,,,,,,,,,indicação de Condição Suspensiva.,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,Observação: preencher somente quando,,
+,,,,,,,,,,,,cCredPres=04 e tpNF=0-Entrada.,
+324.127,UB127,gCBSCredPres,Grupo de Informações do Crédito Presumido,,,G,UB120,-,0-1,,Grupo de Informações do Crédito Presumido da,,
+,,,referente,à,CBS,,,,,,"CBS, quando aproveitado pelo emitente do",,
+,,,,,,,,,,,documento.,,
+,,,,,,,,,,,Observação: a obrigatoriedade ou vedação do,,
+,,,,,,,,,,,preenchimento deste grupo está condicionada ao,,
+,,,,,,,,,,,indicador “ind_gCBSCredPres” da tabela de,,
+,,,,,,,,,,,cCredPres do IBS e da CBS.,,
+324.128,UB128,pCredPres,Percentual do Crédito Presumido,,,E,UB127,N,1-1,3v2-4,,,
+324.129,UB129,vCredPres,Valor do Crédito Presumido,,,CE,UB127,N,1-1,13v2,,,
+324.130,UB130,vCredPresCondSus,"Valor do Crédito Presumido em condição
+suspensiva.",,,CE,UB127,N,1-1,13v2,"Valor do Crédito Presumido em Condição
+Suspensiva. Preencher apenas para cCredPres com",,
+,,,,,,,,,,,,,Preencher apenas para cCredPres com
+,,,,,,,,,,,,,
+,,,,,,,,,,,indicação de Condição Suspensiva.,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,Observação: preencher somente quando,,
+,,,,,,,,,,,,cCredPres=04 e tpNF=0-Entrada.,
+324.131,UB131,gCredPresIBSZFM,Grupo para apropriação de crédito presumido de,,,CG,UB119,-,1-1,-,Observação: a obrigatoriedade ou vedação do,,
+,,,"IBS sobre o saldo devedor na ZFM (art. 450, § 1º,",,,,,,,,preenchimento deste grupo está condicionada,,
+,,,LC 214/25),,,,,,,,ao indicador “ind_gCredPresIBSZFM” da tabela,,
+,,,,,,,,,,,de CST do IBS e da CBS.,,
+324.132,UB132,competApur,"Ano e mês referência do período de apuração
+(AAAA-MM)",,,E,UB131,C,1-1,7,Informar período atual ou retroativo.,,
+324.133,UB133,tpCredPresIBSZFM,"Tipo de classificação de acordo com o art. 450, § 1º,
+da LC 214/25 para o cálculo do crédito presumido
+na ZFM",,,E,UB131,N,1-1,1,"Classificação conforme percentuais definidos no art.
+450, § 1º, da LC 214/25 para o cálculo do crédito
+presumido:
+0 - Sem Crédito Presumido
+1 - Bens de consumo final (55%)
+2 - Bens de capital (75%)
+3 - Bens intermediários (90,25%)
+4 - Bens de informática e outros definidos em
+legislação (100%)",,

@@ -1,0 +1,58 @@
+Campo,Modelo,Regra de Validação,col3,col4,Aplic.,Msg,Descrição Erro
+UB66c-10,55/65,"Se informado gCBS/gALCZFMCBS/tpALCZFMCBS = 2:
+- Número do processo na Suframa (tag: gALCZFMCBS/nProcSuframa) não informado
+ou preenchido com zeros",,,Obrig.,1192,"Rejeição: Número do processo na Suframa não
+informado [nItem: 999]"
+UB66e-10,55/65,"Se informado gCBS/gALCZFMCBS:
+- vTribRegCBS (id: UB66e) deverá ser resultante de:
+vTribRegCBS = gIBSCBS/vBC x (gALCZFMCBS/pAliqEfetRegCBS (id: UB66d) / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.",,,Obrig.,1218,"Rejeição: Valor da CBS para operação fora de áreas
+ou regimes incentivado difere do calculado [nItem:
+999]"
+,,"Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.",,,,,
+UB67-10,55/65,"Se informado grupo CBS (gCBS):
+- Valor da CBS (vCBS) deverá ser resultante de:
+vCBS = ((gIBSCBS/vBC - vRedBCCBS) x (pCBS / 100)) - vDif - vDevTrib
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Se informado grupo de redução (gCBS/gRed) a alíquota utilizada deverá
+ser a tag Alíquota Efetiva (gCBS/gRed/pAliqEfet):
+vCBS = ((gIBSCBS/vBC - vRedBCCBS) x (pAliqEfet / 100)) - vDif – vDevTrib",,,Obrig.,1069,"Rejeição: Valor da CBS difere do calculado [nItem:
+999]"
+,,"Observação 3: Se não informado algum dos campos da fórmula, deverá ser considerado",,,,,
+,,,0 (zero).,,,,
+UB68-10,55/65,Se não informado grupo da Tributação Regular (gIBSCBS/gTribRegular):,,,Obrig.,1065,"Rejeição: Classificação Tributária do IBS e da CBS
+informada obriga informação da tributação regular
+[nItem: 999]"
+,,,,,,,
+,,- Informado cClassTrib (tag: IBSCBS/cClassTrib) com indicador que exige informação,,,,,
+,,,,,,,
+,,do grupo de Tributação Regular (ind_gTribRegular = 1),,,,,
+,,,,,,,
+,,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):",,,,,
+UB68-11,55/65,"Se informado grupo da Tributação Regular (gIBSCBS/gTribRegular):
+- Informado cClassTrib (tag: IBSCBS/cClassTrib) com indicador que não permite
+informação do grupo de Tributação Regular (ind_gTribRegular = 0)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",,,Obrig.,1114,"Rejeição: Classificação Tributária do IBS e da CBS
+informada não permite informação da tributação
+regular [nItem: 999]"
+UB69-10,55/65,"Se informado grupo da Tributação Regular (gIBSCBS/gTribRegular):
+- CST Regular (tag: gTribRegular/CSTReg) inexistente
+Observação: Consultar Tabela de Indicadores de CST do IBS e CBS.",,,Obrig.,1066,"Rejeição: CST do IBS e da CBS informado no grupo
+de tributação regular inexistente [nItem: 999]"
+UB70-10,55/65,"Se informado grupo da Tributação Regular (gIBSCBS/gTribRegular):
+- cClassTrib Regular (tag: gTribRegular/cClassTribReg) inexistente
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",,,Obrig.,1067,"Rejeição: Classificação Tributária do IBS e da CBS
+informada no grupo de tributação regular inexistente
+[nItem: 999]"
+UB72-10,55/65,"Se informado grupo da Tributação Regular (gIBSCBS/gTribRegular):
+- Valor do Tributo Regular do IBS Estadual (vTribRegIBSUF) deve ser resultante da
+Base de Cálculo x Alíquota Efetiva Regular do IBS do Estado:
+vTribRegIBSUF = gIBSCBS/vBC x (gTribRegular/pAliqEfetRegIBSUF / 100)
+Observação: Aceitar uma tolerância de 0,01 a mais ou a menos",,,Obrig.,1040,"Rejeição: Valor do Tributo Regular da UF difere do
+calculado [nItem: 999]"
+UB72b-10,55/65,"Se informado o grupo Tributação Regular (gIBSCBS/gTribRegular):
+- Valor do Tributo Regular do IBS Municipal (vTribRegIBSMun) deve ser resultante da
+Base de Cálculo x Alíquota Efetiva Regular do IBS do Município:
+vTribRegIBSMun = gIBSCBS/vBC x (gTribRegular/pAliqEfetRegIBSMun / 100)
+Observação: Aceitar uma tolerância de 0,01 a mais ou a menos.",,,Obrig.,1051,"Rejeição: Valor do Tributo Regular do Município difere
+do calculado [nItem: 999]"

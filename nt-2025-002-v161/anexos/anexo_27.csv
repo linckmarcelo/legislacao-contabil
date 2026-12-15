@@ -1,0 +1,43 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,Tam.,Observação
+324.23,UB23,vDif,Valor do Diferimento,E,UB21,N,1-1,13v2,
+324.24,UB24,gDevTrib,Grupo de Informações da devolução de tributos,G,UB17,-,0-1,-,Grupo usado para registrar a devolução de tributos
+,,,,,,,,,"no fornecimento de energia elétrica, água, esgoto,"
+,,,,,,,,,gás natural e em outras hipóteses definidas no
+,,,,,,,,,regulamento.
+324.24a,UB24a,pDevTrib,Percentual de devolução do IBS da UF,E,UB24,N,0-1,3v2-4,"Percentual de devolução do IBS da UF, conforme
+LC 214/25 art. 118."
+324.25,UB25,vDevTrib,Valor do tributo devolvido,E,UB24,N,1-1,13v2,Valor do tributo devolvido (“cashback” de desconto
+,,,,,,,,,na própria Nota Fiscal / Fatura)
+324.26,UB26,gRed,Grupo de informações da redução da alíquota,G,UB17,-,0-1,-,Observação: a obrigatoriedade ou vedação do
+,,,,,,,,,preenchimento deste grupo está condicionada
+,,,,,,,,,ao indicador “ind_gRed” da tabela de CST do
+,,,,,,,,,IBS e da CBS.
+324.27,UB27,pRedAliq,Percentual da redução de alíquota do cClassTrib,E,UB26,N,1-1,3v2-4,
+324.28,UB28,pAliqEfet,Alíquota Efetiva do IBS de competência das UF que,E,UB26,N,1-1,3v2-4,"Alíquota efetiva, após aplicação da redução de"
+,,,será aplicada à Base de Cálculo (em percentual),,,,,,"alíquota, incluindo o gCompraGov/pRedutor, se"
+,,,,,,,,,houver.
+,,-x-,,,,,,,
+324.35,UB35,vIBSUF,Valor do IBS de competência da UF,E,UB17,N,1-1,13v2,
+324.36,UB36,gIBSMun,Grupo de Informações do IBS para o município,G,UB15,-,1-1,-,
+324.37,UB37,pIBSMun,Alíquota do IBS de competência do Município (em,E,UB36,N,1-1,3v2-4,Alíquota vigente do IBS do Município.
+,,,percentual),,,,,,Preencher de acordo com a tabela de alíquotas do
+,,,,,,,,,IBS e CBS.
+324.40,UB40,gDif,Grupo de Informações do Diferimento,G,UB36,,0-1,,Observação: a obrigatoriedade ou vedação do
+,,,,,,,,,preenchimento deste grupo está condicionada
+,,,,,,,,,ao indicador “ind_gDif” da tabela de CST do IBS
+,,,,,,,,,e da CBS.
+324.41,UB41,pDif,Percentual do diferimento,E,UB40,N,1-1,3v2-4,
+324.42,UB42,vDif,Valor do Diferimento,E,UB40,N,1-1,13v2,
+324.43,UB43,gDevTrib,Grupo de Informações da devolução de tributos,G,UB36,,0-1,,Grupo usado para registrar a devolução de tributos
+,,,,,,,,,"no fornecimento de energia elétrica, água, esgoto,"
+,,,,,,,,,gás natural e em outras hipóteses definidas no
+,,,,,,,,,regulamento.
+324.43a,UB43a,pDevTrib,Percentual de devolução do IBS do Município,E,UB43,N,0-1,3v2-4,"Percentual de devolução do IBS do Município,
+conforme LC 214/25 art. 118."
+324.44,UB44,vDevTrib,Valor do tributo devolvido,E,UB43,N,1-1,13v2,Valor do tributo devolvido (“cashback” de desconto
+,,,,,,,,,na própria Nota Fiscal / Fatura)
+324.45,UB45,gRed,Grupo de informações da redução da alíquota,G,UB36,-,0-1,-,Observação: a obrigatoriedade ou vedação do
+,,,,,,,,,preenchimento deste grupo está condicionada
+,,,,,,,,,ao indicador “ind_gRed” da tabela de CST do
+,,,,,,,,,IBS e da CBS.
+324.46,UB46,pRedAliq,Percentual da redução de alíquota do cClassTrib,E,UB45,N,1-1,3v2-4,

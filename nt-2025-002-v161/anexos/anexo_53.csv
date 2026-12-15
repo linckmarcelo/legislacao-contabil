@@ -1,0 +1,46 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+I07-20,55,Se informado nDPI (id: I07):,Obrig.,1304,Rejeição: Número do DPI inválido [nItem: 999]
+,,- Número do DPI inválido,,,
+,,"Observação: O cálculo do DV segue padrão do Módulo 11, o mesmo utilizado no cálculo",,,
+,,"do DV da Chave de Acesso, explicado na seção 2.2.6.2 do MOC.",,,
+I07-30,55,Se informado nDPI (id: I07):,Obrig.,1305,Rejeição: Grupo do Imposto de Importação não
+,,- Grupo do Imposto de Importação (id: P01) não informado,,,informado [nItem: 999]
+I08-140,55,"Para NF-e com as finalidades abaixo, somente serão aceitos CFOPs de devolução de
+mercadoria:
+- Devolução de mercadoria (tag: finNFe = 4);
+- ou Nota de Crédito (tag: finNFe=5) do tipo “03=Retorno por Recusa Total na Entrega
+ou Por Não Localização do Destinatário na Tentativa de Entrega” (tag:
+tpNFCredito=03);
+- ou Nota de Crédito (tag: finNFe=5) do tipo “06=Retorno por Recusa Parcial na Entrega”
+(tag: tpNFCredito=06);
+- ou Nota de Débito (tag: finNFe=6) do tipo tpNFDebito=”09-Retorno por recusa parcial
+na entrega.
+Observação 1: Vide relação de CFOP de devolução de mercadoria na tabela de apoio
+publicada no Portal da NF-e (Tabela CFOP, indDevol=1).
+Exceção 1: Aceitar os CFOP 1.949 e 2.949. (alterado na NT 2026.009)
+Exceção 2: Aceitar os CFOP 5.949 e 6.949 na devolução simbólica de gás natural (NCM
+27112100) nos termos do Ajuste SINIEF nº 22/21 (NT 2021.004)",Obrig.,327,"Rejeição: CFOP inválido para Nota Fiscal de devolução
+ou de retorno de mercadoria [nItem: 999]"
+I08-141,55,"Se informado CRT (id:C21) igual 4-MEI e idDest<>3:
+- Se Nota de Devolução (tag: finNFe=4)
+ou tpNFCredito=”03-Retorno por Recusa Total na Entrega”
+ou tpNFCredito=”06-Retorno por Recusa Parcial na Entrega”
+ou tpNFDebito=”09-Retorno por recusa parcial na entrega:
+- Somente serão aceitos CFOP 1.202, 1.553, 2.202, 2.553, 5.202 e 6.202.",Obrig.,1179,"Rejeição: CFOP inválido para Nota Fiscal de devolução
+ou de retorno de mercadoria emitida por MEI [nItem:
+999]"
+I08-144,55,"Para as NF-e que não tem a finalidade de devolução de mercadoria (tag: finNFe não é “2""
+nem “4""), não serão aceitos CFOP de devolução de mercadoria. (NT 2013/005)
+Exceção 1: Esta regra não se aplica para Nota de Crédito (tag: finNFe=5) dos tipos:
+- 03=Retorno por Recusa Total na Entrega ou Por Não Localização do Destinatário na
+Tentativa de Entrega” (tag: tpNFCredito=03);
+- 04=Redução de valores (tag: tpNFCredito=04);
+- 06=Retorno por Recusa Parcial na Entrega” (tag: tpNFCredito=06).
+Exceção 2: Esta regra não se aplica para Nota de Débito (tag: finNFe=6) do tipo:
+- 09-Retorno por recusa parcial na entrega.
+Observação: Vide relação de CFOP de devolução de mercadoria na tabela de apoio
+publicada no Portal da NF-e (Tabela CFOP, indDevol=1). (NT 2015.002)",Obrig.,328,"Rejeição: CFOP de devolução de mercadoria para NF-e
+que não é de devolução ou de retorno de mercadoria
+[nItem: 999]"
+I17c-10,65,Se informado indBemMovelUsado:,Obrig.,1306,Rejeição: Indicador de Bem Móvel Usado não permitido
+,,- Modelo igual a 65,,,na NFC-e modelo 65 [nItem: 999]

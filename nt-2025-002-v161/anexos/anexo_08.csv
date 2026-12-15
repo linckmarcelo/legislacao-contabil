@@ -1,0 +1,11 @@
+#,Campo,Ele,Pai,Tipo,Ocor.,Tam.,Descrição/Observação
+AR06b,dhRecbto,E,AR01,D,1-1,,Preenchido com a data e hora do processamento (informado também no caso de rejeição).
+,,,,,,,Formato: “AAAA-MM-DDThh:mm:ssTZD” (UTC - Universal Coordinated Time).
+AR07,infRec,CG,AR01,-,0-1,-,Dados do Recibo do Lote (Só é gerado se o Lote for aceito e o processamento for assíncrono)
+AR08,nRec,E,AR07,N,1-1,15,Número do Recibo gerado pelo Portal da Secretaria de Fazenda Estadual (vide item 5.5).
+AR10,tMed,E,AR07,N,1-1,Nv1-4,Tempo médio de resposta do serviço (em segundos) dos últimos 5 minutos (vide item 5.7).
+,,,,,,,"Nota: Caso o tempo médio de resposta fique abaixo de 1 (um) segundo, o tempo será informado como 1 segundo. Arre-"
+,,,,,,,dondar as frações de segundos para cima.
+,-x-,,,,,,
+AR11,protNFe,CG,AR01,-,0-1,-,Dados do Protocolo de recebimento da NF-e gerado no caso do processamento síncrono do Lote de NF-e. Ver descrição
+,,,,,,,do “protNFe” no item 4.2.2.

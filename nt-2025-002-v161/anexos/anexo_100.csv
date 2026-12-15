@@ -1,0 +1,50 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+W16-10,55/65,"Total do vNF (id:W16) difere do somatório de:
+(+) vProd (id:W07)
+(-) vDesc (id:W10)
+(-) vICMSDeson (id:W04a)
+(+) vST (id:W06)
+(+) vFCPST (id:W06a)
+(+) vICMSMonoReten (id:W06d)
+(+) vFrete (id:W08)
+(+) vSeg (id:W09)
+(+) vOutro (id:W15)
+(+) vII (id:W11)
+(+) vIPI (id:W12)
+(+) vIPIDevol (id: W12a)
+(+) vServ (id:W18) (*3) (NT 2011/005)
+(+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
+(+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1 (NT
+2020.005)
+Exceção 1: Faturamento direto de veículos novos:
+Se informada operação de Faturamento Direto para veículos novos (tpOp = 2, id:J02):
+- Total do vNF (id:W16) difere do somatório de:
+(+) vProd (id:W07)
+(-) vDesc (id:W10)
+(-) vICMSDeson (id:W04a)
+(+) vFrete (id:W08)
+(+) vSeg (id:W09)
+(+) vOutro (id:W15)
+(+) vII (id:W11)
+(+) vIPI (id:W12)
+(+) vServ (id:W18) (*3) (NT 2011/005)
+(+) vPIS (id: R06, campo: PISST/vPIS), se indSomaPISST=1
+(+) vCofins (id: T06, campo: COFINSST/vCOFINS), se indSomaCOFINSST =1
+Exceção 2: Esta regra não se aplica nas operações de importação (CFOP inicia com “3"").
+Exceção 3: Não rejeitar caso não tenha sido subtraído o vICMSDeson (N28a) do valor
+total da NF-e nos itens com indDeduzDeson = 0 (N28b) ou não preenchidos.
+Exceção 4: Não considerar o vII (id: W11) no cálculo nas operações de internação
+(campo nDPI informado).",,Facult.,610,"Rejeição: Total da NF difere do somatório dos Valores
+que compõem o valor Total da NF"
+,,Exceção 4: Não considerar o vII (id: W11) no cálculo nas operações de internação,,,,
+,,,,,,
+,,,(campo nDPI informado).,,,
+,,,,,,
+W31-10,55/65,"Se grupo de totais do IS (tag: total/ISTot) informado:
+- Nenhum item possui Imposto Seletivo informado",,Obrig.,1073,Rejeição: Total de IS informado indevidamente
+W31-20,55/65,"Se grupo de totais do IS (tag: total/ISTot) não informado:
+- Pelo menos um item possui Imposto Seletivo informado",,Obrig.,1117,Rejeição: Total de IS não informado
+W33-10,55/65,"O total do Imposto Seletivo (tag: total/ISTot) deverá ser a soma dos campos vIS
+informados nos itens (tag: det/imposto/IS/vIS).
+Nota: Implementação Futura.",,Obrig.,1075,"Rejeição: Total do Imposto Seletivo difere da soma dos
+itens"

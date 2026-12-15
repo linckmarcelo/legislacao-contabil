@@ -1,0 +1,51 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+*** Tributação Monofásica: CBS Ad Rem,,,,,
+UB95a-10,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) menor ou igual a 2026:
+- Informado indevidamente o grupo gCBSMonoAdRem (id: UB95a)
+Exceção: Essa regra não se aplica para a CBS no ambiente de Homologação.",Obrig.,1245,"Rejeição: Tributação Monofásica Ad Rem da CBS
+informada indevidamente [nItem: 999]
+Observação: Tributação Monofásica do IBS e CBS:
+Ano IBS CBS
+2026 AdValorem AdValorem
+2027 AdValorem AdRem
+2028 AdValorem AdRem
+2029 AdRem AdRem"
+UB95a-20,55/65,"Se informado o grupo de Tributação Monofásica do IBS e CBS (id: UB84, grupo:
+gIBSCBSMono):
+- Se ano da data de emissão (id: B09, tag: dhEmi) maior que 2026:
+- Se cClassTrib possui ind_gMonoPadrao=1 ou ind_gMonoReten=1 ou
+ind_gMonoRet=1 ou ind_gpBioDiferenca=1:
+- Não informado o grupo gCBSMonoAdRem (id: UB95a)
+Exceção 1: Não se aplica para as condições abaixo caso exista NF-e/NFC-e
+Referenciada no cabeçalho (grupo: NFref, id: BA01) com data de emissão anterior a
+2027:
+- finNFe=”2-NFe Complementar”
+- ou finNFe=”4-Devolução de mercadorias”
+- ou tpNFCredito=”03-Retorno por recusa total na entrega ou por não localização do
+destinatário na tentativa de entrega”
+Exceção 2: Não se aplica para as condições abaixo caso exista NF-e/NFC-e
+Referenciada no Item (grupo: DFeReferenciado, id: VC01) com data de emissão
+anterior a 2027:
+- finNFe=”4-Devolução de mercadorias”
+- ou tpNFCredito=”06=Retorno por recusa parcial na entrega”
+- ou tpNFDebito=”09=Retorno por recusa parcial na entrega”
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1246,"Rejeição: Não informada Tributação Monofásica Ad
+Rem da CBS [nItem: 999]
+Observação: Vide tabela acima."
+UB96-10,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que exige Tributação Monofásica Padrão de
+Combustível (ind_gMonoPadrao = 1):
+- Não informado o grupo gMonoPadrao da CBS Ad Rem (id: UB96, grupo:
+gCBSMonoAdRem/gMonoPadrao)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1247,"Rejeição: Não informada a Tributação Monofásica
+Padrão de Combustível da CBS Ad Rem [nItem: 999]"
+UB96-20,55/65,"Se informado o grupo gCBSMonoAdRem (id: UB95a):
+- Se cClassTrib possui indicador que não permite Tributação Monofásica Padrão de
+Combustível (ind_gMonoPadrao = 0):
+- Informado indevidamente o grupo gMonoPadrao da CBS Ad Rem (id: UB96, grupo:
+gCBSMonoAdRem/gMonoPadrao).
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1248,"Rejeição: Informada indevidamente a Tributação
+Monofásica Padrão de Combustível da CBS Ad Rem
+[nItem: 999]"

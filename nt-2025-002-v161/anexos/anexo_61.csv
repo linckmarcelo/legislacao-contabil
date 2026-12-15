@@ -1,0 +1,9 @@
+tpNFCredito,col1,col2,cClassTrib
+01=Multa e Juros,,,Não limitar
+"02=Apropriação de crédito presumido de IBS sobre o saldo devedor
+na ZFM (art. 450, § 1º, LC 214/25)",,,810001
+"03=Retorno por recusa total na entrega ou por não localização do
+destinatário na tentativa de entrega",,,Não limitar
+04=Redução de valores,ou quantidades,,Não limitar
+05=Transferência de crédito na sucessão,,,800001
+06=Retorno por recusa parcial na entrega,,,Não limitar

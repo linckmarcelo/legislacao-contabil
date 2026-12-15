@@ -1,0 +1,11 @@
+#,col1,ID,col3,Campo,col5,Descrição,col7,col8,Ele,col10,col11,Pai,Tipo,col14,col15,Ocor.,col17,col18,Tam.,Observação
+79b,,E20,,cCIBObra,,Código do CIB-Obras - Cadastro,,,E,,,E01,C,,,0-1,,,12,Informar o número do CNO ou o código do CIB-Obras.
+,,,,,,Imobiliário Brasileiro para Obras,,,,,,,,,,,,,,
+,,,,,,"(Sinter), ou número do CNO - Cadastro",,,,,,,,,,,,,,
+,,,,,,Nacional de Obras,,,,,,,,,,,,,,
+79c,,E21,,gIdentificacaoAdicional,,Grupo de informações de,,,,G,,E01,,-,,,0-1,,,
+,,,,,,Identificação Adicional,,,,,,,,,,,,,,
+79d,,E22,,CPFAdicional,,CPF do Destinatário,,,CE,,,E21,N,,,1-1,,,11,Observação: permitido informar quando o Destinatário for
+,,,,,,,,,,,,,,,,,,,,identificado pelo CNPJ.
+79e,,E23,,CNPJAdicional,,CNPJ do Destinatário,,,CE,,,E21,C,,,1-1,,,14,Observação: permitido informar quando o Destinatário for
+,,,,,,,,,,,,,,,,,,,,identificado pelo CPF.

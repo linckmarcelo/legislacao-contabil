@@ -1,0 +1,47 @@
+#,ID,Campo,Descrição,col4,col5,Ele,Pai,Tipo,Ocor.,Tam.,Observação,col12,col13
+,,,,,,,,,,,Informar caso pBio seja diferente do,,
+,,,,,,,,,,,pBioObrigatório.,,
+,,,,,,,,,,,Observação: a obrigatoriedade ou vedação do,,
+,,,,,,,,,,,preenchimento deste grupo está condicionada ao,,
+,,,,,,,,,,,indicador “ind_gpBioDiferenca” da tabela,,
+,,,,,,,,,,,cClassTrib do IBS e da CBS.,,
+324.99a,UB99a,qBCBioComb,"Quantidade de Biocombustível (EAC) a recolher ou
+a ressarcir",,,E,UB99,N,1-1,11v0-4,,,
+324.99b,UB99b,vCBSDiferenca,"Valor da CBS correspondente a diferença em
+relação ao pBioObrigatorio",,,E,UB99,N,1-1,13v2,"Se
+Se",cClassTrib,"= 620004: valor a ser recolhido
+= 620005: valor a ser ressarcido"
+,,,,,,,,,,,,cClassTrib,
+*** CBS Monofásica Ad Valorem,,,,,,,,,,,,,
+324.100,UB100,gCBSMonoAdValorem,Grupo de informações da Tributação Monofásica,,,CG,UB95,CG,0-1,,Observação: a obrigatoriedade ou vedação do,,
+,,,Ad Valorem da CBS,,,,,,,,preenchimento deste grupo está condicionada ao,,
+,,,,,,,,,,,"ano corrente, conforme estabelecido na",,
+,,,,,,,,,,,legislação.,,
+324.101,UB101,gMonoPadrao,Grupo de informações da Tributação Monofásica,,,G,UB100,G,0-1,,Observação: a obrigatoriedade ou vedação do,,
+,,,Padrão,,,,,,,,preenchimento deste grupo está condicionada ao,,
+,,,,,,,,,,,indicador “ind_gMonoPadrao” da tabela de,,
+,,,,,,,,,,,cClassTrib do IBS e da CBS.,,
+324.101a,UB101a,vBCMono,Valor tributado na monofasia,,,E,UB101,N,1-1,13v2,,,
+324.101b,UB101b,pAliqMonoCBS,Alíquota ad valorem da CBS,(em percentual),,E,UB101,N,1-1,3v2-4,,,
+324.101c,UB101c,vCBSMono,Valor da CBS monofásica,,,R,UB101,N,1-1,13v2,,,
+324.102,UB102,gMonoReten,Grupo de informações da Tributação Monofásica,,,G,UB100,G,0-1,,Uso em operações com combustíveis derivados,,
+,,,Sujeita à Retenção,,,,,,,,de petróleo (Gasolina A) [ou *Óleo Diesel A*] para,,
+,,,,,,,,,,,retenção do imposto sobre o biocombustível a,,
+,,,,,,,,,,,ser misturado. Art. 178 da LC 214/2025.,,
+,,,,,,,,,,,Observação: a obrigatoriedade ou vedação do,,
+,,,,,,,,,,,preenchimento deste grupo está condicionada ao,,
+,,,,,,,,,,,indicador “ind_gMonoReten” da tabela de,,
+,,,,,,,,,,,cClassTrib do IBS e da CBS.,,
+324.102a,UB102a,vBCMonoReten,Valor tributado sujeito à retenção na monofasia,,,E,UB102,N,1-1,13v2,,,
+324.102b,UB102b,pAliqMonoReten,"Alíquota ad valorem da CBS sujeito à retenção (em
+percentual)",,,E,UB102,N,1-1,3v2-4,,,
+,,,percentual),,,,,,,,,,
+324.102c,UB102c,vCBSMonoReten,Valor da CBS monofásica sujeita à retenção,,,E,UB102,N,1-1,13v2,"Valor da CBS com retenção, a ser somado ao valor
+de CBS a ser recolhida.",,
+324.103,UB103,gMonoRet,Grupo de informações da Tributação Monofásica,,,G,UB100,G,0-1,,Tributação monofásica própria sobre,,
+,,,Retida Anteriormente,,,,,,,,combustíveis cobrada anteriormente,,
+,,,,,,,,,,,Observação: a obrigatoriedade ou vedação do,,
+,,,,,,,,,,,preenchimento deste grupo está condicionada ao,,
+,,,,,,,,,,,indicador “ind_gMonoRet” da tabela cClassTrib,,
+,,,,,,,,,,,do IBS e da CBS.,,
+324.103a,UB103a,vCBSMonoRet,Valor da CBS retida anteriormente,,,E,UB103,N,1-1,13v2,,,

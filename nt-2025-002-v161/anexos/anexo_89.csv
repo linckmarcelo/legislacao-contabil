@@ -1,0 +1,54 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro,col6,col7,col8
+UB104b-10,55/65,"Se informado o grupo gpBioDiferenca da CBS Ad Valorem (id: UB104, grupo:
+gCBSMonoAdValorem/gpBioDiferenca):
+- vCBSDiferenca da CBS Ad Valorem (id:UB104b) deve ser resultante de:
+vCBSDiferenca = qBCBioComb (id: UB104a) × vRefBioComb × (pAliqCBSBioComb /
+100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
+IBS e CBS conforme produto (a ser publicada).
+Observação 3: Consultar Tabela de Valores de Referência da Tributação Monofásica do
+IBS e CBS conforme produto (vRefBioComb) (a ser publicada).
+Observação 4: Implementação Futura.",Obrig.,1272,"Rejeição: Valor da CBS Monofásica Ad Valorem
+correspondente a diferença em relação ao
+pBioObrigatorio difere do calculado [nItem: 999]",,,
+*** Tributação Monofásica: Totais,,,,,,,,
+UB105a-10,55/65,"Se informado grupo do IBS e CBS monofásico (grupo: gIBSCBSMono):
+- Valor total do IBS Monofásico do item (tag: vTotIBSMonoItem) deverá ser resultante
+de:
+vTotIBSMonoItem = vIBSMono + vIBSMonoReten
+Observação 01: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 02: Implementação futura.",Obrig.,1070,"Rejeição: Valor do IBS monofásico difere do calculado
+[nItem: 999]",,,
+UB105b-10,55/65,"Se informado grupo do IBS e CBS monofásico (grupo: gIBSCBSMono):
+- O valor total da CBS Monofásica do item (tag: vTotCBSMonoItem) deverá ser
+resultante de:
+vTotCBSMonoItem = vCBSMono + vCBSMonoReten
+Observação 01: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 02: Implementação futura.",Obrig.,1071,"Rejeição: Valor da CBS monofásico difere do
+calculado [nItem: 999]",,,
+*** Tributação Monofásica: Fim,,,,,,,,
+UB106-30,55,"Se informado grupo IBSCBS\gTransfCred:
+- finNFe <> “6-Nota de Débito” e finNFe <> “5-Nota de Crédito”",Obrig,1133,Rejeição: Finalidade de Emissão da Nota Fiscal,,,
+,,,,,incompatível com o Grupo de Transferência de Crédito,,,
+,,,,,[nItem: 999],,,
+UB106-31,55,"Se informado grupo IBSCBS\gTransfCred:
+- tpNFDebito <> ”05-Transferência de crédito de sucessão”
+e tpNFDebito <> “01-Transferência de créditos para Cooperativas”
+e tpNFCredito <> ”05-Transferência de crédito na sucessão”",Obrig,1168,Rejeição: Tipo de Nota de Débito ou Crédito,,,
+,,,,,incompatível com o Grupo de Transferência de Crédito,,,
+,,,,,[nItem: 999],,,
+UB106-40,55,"Se informado grupo IBSCBS\gTransfCred:
+- O valor do IBS (tag: gTransfCred\vIBS) ou da CBS (tag: gTransfCred\vCBS) deve ser
+maior que 0.",Obrig.,1129,"Rejeição: Valor do IBS ou da CBS deve ser maior que
+zero na transferência de crédito. [nItem: 999]",,,
+UB112-10,55/65,"Se CST possui indicador que veda o preenchimento do grupo de ajuste de competência
+(ind_gAjusteCompet = 0):
+- Grupo “gAjusteCompet” (id: UB112) informado indevidamente
+Observação: Consultar tabela de CST.",Obrig.,1169,"Rejeição: Grupo de Ajuste de Competência informado
+indevidamente [nItem: 999]",,,
+UB112-20,55,"Se CST possui indicador que obriga o preenchimento do grupo de ajuste de competência:
+(ind_gAjusteCompet = 1):
+- Não informado grupo “gAjusteCompet” (id: UB112)
+Observação: Consultar tabela de CST.",Obrig.,1170,"Rejeição: Grupo de Ajuste de Competência não
+informado [nItem: 999]",,,

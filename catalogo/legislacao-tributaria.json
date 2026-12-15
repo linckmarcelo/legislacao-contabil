@@ -1004,6 +1004,33 @@
       "no_repo": true
     },
     {
+      "codigo": "Ato Técnico Conjunto RFB/CGIBS 13/2026",
+      "titulo": "Aprova documentação técnica da NF-e modelo 55 e NFC-e modelo 65 para IBS/CBS: NT 2026.005 v1.01 (RTC — Simples Nacional); NT 2026.006 v1.02 (RTC — Vinculação com Transação de Pagamento do DF-e). Assinado em 30/11/2026.",
+      "familia": "ATO-TECNICO-CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "nf-e",
+        "nfc-e",
+        "simples-nacional",
+        "ibs",
+        "cbs",
+        "especificacao-tecnica"
+      ],
+      "data": "2026-11-30",
+      "pasta_repo": "ato-tecnico-conjunto-13-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ATC 13",
+        "NT 2026.005",
+        "NT 2026.006",
+        "Simples Nacional",
+        "DF-e",
+        "vinculação pagamento"
+      ],
+      "no_repo": true
+    },
+    {
       "codigo": "Portaria MF 3.543/2026",
       "titulo": "Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis)",
       "familia": "PORTARIA",
@@ -1094,36 +1121,35 @@
       "no_repo": true
     },
     {
-      "codigo": "Ato Técnico Conjunto RFB/CGIBS 13/2026",
-      "titulo": "Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, leiautes e regras de validação) de documentos fiscais eletrônicos — DF-e (NF-e, CT-e, NFCom, BP-e, NF3-e, NFAg, NFGas), NFS-e e DeRE — para implementação do IBS e da CBS, com entrada em produção prevista para 14/12/2026",
-      "familia": "ATO CONJUNTO",
+      "codigo": "NT NF-e 2025.002 v1.61",
+      "titulo": "Nota Técnica 2025.002-RTC v1.61 (dez/2026) — Adequações NF-e/NFC-e à Reforma Tributária do Consumo: tipos básicos de tributação, Código de Classificação Tributária IBS/CBS, Finalidade Débito/Crédito, padrões de numeração, leiaute completo modelos 55 e 65 com novos grupos IBS/CBS/IS, regras de validação. 107 anexos CSV. SUBSTITUI a v1.60.",
+      "familia": "NT",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-02",
-      "pasta_repo": "ato-tecnico-conjunto-13-2026",
-      "situacao": "vigente",
-      "tags": [
+        "nf-e",
+        "nfc-e",
         "ibs",
         "cbs",
-        "documentos-fiscais-eletronicos",
-        "nf-e",
-        "ct-e",
-        "nfcom",
-        "bp-e",
-        "nf3-e",
-        "nfag",
-        "nfgas",
-        "nfs-e",
-        "dere",
-        "rfb-sufis-cgibs",
-        "producao-14-12-2026",
-        "pendente-conversao"
+        "especificacao-tecnica"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13/2026, assinado em 30/11/2026 e publicado no DOU em 02/12/2026. Fontes: https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf ; https://abmes.org.br/legislacoes/ato-tecnico-conjunto-rfb-sufis-cgbs-diretoria-executiva-no-13-5714 ; https://cgibs.gov.br/atos-tecnicos-conjuntos . Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
+      "data": "2026-12-01",
+      "pasta_repo": "nt-2025-002-v161",
+      "situacao": "vigente",
+      "tags": [
+        "NF-e",
+        "NFC-e",
+        "v1.61",
+        "IBS",
+        "CBS",
+        "ERP",
+        "cClassTrib",
+        "RTC",
+        "ENCAT",
+        "SEFAZ",
+        "supersedes-v1.60"
+      ],
+      "no_repo": true
     },
     {
       "codigo": "Decreto 13.194/2026",
@@ -1205,34 +1231,33 @@
     },
     {
       "codigo": "Ato Técnico Conjunto RFB/CGIBS 14/2026",
-      "titulo": "Aprova, pela RFB e pelo CGIBS, a documentação técnica (notas técnicas, eventos, DANFE e manual do QR Code) da NF-e (modelo 55), da NFC-e (modelo 65) e do BP-e (modelo 63) para fins do IBS e da CBS",
-      "familia": "ATO CONJUNTO",
+      "titulo": "Aprova documentação técnica da NF-e modelo 55 e NFC-e modelo 65 com QR Code (IBS/CBS). Assinado em 03/12/2026.",
+      "familia": "ATO-TECNICO-CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
+        "nf-e",
+        "nfc-e",
+        "qr-code",
+        "ibs",
+        "cbs",
+        "especificacao-tecnica"
       ],
-      "data": "2026-12-04",
+      "data": "2026-12-03",
       "pasta_repo": "ato-tecnico-conjunto-14-2026",
       "situacao": "vigente",
       "tags": [
-        "ibs",
-        "cbs",
-        "nf-e",
-        "nfc-e",
-        "bp-e",
-        "danfe",
-        "qrcode",
-        "documentos-fiscais-eletronicos",
-        "rfb-sufis-cgibs",
-        "pendente-conversao"
+        "ATC 14",
+        "QR Code",
+        "NF-e",
+        "NFC-e",
+        "validação"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS nº 14/2026, assinado em 03/12/2026 e publicado no DOU — Edição Extra — de 04/12/2026. Fonte: https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-notas-tecnicas-de-nf-e-nfc-108009 . Confirmar PDF oficial em https://cgibs.gov.br/atos-tecnicos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-05 pela rotina 'Watch reforma tributária — pendências repo'."
+      "no_repo": true
     },
     {
       "codigo": "NT NF-e 2025.002 v1.60",
-      "titulo": "NF-e/NFC-e: versão 1.60 da NT 2025.002-RTC amplia flexibilidade para IBS/CBS/IS (novos campos opcionais, correção de validações, cronograma 14/12/2026, 22/03/2027 e 26/04/2027)",
+      "titulo": "NF-e/NFC-e: versão 1.60 da NT 2025.002-RTC amplia flexibilidade para IBS/CBS/IS (novos campos opcionais, correção de validações, cronograma 14/12/2026, 22/03/2027 e 26/04/2027) — SUBSTITUÍDA pela v1.61 (dez/2026).",
       "familia": "NT",
       "ambito": "federal",
       "assunto": [
@@ -1241,7 +1266,7 @@
       ],
       "data": "2026-12-04",
       "pasta_repo": "nt-2025-002-v160",
-      "situacao": "vigente",
+      "situacao": "superseded",
       "tags": [
         "nf-e",
         "nfc-e",
@@ -1254,7 +1279,8 @@
         "split-payment",
         "v1.60"
       ],
-      "no_repo": true
+      "no_repo": true,
+      "superseded_by": "NT NF-e 2025.002 v1.61"
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 10/2026",
@@ -1317,32 +1343,27 @@
       "no_repo": true
     },
     {
-      "codigo": "NT NF-e 2025.002 v1.61",
-      "titulo": "NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189)",
-      "familia": "NT",
+      "codigo": "Ato Técnico Conjunto RFB/CGIBS 15/2026",
+      "titulo": "Aprova a NT SE/CGNFS-e nº 008 v1.03 da Nota Fiscal de Serviço Eletrônica (NFS-e) para IBS/CBS. Assinado em 09/12/2026.",
+      "familia": "ATO-TECNICO-CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-09",
-      "pasta_repo": "nt-2025-002-v161",
-      "situacao": "vigente",
-      "tags": [
-        "nf-e",
-        "nfc-e",
+        "nfs-e",
         "ibs",
         "cbs",
-        "imposto-seletivo",
-        "nota-tecnica",
-        "rtc",
-        "reforma-tributaria",
-        "credito-presumido",
-        "v1.61",
-        "pendente-conversao"
+        "especificacao-tecnica"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial da NT para rodar converter.py. Nota Técnica 2025.002, versão 1.61 (RTC), publicada no Portal da NF-e em 09/12/2026. Promove ajustes em regras de validação: cria a regra UB122-12 para códigos de crédito presumido, altera outras regras e remove as validações responsáveis pelas rejeições 1188 e 1189 — vigência imediata em produção. Fonte: https://dfe-portal.svrs.rs.gov.br/NFe/Documentos . Detectada automaticamente em 2026-12-11 pela rotina 'Watch reforma tributária — pendências repo'."
+      "data": "2026-12-09",
+      "pasta_repo": "ato-tecnico-conjunto-15-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ATC 15",
+        "NFS-e",
+        "NT SE/CGNFS-e 008 v1.03",
+        "serviços"
+      ],
+      "no_repo": true
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 11/2026",
@@ -1371,33 +1392,6 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Conjunto RFB/CGIBS nº 11, assinado em 09/12/2026 e publicado no DOU em 11/12/2026 (Seção 1). Estabelece como estimar e comprovar o valor de mercado de imóveis sem valor de referência no Sinter em 31/12/2026, para fixação do redutor de ajuste do IBS e da CBS nas operações com bens imóveis, bem como hipóteses de revisão fiscal. Fontes: https://atlaspublico.com.br/noticias/receita-e-cgibs-definem-como-estimar-e-comprovar-o-valor-de-109931 e https://carmelitas.com.br/2026/12/11/ibs-e-cbs-sobre-imoveis-nova-regra-para-calcular-o-redutor-de-ajuste-em-2027/ . Confirmar PDF oficial em https://cgibs.gov.br/atos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-13 pela rotina 'Watch reforma tributária — pendências repo'."
-    },
-    {
-      "codigo": "Ato Técnico Conjunto RFB/CGIBS 15/2026",
-      "titulo": "Aprova, pela RFB e pelo CGIBS, a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008 — especificações técnicas e regras de negócio da NFS-e para IBS e CBS",
-      "familia": "ATO CONJUNTO",
-      "ambito": "federal",
-      "assunto": [
-        "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-11",
-      "pasta_repo": "ato-tecnico-conjunto-15-2026",
-      "situacao": "vigente",
-      "tags": [
-        "ibs",
-        "cbs",
-        "nfs-e",
-        "nota-tecnica-008",
-        "v1.03",
-        "documentos-fiscais-eletronicos",
-        "danfse",
-        "rfb-sufis-cgibs",
-        "ato-tecnico-conjunto",
-        "pendente-conversao"
-      ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 15, assinado em 09/12/2026 e publicado no DOU em 11/12/2026 (Seção 1, página 118). Aprova a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008, com especificações técnicas e regras de negócio da NFS-e para destaque de CBS e IBS (inclui novos parâmetros no DANFSe). Fontes: https://www.comunidadecontabilbrasil.com/noticias/post/rfb-e-cgibs-aprovam-nova-versao-da-documentacao-tecnica-da-nfs-e-com-ZO6qXSPYMlzXdpm e https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nota-tecnica-da-nfs-e-com-110072 . Confirmar PDF oficial em https://cgibs.gov.br/atos-tecnicos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-13 pela rotina 'Watch reforma tributária — pendências repo'."
     },
     {
       "codigo": "Documentação de Apoio ao PGDAS-D 2027",

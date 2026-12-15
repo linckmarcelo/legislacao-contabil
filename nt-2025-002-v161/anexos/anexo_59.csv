@@ -1,0 +1,8 @@
+cClassTrib,tpNFDebito,tpNFCredito
+410030-Estorno de crédito por perda,07,-
+"800001-Fusão, cisão ou incorporação",05,05
+800002-Transferência de crédito do associado,01,-
+810001-Crédito presumido IBS ZFM,-,02
+811001-Anulação Crédito por Saída Imune/Isenta,02,-
+811002-Débito de NF não processada na apuração,03,-
+811003-Desenquadramento Simples Nacional,08,-

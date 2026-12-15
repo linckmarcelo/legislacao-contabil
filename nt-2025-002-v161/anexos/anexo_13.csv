@@ -1,0 +1,22 @@
+#,Campo,Ele,Pai,Tipo,Ocor.,Tam.,Descrição / Observações
+R01,retEnvEvento,Raiz,-,-,-,-,TAG raiz
+R02,versao,A,R01,N,1-1,2v2,Versão do leiaute
+R03,idLote,E,R01,N,1-1,1-15,Idem a mensagem de entrada
+R04,tpAmb,E,R01,N,1-1,1,Idem a mensagem de entrada
+R05,verAplic,E,R01,C,1-1,1-20,Versão da aplicação que processou o evento.
+R06,cOrgao,E,R01,N,1-1,2,"Órgão da recepção do Evento, idem a mensagem de entrada."
+R07,cStat,E,R01,N,1-1,3-4,"Código do status da resposta para o Lote de Eventos. Se não tiver erro, será retornado: “128-Lote de Evento
+Processado“"
+R08,xMotivo,E,R01,C,1-1,1-255,Descrição do status da resposta
+R09,retEvento,G,R01,-,0-20,-,Grupo do resultado do processamento para cada Evento
+R10,versao,A,R09,N,1-1,2v2,Versão do leiaute
+R11,infEvento,G,R09,-,1-1,-,Grupo de informações do registro do Evento.
+R12,id,ID,R11,C,0-1,"17,19","Identificador da TAG a ser assinada, somente deve ser informado se o órgão de registro assinar a resposta. No
+caso de assinatura, preencher com o número do protocolo, precedido pela literal “ID”."
+R13,tpAmb,E,R11,C,1-1,1,Idem a mensagem de entrada
+R14,verAplic,E,R11,N,1-1,1-20,"Versão da aplicação que registrou o Evento, utilizar literal que permita a identificação do órgão, como a sigla da
+UF ou do órgão."
+R15,cOrgao,E,R11,N,1-1,2,Idem a mensagem de entrada
+R16,cStat,E,R11,N,1-1,3-4,Código do status da resposta.
+R17,xMotivo,E,R11,C,1-1,1-255,Descrição do status da resposta
+R18,chNFe,E,R11,N,1-1,44,Idem a mensagem de entrada

@@ -1,0 +1,26 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+W59g-10,"55/65
+i","O total da CBS estornada deverá ser a soma dos campos “gEstornoCred/vCBS”
+nformados nos itens",Obrig.,1177,"Rejeição: Total da CBS estornada difere da soma dos
+itens"
+W60-05,55/65,"Se informado grupo IBSCBSTot:
+- vNFTot não informado.
+Observação: Implementação futura.
+Observação 1: Implementação em Homologação em 29/03/2027.
+Observação 2: Implementação em Produção em 26/04/2027.",Obrig.,1004,"Rejeição: Valor total da NF-e com IBS / CBS / IS
+(vNFTot) não informado"
+,,Observação: Implementação futura.,,,
+,,,,,
+,,Observação 1: Implementação em Homologação em 29/03/2027.,,,
+,,Observação 2: Implementação em Produção em 26/04/2027.,,,
+W60-10,55/65,"Se vNFTot informado:
+- O total geral do DFe (tag: vNFTot) deverá ser a soma do total dos itens (vItem, tag
+VB01).
+Observação: Implementação futura.
+Observação 1: Implementação em Homologação em 29/03/2027.
+Observação 2: Implementação em Produção em 26/04/2027.",Obrig.,1094,"Rejeição: Total da NFe difere da soma do total dos
+itens da Nota"
+,,Observação: Implementação futura.,,,
+,,,,,
+,,Observação 1: Implementação em Homologação em 29/03/2027.,,,
+,,Observação 2: Implementação em Produção em 26/04/2027.,,,

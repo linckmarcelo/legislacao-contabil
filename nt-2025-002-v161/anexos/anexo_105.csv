@@ -1,0 +1,7 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+11BC01-10,65,"Se modelo = 65 (NFC-e):
+- Informado NF-e referenciada de pagamento antecipado (tag: gPagAntecipado\refNFe)
+Observação: Regra substituída pela RV VD01-10.",,Obrig.,1146,Rejeição: NF-e referenciada de pagamento
+,,,,,,
+,,,,,,antecipado informada indevidamente
+,,,,,,

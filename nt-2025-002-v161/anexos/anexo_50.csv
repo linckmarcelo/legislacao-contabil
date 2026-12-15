@@ -1,0 +1,9 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+C27-20,55,Se informado o grupo de informações de Contranota de Produtor Rural (grupo:,Obrig.,1298,Rejeição: CNPJ Base ou CPF do Emitente da NF-e
+,,gContranotaPR):,,,Referenciada difere do CNPJ Base ou CPF do
+,,"- Se cIndOpCN igual a 1, 2 ou 3:",,,Destinatário da NF-e atual
+,,- Para cada NF-e referenciada (tag: refNFe):,,,
+,,- CNPJ Base ou CPF do Emitente da NF-e Referenciada deve ser igual ao CNPJ,,,
+,,Base ou CPF do Destinatário da NF-e atual,,,
+,,Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de,,,
+,,"Acesso, considerar o CNPJ Base ou CPF do Emitente.",,,

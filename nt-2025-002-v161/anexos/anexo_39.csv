@@ -1,0 +1,12 @@
+Grupo VD. Grupo de notas de antecipação de pagamento,col1,col2,col3,col4,col5,col6,col7,col8,col9,col10,col11,col12,col13,col14,col15,col16,col17,col18,col19,col20,col21,col22,col23,col24
+#,,ID,Campo,,,Descrição,,,,,Ele,,,Pai,,,Tipo,,Ocor.,,Tam.,Observação,,
+325p,,VD01,gPagAntecipado,,,Grupo de notas de antecipação de,,,,,,G,,,H01,,,-,0-1,,,Informado para abater as parcelas de antecipação de,,
+,,,,,,pagamento,,,,,,,,,,,,,,,,"pagamento, conforme Art. 10. § 4º",,
+325q,,VD02,gRefNFe,,,Grupo de referências de notas de,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,G,,,VD0,1,,-,1-9,9,,,,
+,,,,,,antecipação de pagamento,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+325r,,VD03,refNFe,,,Chave de acesso da NF-e de antecipação de,,,,,,,,,,,,,,,,"Referência a uma NF-e (modelo 55) emitida anteriormente,",,
+,,,,,,,,,,,E,,,VD02,,,C,,1-1,,44,,,
+,,,,,,pagamento,,,,,,,,,,,,,,,,referente a pagamento antecipado.,,
+,,,,,,,,,,,,,,,,,,,,,,,,

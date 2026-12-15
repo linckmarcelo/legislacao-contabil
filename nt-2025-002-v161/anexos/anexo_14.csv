@@ -1,0 +1,9 @@
+#,Campo,Ele,Pai,Tipo,Ocor.,Tam.,Descrição / Observações
+R19,tpEvento,E,R11,N,0-1,6,Idem a mensagem de entrada
+R20,xEvento,E,R11,C,0-1,5-60,Idem a mensagem de entrada
+R21,nSeqEvento,E,R11,N,0-1,1-2,Idem a mensagem de entrada
+R50,dhRegEvento,E,R11,D,1-1,-,"Data e hora de registro do evento no formato AAAA-MM-DDTHH:MM:SS TZD (formato UTC). Se o evento for
+rejeitado informar a data e hora de recebimento do evento."
+R51,nProt,E,R11,N,0-1,"15,17","Número Protocolo do Evento 1 posição (1- Secretaria da Fazenda Estadual, 2-RFB, 3-SVRS), 2 posições para o
+código da UF, 2 posições para o ano e 10 posições para o sequencial no ano."
+P91,Signature,G,R09,XML,1-1,1,"Assinatura Digital do documento XML, a assinatura deverá ser aplicada no elemento infEvento."

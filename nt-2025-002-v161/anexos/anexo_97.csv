@@ -1,0 +1,40 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+VC02-70,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1194,Rejeição: Destinatário da NF-e deve ser igual ao
+,,- Se NF-e de devolução de mercadoria (tag: finNFe = 4) e tpNF=1-Saída:,,,Emitente da NF referenciada [nItem: 999]
+,,- Se o DFeReferenciado for de saída (tpNF=1-Saída):,,,
+,,- CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual ao CNPJ,,,
+,,Base ou CPF do Destinatário da NF-e atual,,,
+,,Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de,,,
+,,"Acesso, considerar o CNPJ Base ou CPF do Emitente.",,,
+VC02-72,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1330,Rejeição: Emitente da NF-e deve ser igual ao Emitente
+,,- Se NF-e de devolução de mercadoria (tag: finNFe = 4) e tpNF=1-Saída:,,,da NF referenciada [nItem: 999]
+,,- Se o DFeReferenciado for de entrada (tpNF=0-Entrada):,,,
+,,- CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual ao CNPJ,,,
+,,Base ou CPF do Emitente da NF-e atual,,,
+,,Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de,,,
+,,"Acesso, considerar o CNPJ Base ou CPF do Emitente.",,,
+VC03-10,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1039,"Rejeição: nItem do DFeReferenciado informado
+indevidamente [nItem: 999]"
+VC03-20,55,Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):,Obrig.,1048,"Rejeição: nItem do DFeReferenciado não informado
+[nItem: 999]"
+,,,,,
+,,Para cada ocorrência do grupo DFeReferenciado:,,,
+VC04-10,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1331,Rejeição: Indicador do tributo a ser estornado do DF-e
+,,- Se tpNFDebito diferente de ”07-Perda em estoque”:,,,referenciado informado indevidamente [nItem: 999]
+,,- indRefPerda informado indevidamente,,,
+VC04-20,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1332,Rejeição: Indicador do tributo a ser estornado do DF-e
+,,- Se tpNFDebito=”07-Perda em estoque”:,,,referenciado não informado [nItem: 999]
+,,- indRefPerda não informado,,,
+VC04-30,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1333,Rejeição: Indicador do tributo a ser estornado do DF-e
+,,- Se tpNFDebito=”07-Perda em estoque”:,,,referenciado exige grupo IBSCBS [nItem: 999]
+,,- Se indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”:,,,
+,,- Grupo IBSCBS não informado,,,
+VC04-32,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1334,Rejeição: Indicador do tributo a ser estornado do DF-e
+,,- Se tpNFDebito=”07-Perda em estoque”:,,,referenciado incompatível com o cClassTrib [nItem: 999]
+,,- Se indRefPerda=”1-IBS/CBS” ou “3=IBS/CBS e ICMS”:,,,
+,,- Se informado grupo IBSCBS:,,,
+,,- cClassTrib=“410029-Operações acobertadas somente pelo ICMS“,,,
+VC04-40,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1335,Rejeição: Indicador do tributo a ser estornado do DF-e
+,,- Se tpNFDebito=”07-Perda em estoque”:,,,referenciado exige grupo ICMS [nItem: 999]
+,,- Se indRefPerda=”2-ICMS” ou “3=IBS/CBS e ICMS”:,,,
+,,- Grupo ICMS não informado,,,

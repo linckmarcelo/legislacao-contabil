@@ -1,0 +1,21 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor,col8,. Tam.,Observação,col11,col12,col13
+325i,VC01,DFeReferenciado,Documento Fiscal Eletrônico Referenciado,G,H01,,,0-1,,Grupo para referenciamento de itens de outro DF-e.,,,
+,,,,,,,,0-99,,Observação: Este grupo pode ocorrer múltiplas vezes somente,,,
+,,,,,,,,,,,quando tpNFDebito = “07-Perda em estoque”.,,
+325j,VC02,chaveAcesso,Chave de acesso do DF-e referenciado,E,VC01,N,1-1,,44,Chave de acesso do DF-e referenciado.,,,
+325k,VC03,nItem,Número do item do documento referenciado.,E,VC01,N,0-1,,3,"Corresponde ao atributo “nItem” do elemento “det” do documento
+original.
+Observação: tag opcional apenas para Nota de Débito
+(tpNFDebito) = 03-Débitos de notas fiscais não processadas
+na apuração (RV VC03-20).",,,
+,,,,,,,,,,Observação: tag opcional apenas para Nota de Débito,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,(tpNFDebito) = 03-Débitos de notas fiscais não processadas,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,na apuração (RV VC03-20).,,
+,,,,,,,,,,,,,
+325l,VC04 i,ndRefPerda,Indicador do tributo a ser estornado do DF-e,E,VC01,N,0-1,,1,Indicador do tributo a ser estornado na nota de Débito de Perda,,,
+,,,referenciado,,,,,,,"em estoque (Perecimento, Perda, Furto, Roubo):",,,
+,,,,,,,,,,1=IBS/CBS,,,
+,,,,,,,,,,2=ICMS,,,
+,,,,,,,,,,3=IBS/CBS e ICMS,,,

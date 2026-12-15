@@ -1,0 +1,66 @@
+Campo,Modelo,Regra de Validação,col3,col4,Aplic.,Msg,Descrição Erro
+,,- ou Nota de Débito do tipo “09=Retorno por Recusa Parcial” (tag: tpNFDebito=09).,,,,,
+UB40-10,55/65,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):
+- Se CST possui indicador que exige o uso de diferimento (ind_gDif =1):
+- Grupo de Diferimento não informado (grupo: gIBSMun/gDif)
+Observação: Consultar Tabela de Indicadores de CST do IBS e CBS.",,,Obrig.,1044,"Rejeição: CST do IBS/CBS informado obriga
+informação de diferimento Municipal [nItem: 999]"
+UB40-20,55/65,"CST possui indicador que não permite o uso de diferimento (ind_gDif = 0):
+- Grupo de Diferimento informado indevidamente (grupo: gIBSMun/gDif)
+Observação: Consultar Tabela de Indicadores de CST do IBS e CBS.",,,Obrig.,1083,"Rejeição: CST do IBS/CBS informado não permite
+informação de diferimento Municipal [nItem: 999]"
+UB42-10,55/65,"Se informado grupo do Diferimento (gIBSMun/gDif):
+- Valor do Diferimento (vDif) deverá ser resultante da Base de Cálculo x Percentual do
+IBS do Município x Percentual do Diferimento:
+vDif = vBC x (pIBSMun / 100) x (pDif / 100)
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Em caso de preenchimento do grupo de redução (gIBSMun/gRed) a
+alíquota utilizada deverá ser a tag Alíquota Efetiva (gIBSMun/gRed/pAliqEfet) ao invés
+do pIBSMun.",,,Obrig.,1045,"Rejeição: Valor do Diferimento do Município difere do
+calculado [nItem: 999]"
+UB43-10,55/65,"Se informado grupo de Devolução do IBS do Município (gIBSMun/gDevTrib):
+- Grupo de Devolução do IBS do Município informado indevidamente",,,Obrig.,1112,"Rejeição: Grupo de Devolução do IBS do Município
+informado indevidamente [nItem: 999]"
+UB45-10,55/65,"Se CST possui indicador que não permite o uso de Redução de Alíquota (ind_gRed = 0):
+- Grupo de Redução de Alíquota Informado indevidamente (grupo: gIBSMun/gRed)
+Exceção: Percentual de redução da alíquota em compra governamental (tag:
+gCompraGov/pRedutor) informado e gIBSMun/gRed/pRedAliq igual a zero.
+Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
+Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0).",,,Obrig.,1007,"Rejeição: CST do IBS/CBS informado não permite
+informação de redução de alíquota municipal [nItem:
+999]"
+,,Exceção: Percentual de redução da alíquota em compra governamental (tag:,,,,,
+,,,,,,,
+,,,gCompraGov/pRedutor) informado e gIBSMun/gRed/pRedAliq igual a zero.,,,,
+,,,,,,,
+,,Exceção: Não se aplica em compra governamental (grupo gCompraGov informado).,,,,,
+,,Observação,,1,,,
+,,"Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,indicador que veda o preenchimento (ind_gRed = 0).,,,,
+UB45-20,55/65,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS):
+- Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1), ou
+foi informado o grupo de compras governamentais (grupo: gCompraGov):
+- Grupo de Redução de Alíquota Municipal não informado (grupo: gIBSMun/gRed)
+Observação 1: Consultar Tabela de Indicadores de CST do IBS e CBS.
+Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se
+ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua
+indicador que veda o preenchimento (ind_gRed = 0).",,,Obrig.,1074,"Rejeição: Não informado o grupo de redução de
+alíquota Municipal [nItem: 999]"
+,,"Observação 2: No caso de Compra Governamental (grupo gCompraGov informado), se",,,,,
+,,,"ind_gIBSCBS=1, o grupo gRed deve ser informado mesmo que o CST possua",,,,
+,,,indicador que veda o preenchimento (ind_gRed = 0).,,,,
+UB46-10,55/65,"Se informado grupo de Redução de Alíquota do IBS do Município (gIBSMun/gRed):
+- Se CST possui indicador que exige o uso de Redução de Alíquota (ind_gRed = 1):
+- Percentual de Redução de Alíquota (pRedAliq) não é válido para este cClassTrib
+(gIBSCBS/cClassTrib) difere do percentual de redução do IBS Municipal previsto na
+tabela para o cClassTrib do item
+- Se CST possui indicador que veda o uso de Redução de Alíquota (ind_gRed = 0):
+- Percentual de redução da alíquota em compra governamental (tag:
+gCompraGov/pRedutor) não informado ou gIBSMun/gRed/pRedAliq maior que
+zero",,,Obrig.,1046,"Rejeição: Percentual de redução de alíquota do
+Município não é válido para este cClassTrib [nItem:
+999]"

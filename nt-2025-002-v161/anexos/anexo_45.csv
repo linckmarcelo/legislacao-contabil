@@ -1,0 +1,74 @@
+Campo,Modelo,Regra de Validação,col3,Aplic.,Msg,Descrição Erro
+BB01-10,65,Informado gCompraGov na NFCe,,Obrig.,1006,Rejeição: NFCe com grupo de compra governamental
+BB02-10,55,"Se informado grupo gIBSCBS (id: UB15, grupo: imposto/IBSCBS/gIBSCBS) e informado",,Obrig.,1008,Rejeição: Nota de compra governamental e alíquota
+,,,,,,
+,,"tpEnteGov (nota de compra governamental), verificar se alíquota de outros entes está",,,,dos outros entes informada incorretamente
+,,,,,,
+,,preenchida durante o período de transição,,,,
+,,,,,,
+,,"Se ano de emissão = 2027 a 2032, e tpEnteGov diferente de 5 e 6",,,,
+,,,,,,
+,,- Se compra da união (tag: tpEnteGov = 1),,,,
+,,,,,,
+,,- Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO OU,,,,
+,,,,,,
+,,- Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO,,,,
+,,,,,,
+,,- Se compra estadual (tag: tpEnteGov = 2):,,,,
+,,,,,,
+,,- Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO,,,,
+,,,,,,
+,,- Se compra do DF (tag: tpEnteGov = 3):,,,,
+,,,,,,
+,,- Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO,,,,
+,,,,,,
+,,- Se compra municipal (tag: tpEnteGov = 4):,,,,
+,,,,,,
+,,- Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO,,,,
+,,,,,,
+,,"Se ano de emissão = 2033 ou superior, e tpEnteGov diferente de 5 e 6:",,,,
+,,,,,,
+,,- Se compra da união (tag: tpEnteGov = 1),,,,
+,,,,,,
+,,- Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO OU,,,,
+,,,,,,
+,,- Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO,,,,
+,,,,,,
+,,- Se compra estadual (tag: tpEnteGov = 2):,,,,
+,,,,,,
+,,- Alíquota da CBS (tag: pCBS) MAIOR QUE ZERO OU,,,,
+,,,,,,
+,,- Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO,,,,
+,,,,,,
+,,- Se compra do DF (tag: tpEnteGov = 3):,,,,
+,,,,,,
+,,- Alíquota da CBS (tag: pCBS) MAIOR QUE ZERO OU,,,,
+,,,,,,
+,,- Alíquota do IBS do Município (tag: pIBSMun) MAIOR QUE ZERO,,,,
+,,,,,,
+,,- Se compra municipal (tag: tpEnteGov = 4):,,,,
+,,,,,,
+,,- Alíquota do IBS da UF (tag: pIBSUF) MAIOR QUE ZERO OU,,,,
+,,,,,,
+,,- Alíquota da CBS (tag: pCBS) MAIOR QUE ZERO,,,,
+,,,,,,
+,,"Observação: Conforme Art. 473, § 1o e seus Incisos I, II, III e IV e Art. 372 da LC",,,,
+,,,,,,
+,,,214/2025.,,,
+,,,,,,
+BB05-10,55,"Se o tipo da operação com ente governamental for igual a 1-Fornecimento com
+pagamento posterior (tpOperGov=1):
+- Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) informada indevidamente",,Obrig.,1195,"Rejeição: Referenciado indevidamente DFe anterior em
+operação com ente governamental na operação de
+fornecimento com pagamento posterior"
+BB05-20,55,"Se o tipo da operação com ente governamental for igual a 2-Recebimento do pagamento
+com fornecimento já realizado (tpOperGov=2):
+- Chave de acesso do DFe anterior (gCompraGov/refDFeAnt) não informada",,Obrig.,1196,"Rejeição: Não referenciado DFe anterior em operação
+com ente governamental na operação de recebimento
+do pagamento com fornecimento já realizado"
+BB05-30,55,"Se o tipo da operação com ente governamental for igual a 2-Recebimento do pagamento
+com fornecimento já realizado (tpOperGov=2):
+- Informado indevidamente mais de uma chave de acesso do DFe anterior (refDFeAnt)",,Obrig.,1197,"Rejeição: Referenciado mais de um DFe anterior em
+operação com ente governamental na operação de
+recebimento do pagamento com fornecimento já
+realizado"

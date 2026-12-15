@@ -1,0 +1,23 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+VC02-20,55,Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):,Obrig.,1072,"Rejeição: DFe/Item referenciado em duplicidade [nItem:
+999]"
+,,,,,
+,,Para cada ocorrência do grupo DFeReferenciado:,,,
+VC02-30,55,Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):,Obrig.,1130,"Rejeição: Mais de um documento fiscal referenciado
+[nItem: 999]"
+,,,,,
+,,Para cada ocorrência do grupo DFeReferenciado:,,,
+VC02-40,55,Se item possui DFe referenciado (tag: DFeReferenciado/chaveAcesso):,Obrig.,679,"Rejeição: Chave de Acesso referenciada com Modelo
+inválido [nItem:nnn]"
+,,,,,
+,,Para cada ocorrência do grupo DFeReferenciado:,,,
+VC02-50,55,"Se NF-e com DANFE Simplificado Tipo 2 (tag: tpImp=6)
+- DFe Referenciado informado indevidamente
+Observação: Essa validação passou a ser realizada pela RV VC01-10. (NT 2026.002)",Obrig.,708,"Rejeição: NFC-e ou NF-e com DANFE Simplificado
+Tipo 2 não pode referenciar documento fiscal"
+VC02-60,55,Para cada ocorrência do grupo DFeReferenciado:,Obrig.,1193,Rejeição: Emitente das NFe Referenciadas deve ser o
+,,- Se NF-e de devolução de mercadoria (tag: finNFe = 4):,,,mesmo em todos os itens [nItem: 999]
+,,- CNPJ Base ou CPF do Emitente do DFeReferenciado deve ser igual em todos os,,,
+,,itens da NFe,,,
+,,Observação: No caso de Nota Fiscal Avulsa (NFA) com CNPJ da SEFAZ na Chave de,,,
+,,"Acesso, considerar o CNPJ Base ou CPF do Emitente.",,,

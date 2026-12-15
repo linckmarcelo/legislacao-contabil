@@ -1,0 +1,16 @@
+#,ID,Campo,Descrição,Ele,Pai,Tipo,Ocor.,Tam.,Observação
+324.01,UB01,IS,Informações do Imposto Seletivo,G,M01,-,0-1,-,
+324.02,UB02,CSTIS,Código de Situação Tributária do Imposto Seletivo,E,UB01,N,1-1,3,Utilizar tabela CST do Imposto Seletivo
+324.03,UB03,cClassTribIS,Código de Classificação Tributária do Imposto,E,UB01,N,1-1,6,Utilizar tabela cClassTribIS
+,,,Seletivo,,,,,,
+324.04,UB04,-x-,Sequência XML,G,UB01,-,0-1,-,
+324.05,UB05,vBCIS,Valor da Base de Cálculo do Imposto Seletivo,E,UB04,N,1-1,13v2,
+324.06,UB06,pIS,Alíquota do Imposto Seletivo (em percentual),E,UB04,N,1-1,3v2-4,
+324.07,UB07,adRemIS,Alíquota específica por unidade de medida,E,UB04,N,0-1,3v2-4,
+,,,apropriada,,,,,,
+324.08,UB08,-x-,Sequência XML,G,UB04,-,0-1,-,
+324.09,UB09,uTrib,Unidade de Medida Tributável,E,UB08,C,1-1,1-6,
+324.10,UB10,qTrib,Quantidade Tributável,E,UB08,N,1-1,11v0-4,
+324.11,UB11,vIS,Valor do Imposto Seletivo,E,UB04,N,1-1,13v2,
+324.12,UB12,IBSCBS,Informações do Imposto de Bens e Serviços -,G,M01,-,0-1,-,
+,,,IBS e da Contribuição de Bens e Serviços - CBS,,,,,,

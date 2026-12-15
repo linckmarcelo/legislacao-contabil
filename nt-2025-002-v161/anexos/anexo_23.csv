@@ -1,0 +1,6 @@
+#,col1,ID,col3,Campo,col5,Descrição,col7,col8,Ele,col10,Pai,Tipo,O,cor.,col15,Tam.,col17,Observação,col19
+163n,,LC04,,indAutomotor,,Identificador de Veículo Automotor,,E,,LC01,,N,0-1,,1,,,0=Não é veículo automotor,
+,,,,,,,,,,,,,,,,,,1=Veículo automotor,
+,,,,,,,,,,,,,,,,,,Observação: obrigatório o preenchimento para os NCM:,
+,,,,,,,,,,,,,,,,,,"8602.90.00, 8901.90.00, 8903.19.00, 8903.21.00, 8903.22.00,",
+,,,,,,,,,,,,,,,,,,"8903.23.00, 8903.93.00, 8903.99.00, 8906.90.00, 8711.60.00",

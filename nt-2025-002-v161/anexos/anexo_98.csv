@@ -1,0 +1,10 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+VC04-50,55,Se tpNFDebito=”07-Perda em estoque”:,Obrig.,1336,Rejeição: Indicador do tributo a ser estornado do DF-e
+,,- Se informado grupo IBSCBS:,,,referenciado incompatível com o grupo IBSCBS [nItem:
+,,- Se cClassTrib difere de “410029-Operações acobertadas somente pelo ICMS“:,,,999]
+,,- Nenhuma ocorrência do grupo DFeReferenciado possui indRefPerda=”1-IBS/CBS”,,,
+,,ou “3-IBS/CBS e ICMS”,,,
+VC04-60,55,Se tpNFDebito=”07-Perda em estoque”:,Obrig.,1337,Rejeição: Indicador do tributo a ser estornado do DF-e
+,,- Se informado Grupo ICMS:,,,referenciado incompatível com o grupo ICMS [nItem:
+,,- Nenhuma ocorrência do grupo DFeReferenciado possui indRefPerda=”2-ICMS” ou,,,999]
+,,“3-IBS/CBS e ICMS”,,,

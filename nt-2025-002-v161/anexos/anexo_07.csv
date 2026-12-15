@@ -1,0 +1,9 @@
+#,Campo,Ele,Pai,Tipo,Ocor.,Tam.,Descrição/Observação
+AR01,retEnviNFe,Raiz,-,-,-,-,TAG raiz da Resposta
+AR02,versao,A,AR01,N,1-1,1-2v2,Versão do leiaute
+AR03,tpAmb,E,AR01,N,1-1,1,Identificação do Ambiente: 1 – Produção/2 - Homologação
+AR04,verAplic,E,AR01,C,1-1,1-20,Versão do Aplicativo que recebeu o Lote.
+,,,,,,,A versão deve ser iniciada com a sigla da UF nos casos de WS próprio ou a sigla SVAN ou SVRS nos demais casos.
+AR05,cStat,E,AR01,N,1-1,3-4,Código do status da resposta (vide item 5.2)
+AR06,xMotivo,E,AR01,C,1-1,1-255,Descrição literal do status da resposta
+AR06a,cUF,E,AR01,N,1-1,2,Código da UF que atendeu à solicitação.

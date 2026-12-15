@@ -1,0 +1,16 @@
+{
+  "tipo": "Nota Técnica NF-e",
+  "numero": "2025.002",
+  "ano": "2025",
+  "identificador": "NT NF-e 2025.002 v1.61",
+  "ementa": "Reforma Tributária do Consumo — Adequações NF-e / NFC-e. Versão 1.61 (dezembro de 2026) da Nota Técnica 2025.002-RTC. Especifica tipos básicos da tributação IBS/CBS, Código de Classificação Tributária, Finalidade Débito/Crédito, padrões de numeração, leiaute completo da NF-e modelo 55 e NFC-e modelo 65 com os novos grupos e campos para IBS/CBS/IS, protocolos de autorização, regras de validação. 107 anexos CSV com tabelas de referência (CST, cClassTrib, códigos, finalidades).",
+  "fonte_arquivo": "nt-2025-002-v161.pdf",
+  "sha256_16": "33ad7fa015878a9e",
+  "n_artigos": 0,
+  "n_artigos_vigentes": 0,
+  "n_redacoes_anteriores": 0,
+  "n_anexos_csv": 107,
+  "n_paginas": 98,
+  "versao": "1.61",
+  "supersedes": "NT NF-e 2025.002 v1.60"
+}

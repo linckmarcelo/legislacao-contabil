@@ -1,0 +1,15 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+VB01-05,55/65,"Se informado grupo gIBSCBS:
+- vItem não informado.
+Observação 1: Implementação Futura.
+Observação 1: Implementação em Homologação em 29/03/2027.
+Observação 2: Implementação em Produção em 26/04/2027.",Obrig.,1137,"Rejeição: Valor total do Item (vItem) não informado
+[nItem: 999]"
+,,Observação 1: Implementação Futura.,,,
+,,,,,
+,,Observação 1: Implementação em Homologação em 29/03/2027.,,,
+,,Observação 2: Implementação em Produção em 26/04/2027.,,,
+VB01-10,55/65,"Se vItem informado:
+Se não é operação de Faturamento Direto para veículos novos (tpOp = nulo ou tpOp <> 2,
+id:J02):",Obrig.,1105,"Rejeição: Valor total do Item (vItem) difere do
+somatório dos valores que o compõem [nItem: 999]"

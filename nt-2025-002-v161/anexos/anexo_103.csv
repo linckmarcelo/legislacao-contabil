@@ -1,0 +1,46 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+3BA02-10,55,"Para cada NF-e referenciada (tag: refNFe), se a UF da Chave de Acesso referenciada for
+igual a UF do Emitente:
+- Acessar BD NFE com Chave de Acesso referenciada (se mod=55)
+- NF-e referenciada inexistente
+Exceção: A NF-e referenciada pode não existir no caso de Emissão em Contingência
+(tpEmis = 2, 4 ou 5) (NT 2013/003) ou NFF (tpEmis=3), desde que a Chave de Acesso
+da NF-e referenciada tenha o Ano-Mês de Emissão inferior a 1 mês da data atual ou
+desde que exista o EPEC (NT 2021.004).
+Observação 1: A exceção acima não se aplica para:
+- “finNFe=2"" (NF-e Complementar)
+- “tpNFCredito=”01” (Multa e juros)
+- “tpNFCredito=”03” (Retorno)",Obrig.,267,"Rejeição: Chave de Acesso referenciada inexistente
+[nRef: xxx]"
+3BA02-20,55,"Para cada NF-e referenciada (tag: refNFe), se a UF da Chave de Acesso referenciada for
+igual a UF do Emitente:
+- Acessar BD NFE com Chave de Acesso referenciada (se mod=55)
+- NF-e Complementar (finNFe=2) referencia uma outra NF-e Complementar (finNFe=2)",Obrig.,268,"Rejeição: NF Complementar referencia uma outra
+NF-e Complementar [nRef: xxx]"
+,,,,,
+3BA02-30,55,"Para cada NF-e referenciada (tag: refNFe), se a UF da Chave de Acesso referenciada for
+igual a UF do Emitente:
+- Acessar BD NFE com Chave de Acesso referenciada (se mod=55)
+- NF-e Complementar (finNFe=2) referencia uma NF-e cancelada (NT 2013/003)",Obrig.,686,"Rejeição: NF Complementar referencia Nota
+cancelada [nRef: xxx]"
+,,,,,
+3BA02-50,55,"Se NF-e de Devolução (finNFe = 4): (NT 2022.005)
+- Se informado documento fiscal referenciado no cabeçalho (tag: refNFe):
+- Valor total da NF-e de Devolução (tag: vNF, id:W16) maior que o somatório do valor
+correspondente das NF-e referenciadas
+Exceção 1: A RV somente será aplicada se todas as NF-e referenciadas existirem no BD
+da SEFAZ.
+Exceção 2: A RV poderá não ser aplicada, se existirem documentos fiscais referenciados
+com modelo diferente de 55.
+Exceção 3: A RV não será aplicada se existirem NF de Produtor referenciada,
+inviabilizando a identificação do valor devolvido;
+Exceção 4: A RV não será aplicada à NF-e de Devolução no caso de Comércio Exterior
+(idDest=3);
+Observação 1: Se a NF-e de devolução tiver muitas NF-e referenciadas, a conferência do
+valor pode prejudicar a performance do Ambiente de Autorização. Nesses casos, a
+SEFAZ Autorizadora poderá não aplicar essa RV. Por exemplo, limitar a aplicação da
+RV somente para as NF-e de devolução com até 5 NF-e referenciadas e/ou com NF-e
+referenciadas de até 3 meses anteriores.
+Observação 2: A devolução pode ocorrer para muitos itens de diferentes NF-e, Considerar
+uma tolerância de até R$ 1,00 na validação.",Obrig.,545,"Rejeição: NF-e de devolução com valor total superior
+a NF-e devolvida"

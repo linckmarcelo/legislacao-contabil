@@ -1,0 +1,50 @@
+Campo,Modelo,Regra de Validação,Aplic.,Msg,Descrição Erro
+UB93-10,55/65,"Se informado o grupo gIBSMonoAdValorem (id: UB90):
+- Se cClassTrib possui indicador que exige Tributação Monofásica de Combustível
+cobrada anteriormente (ind_gMonoRet = 1):
+- Não informado o grupo gMonoRet do IBS Ad Valorem (id: UB93, grupo:
+gIBSMonoAdValorem/gMonoRet)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1238,"Rejeição: Não informada a Tributação Monofásica
+Retida Anteriormente do IBS Ad Valorem [nItem: 999]"
+UB93-20,55/65,"Se informado o grupo gIBSMonoAdValorem (id: UB90):
+- Se cClassTrib possui indicador que não permite Tributação Monofásica de
+Combustível cobrada anteriormente (ind_gMonoRet = 0):
+- Informado indevidamente o grupo gMonoRet do IBS Ad Valorem (id: UB93, grupo:
+gIBSMonoAdValorem/gMonoRet)
+Observação 1: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1239,"Rejeição: Informada indevidamente a Tributação
+Monofásica Retida Anteriormente do IBS Ad Valorem
+[nItem: 999]"
+UB93a-10,,"Se informado o grupo gMonoRet do IBS Ad Valorem (id: UB93, grupo:
+gIBSMonoAdValorem/gMonoRet):
+- vIBSMonoRet do IBS Ad Valorem (id: UB93a) deve ser resultante de:
+- Se cProdANP igual a Gasolina C ou suas variações (cProdANP consta na lista
+abaixo):
+vIBSMonoRet = (qCombPetro × vRefCombPetro × (pAliqIBSCombPetro / 100) ) +
+(qBioComb × vRefBioComb × (pAliqIBSBioComb / 100) ), onde:
+qCombPetro = qTrib × (1 - pBio / 100)
+qBioComb = qTrib × (1 - pBio / 100) × (pBioObrig / 100) / (1 - pBioObrig / 100)
+- Se cProdANP diferente de Gasolina C e suas variações (cProdANP não consta na
+lista abaixo):
+vIBSMonoRet = qTrib × (pAliqIBS / 100)
+cProdANP Gasolina C = 320102001, 320102002, 320102003, 320102005, 320103001,
+320103002, 320103003, 320301001, 320301002.
+Observação 1: Aceitar uma tolerância de 0,01 a mais ou a menos.
+Observação 2: Consultar Tabela de Combustíveis Sujeitos à Tributação Monofásica do
+IBS e CBS conforme produto (pAliqIBSCombPetro, pAliqIBSBioComb, pAliqIBS) (a
+ser publicada).
+Observação 3: Consultar Tabela de Código de Índice de Biocombustível do IBS e CBS
+conforme produto (pBioObrig).
+Observação 4: Consultar Tabela de Valores de Referência da Tributação Monofásica do
+IBS e CBS conforme produto (vRefCombPetro e vRefBioComb) (a ser publicada).
+Observação 5: Implementação Futura.",Obrig.,1240,"Rejeição: Valor do IBS Monofásico Ad Valorem retido
+anteriormente difere do calculado [nItem: 999]"
+UB94-10,55/65,"Se informado o grupo gIBSMonoAdValorem (id: UB90):
+- Se cClassTrib possui indicador que exige o grupo de informações sobre mistura de
+EAC com gasolina A em percentual inferior ou superior ao obrigatório
+(ind_gpBioDiferenca = 1):
+- Não informado o grupo gpBioDiferenca do IBS Ad Valorem (id: UB94, grupo:
+gIBSMonoAdValorem/gpBioDiferenca)
+Observação: Consultar Tabela de Código de Classificação Tributária do IBS e CBS.",Obrig.,1241,"Rejeição: Não informado o grupo de informações
+sobre mistura de EAC com gasolina A em percentual
+inferior ou superior ao obrigatório do IBS Monofásico
+Ad Valorem [nItem: 999]"

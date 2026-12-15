@@ -1,0 +1,49 @@
+Campo,Modelo,col2,col3,Regra de Validação,col5,col6,Aplic.,Msg,Descrição Erro,col10,col11
+,,,,"Exceção: caso tpNFCredito=""03-Retorno”, permite também NFref modelo 65.",,,,,,,
+B25-110,55,,,"Se NF-e de crédito (tag: finNFe = 5-NFe de Crédito):
+- Tipo de Operação diferente de “Entrada” (tag: tpNF <> 0)",,,Obrig.,1161,"Rejeição: Tipo de Operação incompatível com NF-e de
+Crédito",,
+B25-120,55,,,"Se NF-e de débito (tag: finNFe = 6):
+- Tipo de Operação diferente de “Saída” (tag: tpNF <> “1”)",,,Obrig.,1162,"Rejeição: Tipo de Operação incompatível com NF-e de
+Débito",,
+B25.1-10,55,,,Se informado tipo de nota de débito (tag: tpNFDebito),,,Obrig.,1139,Rejeição: Tipo de nota de débito informado,,
+,,,,- Finalidade <> 6-Nota de débito (tag: finNFe),,,,,indevidamente,,
+B25.1-20,55,,,Se finalidade = 6-Nota de débito (tag: finNFe),,,Obrig.,1009,Rejeição: Não informado tipo de nota de débito,,
+,,,,- Não informado tipo de nota de débito (tag: tpNFDebito),,,,,,,
+B25.1-30,55,,,Se finalidade = 6-Nota de débito (tag: finNFe),,,Obrig.,1289,Rejeição: Tipo de nota de débito bloqueado,,
+,,,,- Informado tipo de nota de débito (tag: tpNFDebito) igual a:,,,,,,,
+,,,,* “03-Débitos de notas fiscais não processadas na apuração” (tag: tpNFDebito=03),,,,,,,
+,,,,* “08-Desenquadramento do SN” (tag: tpNFDebito=08),,,,,,,
+B25.2-10,55,,,Se informado tipo de nota de crédito (tag: tpNFCredito),,,Obrig.,1163,Rejeição: Tipo de nota de crédito informado,,
+,,,,- Finalidade <> 5-Nota de crédito (tag: finNFe),,,,,indevidamente,,
+B25.2-20,55,,,Se finalidade = 5-Nota de crédito (tag: finNFe),,,Obrig.,1164,Rejeição: Não informado tipo de nota de crédito,,
+,,,,- Não informado tipo de nota de crédito (tag: tpNFCredito),,,,,,,
+B25.2-30,55,,,Se tipo de nota de crédito (tag: tpNFCredito) igual a 02-Apropriação de crédito presumido,,,Obrig.,1145,Rejeição: Tipo de nota de crédito só pode ser usado a,,
+,,,,"de IBS sobre o saldo devedor na ZFM (art. 450, § 1º, LC 214/25)",,,,,partir de janeiro/2029.,,
+,,,,- Ano de emissão < 2029,,,,,,,
+B25.2-40,,55,,Se tipo de nota de crédito (tag: tpNFCredito) igual a 03-Retorno:,,,Obrig.,1152,Rejeição: Tipo de Operação incompatível com NF-e de,,
+,,,,,,,,,,,
+,,,,- Tipo de Operação diferente de “Entrada” (tag: tpNF),,,,,Crédito do tipo Retorno,,
+,,,,,,,,,,,
+B25b-20,65,,,"NFC-e em uma operação não presencial (tag: indPres<>1, 4 e 5)",,,Obrig.,717,Rejeição: NFC-e em operação não presencial,,
+B25b-60,65,,,Se informado município do fato gerador IBS (tag: cMunFGIBS),,,Obrig.,1000,Rejeição: Município do fato gerador do IBS informado,,
+,,,,- Não é operação presencial fora do estabelecimento (tag: indPres <> 5),,,,,indevidamente,,
+B25b-70,65,,,"Se não informado município do fato gerador IBS (tag: cMunFGIBS)
+- É operação presencial fora do estabelecimento (tag: indPres = 5)",,,Obrig.,1005,"Rejeição: Operação presencial fora do estabelecimento
+sem informação do município do fato gerador do IBS",,
+B25d-10,65,,,"Se informado o código indicador do local da operação de fornecimento (tag: cIndOp):
+- Modelo DFe = 65-NFCe",,,Obrig.,1099,"Rejeição: Não é permitido o uso do código indicador do
+local da operação de fornecimento na NFC-e modelo 65",,
+B25d-20,55,,,"Se informado o código indicador do local da operação de fornecimento (tag: cIndOp):
+- cIndOp informado possui indicador que não permite ser utilizado na NF-e (indNFe = 0)
+Observação: Consultar tabela “Código Indicador de Local da Operação”.",,,Obrig.,1102,"Rejeição: Código indicador do local de operação de
+fornecimento não permitido neste modelo de DFe",,
+B25d-30,55,,,"Se informado o código indicador do local da operação de fornecimento (tag: cIndOp) e
+cIndOp = “010104” ou “010105”:
+- Local de Retirada não informado (grupo: retirada, id: F01)",,,Obrig.,1110,Rejeição: Local de Retirada não informado,,
+B34-10,55,,,Se informado tipo de operação com o ente governamental igual a 2=recebimento do,,,Obrig.,1140,Rejeição: NF-e de recebimento de pagamento do ente,,
+,,,,,,,,,,,
+,,,,pagamento (tag: tpOperGov = 2),,,,,governamental sem nota de fornecimento referenciada,,
+,,,,,,,,,,,
+,,,,- Não informado documento fiscal referenciado (tag: NFref/refNFe),,,,,,,
+,,,,,,,,,,,
