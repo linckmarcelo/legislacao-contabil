@@ -1,0 +1,13 @@
+{
+  "tipo": "Documentação de Apoio",
+  "numero": null,
+  "ano": "2027",
+  "identificador": "Documentação de Apoio ao PGDAS-D 2027",
+  "ementa": "Documentação de apoio da SE/CGSN à nova versão do PGDAS-D 2027 (transição RTC). Publicado 11/12/2026, atualizado 12/12/2026.",
+  "fonte_arquivo": "doc-apoio-pgdas-d-2027.pdf",
+  "sha256_16": "9613ff0dbc3c6df3",
+  "n_secoes": 5,
+  "n_paginas": 6,
+  "orgao_emissor": "SE/CGSN (Secretaria Executiva do Comitê Gestor do Simples Nacional)",
+  "natureza": "técnica (não é norma)"
+}

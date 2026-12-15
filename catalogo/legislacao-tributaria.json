@@ -934,6 +934,31 @@
       "no_repo": true
     },
     {
+      "codigo": "IN RFB 2.352/2026",
+      "titulo": "Dispõe sobre procedimentos de habilitação, coabilitação, concessão, reconhecimento e opção a regimes especiais de tributação, benefícios fiscais e créditos financeiros operacionalizados pela RFB (base: Lei 14.973/2024 art. 43 §2º).",
+      "familia": "IN",
+      "ambito": "federal",
+      "assunto": [
+        "tributario-federal",
+        "beneficios-fiscais",
+        "regimes-especiais",
+        "procedimentos-rfb"
+      ],
+      "data": "2026-11-23",
+      "pasta_repo": "in-rfb-2352-2026",
+      "situacao": "vigente",
+      "tags": [
+        "IN RFB",
+        "regime especial",
+        "habilitação",
+        "coabilitação",
+        "benefício fiscal",
+        "crédito financeiro",
+        "Lei 14.973/2024"
+      ],
+      "no_repo": true
+    },
+    {
       "codigo": "LC 239/2026",
       "titulo": "Confere ao Poder Executivo federal novos instrumentos de gestão fiscal — eleva o acréscimo do Lucro Presumido (IRPJ/CSLL) de 10% para 20% sobre a parcela da receita bruta anual que exceder R$ 5 milhões e aplica redutor de 20% a benefícios fiscais federais (altera as LC 200, 176, 235, 224 e as Leis 11.540 e 9.796)",
       "familia": "LC",
@@ -1367,6 +1392,31 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 15, assinado em 09/12/2026 e publicado no DOU em 11/12/2026 (Seção 1, página 118). Aprova a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008, com especificações técnicas e regras de negócio da NFS-e para destaque de CBS e IBS (inclui novos parâmetros no DANFSe). Fontes: https://www.comunidadecontabilbrasil.com/noticias/post/rfb-e-cgibs-aprovam-nova-versao-da-documentacao-tecnica-da-nfs-e-com-ZO6qXSPYMlzXdpm e https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nota-tecnica-da-nfs-e-com-110072 . Confirmar PDF oficial em https://cgibs.gov.br/atos-tecnicos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-13 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Documentação de Apoio ao PGDAS-D 2027",
+      "titulo": "Documentação técnica da SE/CGSN para transição do PGDAS-D à Reforma Tributária — De/Para de atividades, Tabela de Compatibilidade 2026/2027, referência à API no Receita Integra. Não é norma; é guia operacional (publicada 11/12/2026, atualizada 12/12/2026).",
+      "familia": "DOC-APOIO",
+      "ambito": "federal",
+      "assunto": [
+        "simples-nacional",
+        "pgdas-d",
+        "reforma-tributaria",
+        "documentacao-tecnica"
+      ],
+      "data": "2026-12-11",
+      "pasta_repo": "doc-apoio-pgdas-d-2027",
+      "situacao": "vigente",
+      "tags": [
+        "PGDAS-D 2027",
+        "SE/CGSN",
+        "Simples Nacional",
+        "RTC",
+        "De/Para atividades",
+        "API Receita Integra",
+        "guia-tecnico"
+      ],
+      "no_repo": true
     },
     {
       "codigo": "IN RFB 2.355/2026",

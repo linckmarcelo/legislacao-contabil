@@ -2,7 +2,7 @@
 
 > **Versao:** 1.0 - **Atualizado em:** 2026-12-15
 
-> **Cobertura:** 64 pecas indexadas (53 com texto integral no repo)
+> **Cobertura:** 66 pecas indexadas (55 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -42,6 +42,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | NT NF-e 2025.002 v1.61 | NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189) | 2026-12-09 | [`nt-2025-002-v161`](../nt-2025-002-v161/) | [  ] |
 | Ato Conjunto RFB/CGIBS 11/2026 | Estabelece os procedimentos para estimação e comprovação do valor de mercado de imóveis sem valor de referência no Sinter em 31/12/2026, para fins do redutor de ajuste do IBS e da CBS | 2026-12-11 | [`ato-conjunto-rfb-cgibs-11-2026`](../ato-conjunto-rfb-cgibs-11-2026/) | [  ] |
 | Ato Técnico Conjunto RFB/CGIBS 15/2026 | Aprova, pela RFB e pelo CGIBS, a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008 — especificações técnicas e regras de negócio da NFS-e para IBS e CBS | 2026-12-11 | [`ato-tecnico-conjunto-15-2026`](../ato-tecnico-conjunto-15-2026/) | [  ] |
+| Documentação de Apoio ao PGDAS-D 2027 | Documentação técnica da SE/CGSN para transição do PGDAS-D à Reforma Tributária — De/Para de atividades, Tabela de Compatibilidade 2026/2027, referência à API no Receita Integra. Não é norma; é guia operacional (publicada 11/12/2026, atualizada 12/12/2026). | 2026-12-11 | [`doc-apoio-pgdas-d-2027`](../doc-apoio-pgdas-d-2027/) | [OK] |
 | IN RFB 2.355/2026 | Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS | 2026-12-11 | [`in-rfb-2355-2026`](../in-rfb-2355-2026/) | [  ] |
 | Resolução Senado 61/2026 | Fixa alíquota de referência da CBS para 2027 em 10,5% nominal (aplicada 10,4% por desconto de 0,1 pp em 2027-2028) e redutor de 39,7% para compras públicas. | 2026-12-11 | [`resolucao-senado-61-2026`](../resolucao-senado-61-2026/) | [OK] |
 
@@ -72,6 +73,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | LC 235/2026 | Regras para renúncias de receita (choque energético Oriente Médio) e exceções para Minerais Críticos, Fertilizantes e Copa do Mundo Feminina | 2026-08-28 | [`lc-235-2026`](../lc-235-2026/) | [OK] |
 | LC 236/2026 | Altera o CTN (Lei 5.172/1966) — normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira | 2026-09-04 | [`lc-236-2026`](../lc-236-2026/) | [OK] |
 | Decreto 13.140/2026 | Dispensa de inscrição no CNPJ e de emissão de documentos fiscais eletrônicos aplicáveis ao nanoempreendedor e ao MEI (âmbito da União) | 2026-10-21 | [`decreto-13140-2026`](../decreto-13140-2026/) | [OK] |
+| IN RFB 2.352/2026 | Dispõe sobre procedimentos de habilitação, coabilitação, concessão, reconhecimento e opção a regimes especiais de tributação, benefícios fiscais e créditos financeiros operacionalizados pela RFB (base: Lei 14.973/2024 art. 43 §2º). | 2026-11-23 | [`in-rfb-2352-2026`](../in-rfb-2352-2026/) | [OK] |
 
 ## 3. IRPF
 
@@ -160,6 +162,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | PeR CNPJ para Pessoas Físicas 2026 (v1.2) | Guia RFB de 58 perguntas e respostas sobre o CNPJ para Pessoas Físicas — PRPF (Produtor Rural PF) e PFAE (Pessoa Física com Atividade Econômica) — vinculado ao IBS/CBS na Reforma Tributária. Versão 1.2 (dez/2026). | 2026-11-01 | [`per-cnpj-pf-2026`](../per-cnpj-pf-2026/) | [OK] |
 | Resolução CGIBS 19/2026 | Resolução do Comitê Gestor do IBS nº 19, de 12 de novembro de 2026 (ementa a confirmar com PDF) | 2026-11-12 | [`res-cgibs-19-2026`](../res-cgibs-19-2026/) | [  ] |
 | Resolução CGSN 196/2026 | Altera a Resolução CGSN 140/2018 e a Resolução CGSN 190/2026 — adapta o Simples Nacional ao IBS e CBS (regime de caixa, crédito ao adquirente, opção regime regular, novas tabelas Anexos I a V) | 2026-11-16 | [`res-cgsn-196-2026`](../res-cgsn-196-2026/) | [OK] |
+| IN RFB 2.352/2026 | Dispõe sobre procedimentos de habilitação, coabilitação, concessão, reconhecimento e opção a regimes especiais de tributação, benefícios fiscais e créditos financeiros operacionalizados pela RFB (base: Lei 14.973/2024 art. 43 §2º). | 2026-11-23 | [`in-rfb-2352-2026`](../in-rfb-2352-2026/) | [OK] |
 | LC 239/2026 | Confere ao Poder Executivo federal novos instrumentos de gestão fiscal — eleva o acréscimo do Lucro Presumido (IRPJ/CSLL) de 10% para 20% sobre a parcela da receita bruta anual que exceder R$ 5 milhões e aplica redutor de 20% a benefícios fiscais federais (altera as LC 200, 176, 235, 224 e as Leis 11.540 e 9.796) | 2026-11-24 | [`lc-239-2026`](../lc-239-2026/) | [OK] |
 | Resolução CGSN 198/2026 | Novo MEI 2027 — altera Res. CGSN 140/2018 para incorporar as regras da LC 238/2026: novo teto de R$ 110.000/ano, até 2 empregados e regra de transição para quem estourou o limite em 2026 (Art. 144-G). | 2026-11-25 | [`resolucao-cgsn-198-2026`](../resolucao-cgsn-198-2026/) | [OK] |
 | Portaria MF 3.543/2026 | Substitui o Anexo da Portaria MF 3.074/2026 — atualiza as aliquotas da CBS incidentes sobre operacoes com combustiveis, com vigencia a partir de 1o/03/2027 (gasolina, diesel, biodiesel, GLP e demais combustiveis) | 2026-11-30 | [`portaria-mf-3543-2026`](../portaria-mf-3543-2026/) | [OK] |
@@ -177,6 +180,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | NT NF-e 2025.002 v1.61 | NF-e/NFC-e: versão 1.61 da NT 2025.002-RTC traz ajustes em regras de validação (nova regra UB122-12 de códigos de crédito presumido e revisão de rejeições 1188 e 1189) | 2026-12-09 | [`nt-2025-002-v161`](../nt-2025-002-v161/) | [  ] |
 | Ato Conjunto RFB/CGIBS 11/2026 | Estabelece os procedimentos para estimação e comprovação do valor de mercado de imóveis sem valor de referência no Sinter em 31/12/2026, para fins do redutor de ajuste do IBS e da CBS | 2026-12-11 | [`ato-conjunto-rfb-cgibs-11-2026`](../ato-conjunto-rfb-cgibs-11-2026/) | [  ] |
 | Ato Técnico Conjunto RFB/CGIBS 15/2026 | Aprova, pela RFB e pelo CGIBS, a versão 1.03 da Nota Técnica SE/CGNFS-e nº 008 — especificações técnicas e regras de negócio da NFS-e para IBS e CBS | 2026-12-11 | [`ato-tecnico-conjunto-15-2026`](../ato-tecnico-conjunto-15-2026/) | [  ] |
+| Documentação de Apoio ao PGDAS-D 2027 | Documentação técnica da SE/CGSN para transição do PGDAS-D à Reforma Tributária — De/Para de atividades, Tabela de Compatibilidade 2026/2027, referência à API no Receita Integra. Não é norma; é guia operacional (publicada 11/12/2026, atualizada 12/12/2026). | 2026-12-11 | [`doc-apoio-pgdas-d-2027`](../doc-apoio-pgdas-d-2027/) | [OK] |
 | IN RFB 2.355/2026 | Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS | 2026-12-11 | [`in-rfb-2355-2026`](../in-rfb-2355-2026/) | [  ] |
 | Resolução Senado 61/2026 | Fixa alíquota de referência da CBS para 2027 em 10,5% nominal (aplicada 10,4% por desconto de 0,1 pp em 2027-2028) e redutor de 39,7% para compras públicas. | 2026-12-11 | [`resolucao-senado-61-2026`](../resolucao-senado-61-2026/) | [OK] |
 
