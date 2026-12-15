@@ -1258,7 +1258,7 @@
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 10/2026",
-      "titulo": "Postergação do pagamento da CBS e do IBS devidos na importação de bens materiais em remessas internacionais sujeitas ao Regime de Tributação Simplificada (RTS)",
+      "titulo": "Postergação do pagamento da CBS e do IBS devidos na importação de bens materiais em remessas internacionais sob Regime de Tributação Simplificada (RTS): até o 21º dia subsequente ao pagamento ao correio (remessa postal) ou à liberação no Siscomex Remessa (remessa expressa por courier OEA).",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
@@ -1266,7 +1266,7 @@
         "tributario-federal"
       ],
       "data": "2026-12-07",
-      "pasta_repo": "ato-conjunto-rfb-cgibs-10-2026",
+      "pasta_repo": "ato-conjunto-10-2026",
       "situacao": "vigente",
       "tags": [
         "ibs",
@@ -1276,10 +1276,16 @@
         "rts",
         "ato-conjunto",
         "rfb-cgibs",
-        "pendente-conversao"
+        "RTS",
+        "remessas internacionais",
+        "courier",
+        "OEA",
+        "Siscomex Remessa",
+        "postergação",
+        "CBS importação",
+        "IBS importação"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Ato Conjunto RFB/CGIBS nº 10, assinado em 04/12/2026 e publicado no DOU em 07/12/2026 (Edição Extra). Dispõe sobre a postergação do pagamento da CBS e do IBS devidos na importação de bens materiais em remessas internacionais sujeitas ao Regime de Tributação Simplificada (RTS) — pagamento pode ocorrer até o 21º dia seguinte ao pagamento ao correio (remessa postal) ou à liberação registrada no Siscomex Remessa (courier certificado como OEA). Fonte: https://www.legisweb.com.br/noticia/?id=35111 . Confirmar PDF oficial em https://cgibs.gov.br/atos-conjuntos antes da conversão. Detectada automaticamente em 2026-12-09 pela rotina 'Watch reforma tributária — pendências repo'."
+      "no_repo": true
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 12/2026",
