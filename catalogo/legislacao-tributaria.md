@@ -2,7 +2,7 @@
 
 > **Versao:** 1.0 - **Atualizado em:** 2026-12-18
 
-> **Cobertura:** 73 pecas indexadas (60 com texto integral no repo)
+> **Cobertura:** 73 pecas indexadas (66 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -45,12 +45,12 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Documentação de Apoio ao PGDAS-D 2027 | Documentação técnica da SE/CGSN para transição do PGDAS-D à Reforma Tributária — De/Para de atividades, Tabela de Compatibilidade 2026/2027, referência à API no Receita Integra. Não é norma; é guia operacional (publicada 11/12/2026, atualizada 12/12/2026). | 2026-12-11 | [`doc-apoio-pgdas-d-2027`](../doc-apoio-pgdas-d-2027/) | [OK] |
 | IN RFB 2.355/2026 | Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS | 2026-12-11 | [`in-rfb-2355-2026`](../in-rfb-2355-2026/) | [  ] |
 | Resolução Senado 61/2026 | Fixa alíquota de referência da CBS para 2027 em 10,5% nominal (aplicada 10,4% por desconto de 0,1 pp em 2027-2028) e redutor de 39,7% para compras públicas. | 2026-12-11 | [`resolucao-senado-61-2026`](../resolucao-senado-61-2026/) | [OK] |
-| Ato Conjunto RFB/CGIBS 13/2026 | Aplicação do IPCA para atualização monetária dos valores previstos nos regulamentos da CBS e do IBS, e divulgação dos valores atualizados. | 2026-12-14 | [`ato-conjunto-rfb-cgibs-13-2026`](../ato-conjunto-rfb-cgibs-13-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 14/2026 | Fatores de redução e margens presumidas aplicáveis à base de cálculo da CBS e do IBS na importação de serviços financeiros remunerados por margem. | 2026-12-14 | [`ato-conjunto-rfb-cgibs-14-2026`](../ato-conjunto-rfb-cgibs-14-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 15/2026 | Institui regime transitório e excepcional para recolhimento da CBS e do IBS nos períodos de apuração de janeiro a outubro de 2027 (pagamento estimado no mês seguinte à apuração). | 2026-12-14 | [`ato-conjunto-rfb-cgibs-15-2026`](../ato-conjunto-rfb-cgibs-15-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 16/2026 | Fixa em 360 dias o prazo para retorno ao Brasil de mercadorias enviadas em consignação que não foram vendidas, para fins de CBS e IBS. | 2026-12-15 | [`ato-conjunto-rfb-cgibs-16-2026`](../ato-conjunto-rfb-cgibs-16-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 17/2026 | Dispensa temporária de habilitação específica para suspensão da CBS e do IBS no regime de drawback, até 30 de junho de 2027. | 2026-12-15 | [`ato-conjunto-rfb-cgibs-17-2026`](../ato-conjunto-rfb-cgibs-17-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 18/2026 | Regras para transferência de bens adquiridos com benefícios do Reporto antes do decurso do prazo de cinco anos, para fins de CBS e IBS. | 2026-12-15 | [`ato-conjunto-rfb-cgibs-18-2026`](../ato-conjunto-rfb-cgibs-18-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 13/2026 | Aplicação do IPCA na atualização monetária dos valores previstos nos regulamentos CBS/IBS e divulgação dos valores atualizados. | 2026-12-14 | [`ato-conjunto-13-2026`](../ato-conjunto-13-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 14/2026 | Fixa fatores de redução e margens presumidas na base de cálculo da CBS/IBS na importação de serviços financeiros remunerados por margem. | 2026-12-14 | [`ato-conjunto-14-2026`](../ato-conjunto-14-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 15/2026 | 🔴 REGIME TRANSITÓRIO de recolhimento da CBS e do IBS aplicável aos períodos de apuração de janeiro a outubro de 2027. | 2026-12-14 | [`ato-conjunto-15-2026`](../ato-conjunto-15-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 16/2026 | Justificação do retorno de bens materiais ao País e prazo máximo para retorno de bens em consignação (não incidência CBS/IBS). | 2026-12-15 | [`ato-conjunto-16-2026`](../ato-conjunto-16-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 17/2026 | Dispensa de habilitação para fruição da suspensão de CBS/IBS no regime aduaneiro especial de drawback, na modalidade de suspensão. | 2026-12-15 | [`ato-conjunto-17-2026`](../ato-conjunto-17-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 18/2026 | Autorização para transferência de propriedade de bens no Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto), antes do prazo de 5 anos. | 2026-12-15 | [`ato-conjunto-18-2026`](../ato-conjunto-18-2026/) | [OK] |
 | Lei 15.588/2026 | Institui a CIDE-Digital, estabelece regras do Imposto Seletivo (IS) e altera a legislação tributária (CSLL de bancos, tributação de investimentos e títulos isentos). | 2026-12-15 | [`lei-15588-2026`](../lei-15588-2026/) | [  ] |
 
 ## 2. Tributario Federal (geral)
@@ -190,12 +190,12 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Documentação de Apoio ao PGDAS-D 2027 | Documentação técnica da SE/CGSN para transição do PGDAS-D à Reforma Tributária — De/Para de atividades, Tabela de Compatibilidade 2026/2027, referência à API no Receita Integra. Não é norma; é guia operacional (publicada 11/12/2026, atualizada 12/12/2026). | 2026-12-11 | [`doc-apoio-pgdas-d-2027`](../doc-apoio-pgdas-d-2027/) | [OK] |
 | IN RFB 2.355/2026 | Altera a IN RFB nº 2.055/2021 para instituir o Pedido para Utilização de Créditos (PUC) de PIS/Pasep e Cofins na compensação de débitos da CBS | 2026-12-11 | [`in-rfb-2355-2026`](../in-rfb-2355-2026/) | [  ] |
 | Resolução Senado 61/2026 | Fixa alíquota de referência da CBS para 2027 em 10,5% nominal (aplicada 10,4% por desconto de 0,1 pp em 2027-2028) e redutor de 39,7% para compras públicas. | 2026-12-11 | [`resolucao-senado-61-2026`](../resolucao-senado-61-2026/) | [OK] |
-| Ato Conjunto RFB/CGIBS 13/2026 | Aplicação do IPCA para atualização monetária dos valores previstos nos regulamentos da CBS e do IBS, e divulgação dos valores atualizados. | 2026-12-14 | [`ato-conjunto-rfb-cgibs-13-2026`](../ato-conjunto-rfb-cgibs-13-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 14/2026 | Fatores de redução e margens presumidas aplicáveis à base de cálculo da CBS e do IBS na importação de serviços financeiros remunerados por margem. | 2026-12-14 | [`ato-conjunto-rfb-cgibs-14-2026`](../ato-conjunto-rfb-cgibs-14-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 15/2026 | Institui regime transitório e excepcional para recolhimento da CBS e do IBS nos períodos de apuração de janeiro a outubro de 2027 (pagamento estimado no mês seguinte à apuração). | 2026-12-14 | [`ato-conjunto-rfb-cgibs-15-2026`](../ato-conjunto-rfb-cgibs-15-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 16/2026 | Fixa em 360 dias o prazo para retorno ao Brasil de mercadorias enviadas em consignação que não foram vendidas, para fins de CBS e IBS. | 2026-12-15 | [`ato-conjunto-rfb-cgibs-16-2026`](../ato-conjunto-rfb-cgibs-16-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 17/2026 | Dispensa temporária de habilitação específica para suspensão da CBS e do IBS no regime de drawback, até 30 de junho de 2027. | 2026-12-15 | [`ato-conjunto-rfb-cgibs-17-2026`](../ato-conjunto-rfb-cgibs-17-2026/) | [  ] |
-| Ato Conjunto RFB/CGIBS 18/2026 | Regras para transferência de bens adquiridos com benefícios do Reporto antes do decurso do prazo de cinco anos, para fins de CBS e IBS. | 2026-12-15 | [`ato-conjunto-rfb-cgibs-18-2026`](../ato-conjunto-rfb-cgibs-18-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 13/2026 | Aplicação do IPCA na atualização monetária dos valores previstos nos regulamentos CBS/IBS e divulgação dos valores atualizados. | 2026-12-14 | [`ato-conjunto-13-2026`](../ato-conjunto-13-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 14/2026 | Fixa fatores de redução e margens presumidas na base de cálculo da CBS/IBS na importação de serviços financeiros remunerados por margem. | 2026-12-14 | [`ato-conjunto-14-2026`](../ato-conjunto-14-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 15/2026 | 🔴 REGIME TRANSITÓRIO de recolhimento da CBS e do IBS aplicável aos períodos de apuração de janeiro a outubro de 2027. | 2026-12-14 | [`ato-conjunto-15-2026`](../ato-conjunto-15-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 16/2026 | Justificação do retorno de bens materiais ao País e prazo máximo para retorno de bens em consignação (não incidência CBS/IBS). | 2026-12-15 | [`ato-conjunto-16-2026`](../ato-conjunto-16-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 17/2026 | Dispensa de habilitação para fruição da suspensão de CBS/IBS no regime aduaneiro especial de drawback, na modalidade de suspensão. | 2026-12-15 | [`ato-conjunto-17-2026`](../ato-conjunto-17-2026/) | [OK] |
+| Ato Conjunto RFB/CGIBS 18/2026 | Autorização para transferência de propriedade de bens no Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto), antes do prazo de 5 anos. | 2026-12-15 | [`ato-conjunto-18-2026`](../ato-conjunto-18-2026/) | [OK] |
 | Lei 15.588/2026 | Institui a CIDE-Digital, estabelece regras do Imposto Seletivo (IS) e altera a legislação tributária (CSLL de bancos, tributação de investimentos e títulos isentos). | 2026-12-15 | [`lei-15588-2026`](../lei-15588-2026/) | [  ] |
 
 ---

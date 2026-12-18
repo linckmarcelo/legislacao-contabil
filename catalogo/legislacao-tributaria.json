@@ -1474,138 +1474,154 @@
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 13/2026",
-      "titulo": "Aplicação do IPCA para atualização monetária dos valores previstos nos regulamentos da CBS e do IBS, e divulgação dos valores atualizados.",
+      "titulo": "Aplicação do IPCA na atualização monetária dos valores previstos nos regulamentos CBS/IBS e divulgação dos valores atualizados.",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
+        "ibs-cbs",
+        "atualizacao-monetaria",
+        "ipca"
       ],
       "data": "2026-12-14",
-      "pasta_repo": "ato-conjunto-rfb-cgibs-13-2026",
+      "pasta_repo": "ato-conjunto-13-2026",
       "situacao": "vigente",
       "tags": [
-        "IBS",
-        "CBS",
         "IPCA",
-        "atualizacao-monetaria",
-        "regulamento-ibs-cbs"
+        "atualização monetária",
+        "CBS",
+        "IBS",
+        "regulamento",
+        "Decreto 12.955",
+        "Res. CGIBS 6"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf (DOU 15/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+      "no_repo": true
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 14/2026",
-      "titulo": "Fatores de redução e margens presumidas aplicáveis à base de cálculo da CBS e do IBS na importação de serviços financeiros remunerados por margem.",
+      "titulo": "Fixa fatores de redução e margens presumidas na base de cálculo da CBS/IBS na importação de serviços financeiros remunerados por margem.",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-14",
-      "pasta_repo": "ato-conjunto-rfb-cgibs-14-2026",
-      "situacao": "vigente",
-      "tags": [
-        "IBS",
-        "CBS",
+        "ibs-cbs",
         "servicos-financeiros",
         "importacao",
-        "base-de-calculo",
-        "margem-presumida"
+        "margens-presumidas"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 15-16/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+      "data": "2026-12-14",
+      "pasta_repo": "ato-conjunto-14-2026",
+      "situacao": "vigente",
+      "tags": [
+        "margens presumidas",
+        "fator de redução",
+        "importação de serviços",
+        "serviços financeiros",
+        "CBS",
+        "IBS",
+        "art. 328 Dec. 12.955"
+      ],
+      "no_repo": true
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 15/2026",
-      "titulo": "Institui regime transitório e excepcional para recolhimento da CBS e do IBS nos períodos de apuração de janeiro a outubro de 2027 (pagamento estimado no mês seguinte à apuração).",
+      "titulo": "🔴 REGIME TRANSITÓRIO de recolhimento da CBS e do IBS aplicável aos períodos de apuração de janeiro a outubro de 2027.",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-14",
-      "pasta_repo": "ato-conjunto-rfb-cgibs-15-2026",
-      "situacao": "vigente",
-      "tags": [
-        "IBS",
-        "CBS",
+        "ibs-cbs",
         "regime-transitorio",
         "recolhimento",
-        "2027",
-        "apuracao-assistida"
+        "2027"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf (DOU 15/12/2026, Edição Extra). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+      "data": "2026-12-14",
+      "pasta_repo": "ato-conjunto-15-2026",
+      "situacao": "vigente",
+      "tags": [
+        "regime transitório 2027",
+        "recolhimento CBS",
+        "recolhimento IBS",
+        "jan-out 2027",
+        "arts. 44 e 46 Dec. 12.955"
+      ],
+      "no_repo": true
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 16/2026",
-      "titulo": "Fixa em 360 dias o prazo para retorno ao Brasil de mercadorias enviadas em consignação que não foram vendidas, para fins de CBS e IBS.",
+      "titulo": "Justificação do retorno de bens materiais ao País e prazo máximo para retorno de bens em consignação (não incidência CBS/IBS).",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
-      ],
-      "data": "2026-12-15",
-      "pasta_repo": "ato-conjunto-rfb-cgibs-16-2026",
-      "situacao": "vigente",
-      "tags": [
-        "IBS",
-        "CBS",
+        "ibs-cbs",
         "exportacao",
         "consignacao",
-        "retorno-mercadorias"
+        "nao-incidencia"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 17/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+      "data": "2026-12-15",
+      "pasta_repo": "ato-conjunto-16-2026",
+      "situacao": "vigente",
+      "tags": [
+        "consignação",
+        "retorno de bens",
+        "exportação",
+        "não incidência",
+        "CBS importação",
+        "IBS importação",
+        "art. 76 Dec. 12.955"
+      ],
+      "no_repo": true
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 17/2026",
-      "titulo": "Dispensa temporária de habilitação específica para suspensão da CBS e do IBS no regime de drawback, até 30 de junho de 2027.",
+      "titulo": "Dispensa de habilitação para fruição da suspensão de CBS/IBS no regime aduaneiro especial de drawback, na modalidade de suspensão.",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
+        "ibs-cbs",
+        "drawback",
+        "regimes-aduaneiros-especiais",
+        "suspensao"
       ],
       "data": "2026-12-15",
-      "pasta_repo": "ato-conjunto-rfb-cgibs-17-2026",
+      "pasta_repo": "ato-conjunto-17-2026",
       "situacao": "vigente",
       "tags": [
-        "IBS",
-        "CBS",
         "drawback",
-        "habilitacao",
-        "suspensao",
-        "beneficio-fiscal"
+        "drawback suspensão",
+        "regime aduaneiro especial",
+        "dispensa habilitação",
+        "art. 90 §3º LC 214",
+        "art. 161 Dec. 12.955"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 17/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+      "no_repo": true
     },
     {
       "codigo": "Ato Conjunto RFB/CGIBS 18/2026",
-      "titulo": "Regras para transferência de bens adquiridos com benefícios do Reporto antes do decurso do prazo de cinco anos, para fins de CBS e IBS.",
+      "titulo": "Autorização para transferência de propriedade de bens no Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto), antes do prazo de 5 anos.",
       "familia": "ATO CONJUNTO",
       "ambito": "federal",
       "assunto": [
         "reforma-tributaria",
-        "tributario-federal"
+        "ibs-cbs",
+        "reporto",
+        "portuario",
+        "transferencia-bens"
       ],
       "data": "2026-12-15",
-      "pasta_repo": "ato-conjunto-rfb-cgibs-18-2026",
+      "pasta_repo": "ato-conjunto-18-2026",
       "situacao": "vigente",
       "tags": [
-        "IBS",
-        "CBS",
         "Reporto",
-        "transferencia-de-bens",
-        "equipamentos-portuarios-ferroviarios"
+        "portuário",
+        "transferência de propriedade",
+        "prazo 5 anos",
+        "art. 105 §3º LC 214",
+        "art. 186 Dec. 12.955"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 17/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+      "no_repo": true
     },
     {
       "codigo": "Lei 15.588/2026",
