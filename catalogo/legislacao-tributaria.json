@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-15",
+    "atualizado_em": "2026-12-18",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1471,6 +1471,164 @@
         "Senado"
       ],
       "no_repo": true
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 13/2026",
+      "titulo": "Aplicação do IPCA para atualização monetária dos valores previstos nos regulamentos da CBS e do IBS, e divulgação dos valores atualizados.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-14",
+      "pasta_repo": "ato-conjunto-rfb-cgibs-13-2026",
+      "situacao": "vigente",
+      "tags": [
+        "IBS",
+        "CBS",
+        "IPCA",
+        "atualizacao-monetaria",
+        "regulamento-ibs-cbs"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf (DOU 15/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 14/2026",
+      "titulo": "Fatores de redução e margens presumidas aplicáveis à base de cálculo da CBS e do IBS na importação de serviços financeiros remunerados por margem.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-14",
+      "pasta_repo": "ato-conjunto-rfb-cgibs-14-2026",
+      "situacao": "vigente",
+      "tags": [
+        "IBS",
+        "CBS",
+        "servicos-financeiros",
+        "importacao",
+        "base-de-calculo",
+        "margem-presumida"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 15-16/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 15/2026",
+      "titulo": "Institui regime transitório e excepcional para recolhimento da CBS e do IBS nos períodos de apuração de janeiro a outubro de 2027 (pagamento estimado no mês seguinte à apuração).",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-14",
+      "pasta_repo": "ato-conjunto-rfb-cgibs-15-2026",
+      "situacao": "vigente",
+      "tags": [
+        "IBS",
+        "CBS",
+        "regime-transitorio",
+        "recolhimento",
+        "2027",
+        "apuracao-assistida"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf (DOU 15/12/2026, Edição Extra). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 16/2026",
+      "titulo": "Fixa em 360 dias o prazo para retorno ao Brasil de mercadorias enviadas em consignação que não foram vendidas, para fins de CBS e IBS.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-15",
+      "pasta_repo": "ato-conjunto-rfb-cgibs-16-2026",
+      "situacao": "vigente",
+      "tags": [
+        "IBS",
+        "CBS",
+        "exportacao",
+        "consignacao",
+        "retorno-mercadorias"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 17/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 17/2026",
+      "titulo": "Dispensa temporária de habilitação específica para suspensão da CBS e do IBS no regime de drawback, até 30 de junho de 2027.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-15",
+      "pasta_repo": "ato-conjunto-rfb-cgibs-17-2026",
+      "situacao": "vigente",
+      "tags": [
+        "IBS",
+        "CBS",
+        "drawback",
+        "habilitacao",
+        "suspensao",
+        "beneficio-fiscal"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 17/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 18/2026",
+      "titulo": "Regras para transferência de bens adquiridos com benefícios do Reporto antes do decurso do prazo de cinco anos, para fins de CBS e IBS.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-15",
+      "pasta_repo": "ato-conjunto-rfb-cgibs-18-2026",
+      "situacao": "vigente",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Reporto",
+        "transferencia-de-bens",
+        "equipamentos-portuarios-ferroviarios"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://cgibs.gov.br/atos-conjuntos (DOU 17/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Lei 15.588/2026",
+      "titulo": "Institui a CIDE-Digital, estabelece regras do Imposto Seletivo (IS) e altera a legislação tributária (CSLL de bancos, tributação de investimentos e títulos isentos).",
+      "familia": "LEI",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-15",
+      "pasta_repo": "lei-15588-2026",
+      "situacao": "vigente",
+      "tags": [
+        "imposto-seletivo",
+        "IS",
+        "CIDE-Digital",
+        "CSLL",
+        "EC-143-2026",
+        "plataformas-digitais"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15588.htm (sancionada em 15/12/2026, DOU 16/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }
