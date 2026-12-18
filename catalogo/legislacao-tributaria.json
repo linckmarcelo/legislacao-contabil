@@ -1625,26 +1625,31 @@
     },
     {
       "codigo": "Lei 15.588/2026",
-      "titulo": "Institui a CIDE-Digital, estabelece regras do Imposto Seletivo (IS) e altera a legislação tributária (CSLL de bancos, tributação de investimentos e títulos isentos).",
+      "titulo": "🔴 Institui a CIDE-DIGITAL (Contribuição de Intervenção no Domínio Econômico sobre serviços digitais de exploração da atenção digital, intermediação digital e exploração econômica de dados — agentes econômicos de grande porte) com base no art. 149 §5º CF; dispõe sobre o tratamento das diferenças temporárias de perdas em créditos inadimplidos (art. 6º Lei 14.467/2022); altera a legislação tributária.",
       "familia": "LEI",
       "ambito": "federal",
       "assunto": [
-        "reforma-tributaria",
-        "tributario-federal"
+        "cide-digital",
+        "economia-digital",
+        "tributario-federal",
+        "creditos-inadimplidos"
       ],
       "data": "2026-12-15",
       "pasta_repo": "lei-15588-2026",
       "situacao": "vigente",
       "tags": [
-        "imposto-seletivo",
-        "IS",
         "CIDE-Digital",
-        "CSLL",
-        "EC-143-2026",
-        "plataformas-digitais"
+        "economia digital",
+        "big techs",
+        "atenção digital",
+        "intermediação digital",
+        "dados",
+        "art. 149 CF",
+        "Lei 14.467/2022",
+        "créditos inadimplidos",
+        "diferenças temporárias"
       ],
-      "no_repo": false,
-      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15588.htm (sancionada em 15/12/2026, DOU 16/12/2026). Detectada automaticamente em 2026-12-18 pela rotina 'Watch reforma tributária — pendências repo'."
+      "no_repo": true
     }
   ]
 }

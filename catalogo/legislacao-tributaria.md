@@ -2,7 +2,7 @@
 
 > **Versao:** 1.0 - **Atualizado em:** 2026-12-18
 
-> **Cobertura:** 73 pecas indexadas (66 com texto integral no repo)
+> **Cobertura:** 73 pecas indexadas (67 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -51,7 +51,6 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 16/2026 | Justificação do retorno de bens materiais ao País e prazo máximo para retorno de bens em consignação (não incidência CBS/IBS). | 2026-12-15 | [`ato-conjunto-16-2026`](../ato-conjunto-16-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 17/2026 | Dispensa de habilitação para fruição da suspensão de CBS/IBS no regime aduaneiro especial de drawback, na modalidade de suspensão. | 2026-12-15 | [`ato-conjunto-17-2026`](../ato-conjunto-17-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 18/2026 | Autorização para transferência de propriedade de bens no Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto), antes do prazo de 5 anos. | 2026-12-15 | [`ato-conjunto-18-2026`](../ato-conjunto-18-2026/) | [OK] |
-| Lei 15.588/2026 | Institui a CIDE-Digital, estabelece regras do Imposto Seletivo (IS) e altera a legislação tributária (CSLL de bancos, tributação de investimentos e títulos isentos). | 2026-12-15 | [`lei-15588-2026`](../lei-15588-2026/) | [  ] |
 
 ## 2. Tributario Federal (geral)
 
@@ -81,6 +80,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | LC 236/2026 | Altera o CTN (Lei 5.172/1966) — normas gerais para solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira | 2026-09-04 | [`lc-236-2026`](../lc-236-2026/) | [OK] |
 | Decreto 13.140/2026 | Dispensa de inscrição no CNPJ e de emissão de documentos fiscais eletrônicos aplicáveis ao nanoempreendedor e ao MEI (âmbito da União) | 2026-10-21 | [`decreto-13140-2026`](../decreto-13140-2026/) | [OK] |
 | IN RFB 2.352/2026 | Dispõe sobre procedimentos de habilitação, coabilitação, concessão, reconhecimento e opção a regimes especiais de tributação, benefícios fiscais e créditos financeiros operacionalizados pela RFB (base: Lei 14.973/2024 art. 43 §2º). | 2026-11-23 | [`in-rfb-2352-2026`](../in-rfb-2352-2026/) | [OK] |
+| Lei 15.588/2026 | 🔴 Institui a CIDE-DIGITAL (Contribuição de Intervenção no Domínio Econômico sobre serviços digitais de exploração da atenção digital, intermediação digital e exploração econômica de dados — agentes econômicos de grande porte) com base no art. 149 §5º CF; dispõe sobre o tratamento das diferenças temporárias de perdas em créditos inadimplidos (art. 6º Lei 14.467/2022); altera a legislação tributária. | 2026-12-15 | [`lei-15588-2026`](../lei-15588-2026/) | [OK] |
 
 ## 3. IRPF
 
@@ -196,7 +196,7 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 16/2026 | Justificação do retorno de bens materiais ao País e prazo máximo para retorno de bens em consignação (não incidência CBS/IBS). | 2026-12-15 | [`ato-conjunto-16-2026`](../ato-conjunto-16-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 17/2026 | Dispensa de habilitação para fruição da suspensão de CBS/IBS no regime aduaneiro especial de drawback, na modalidade de suspensão. | 2026-12-15 | [`ato-conjunto-17-2026`](../ato-conjunto-17-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 18/2026 | Autorização para transferência de propriedade de bens no Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto), antes do prazo de 5 anos. | 2026-12-15 | [`ato-conjunto-18-2026`](../ato-conjunto-18-2026/) | [OK] |
-| Lei 15.588/2026 | Institui a CIDE-Digital, estabelece regras do Imposto Seletivo (IS) e altera a legislação tributária (CSLL de bancos, tributação de investimentos e títulos isentos). | 2026-12-15 | [`lei-15588-2026`](../lei-15588-2026/) | [  ] |
+| Lei 15.588/2026 | 🔴 Institui a CIDE-DIGITAL (Contribuição de Intervenção no Domínio Econômico sobre serviços digitais de exploração da atenção digital, intermediação digital e exploração econômica de dados — agentes econômicos de grande porte) com base no art. 149 §5º CF; dispõe sobre o tratamento das diferenças temporárias de perdas em créditos inadimplidos (art. 6º Lei 14.467/2022); altera a legislação tributária. | 2026-12-15 | [`lei-15588-2026`](../lei-15588-2026/) | [OK] |
 
 ---
 
