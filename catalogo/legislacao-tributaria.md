@@ -1,8 +1,8 @@
 # Catalogo de Legislacao Tributaria, Trabalhista e Societaria
 
-> **Versao:** 1.0 - **Atualizado em:** 2026-12-18
+> **Versao:** 1.0 - **Atualizado em:** 2026-12-19
 
-> **Cobertura:** 73 pecas indexadas (67 com texto integral no repo)
+> **Cobertura:** 77 pecas indexadas (67 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -51,6 +51,10 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 16/2026 | Justificação do retorno de bens materiais ao País e prazo máximo para retorno de bens em consignação (não incidência CBS/IBS). | 2026-12-15 | [`ato-conjunto-16-2026`](../ato-conjunto-16-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 17/2026 | Dispensa de habilitação para fruição da suspensão de CBS/IBS no regime aduaneiro especial de drawback, na modalidade de suspensão. | 2026-12-15 | [`ato-conjunto-17-2026`](../ato-conjunto-17-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 18/2026 | Autorização para transferência de propriedade de bens no Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto), antes do prazo de 5 anos. | 2026-12-15 | [`ato-conjunto-18-2026`](../ato-conjunto-18-2026/) | [OK] |
+| Ato Técnico Conjunto RFB/CGIBS 16/2026 | Aprova a Nota Técnica 2025.002-RTC v1.61 (Reforma Tributária do Consumo — Adequações NF-e/NFC-e), com especificações técnicas e regras de negócio da NF-e (modelo 55) e NFC-e (modelo 65) para CBS e IBS. Assinado em 15/12/2026. | 2026-12-15 | [`ato-tecnico-conjunto-16-2026`](../ato-tecnico-conjunto-16-2026/) | [  ] |
+| Portaria Conjunta MF/CGIBS 16/2026 | Fixa os percentuais de crédito presumido de CBS (4,48%) e IBS (0,054%) para 2027 nas aquisições de serviços de transporte rodoviário de cargas prestados por transportadores autônomos pessoas físicas não contribuintes do IBS/CBS e por MEIs (art. da LC 214/2025 e Decreto 12.955/2026). | 2026-12-16 | [`portaria-conjunta-mf-cgibs-16-2026`](../portaria-conjunta-mf-cgibs-16-2026/) | [  ] |
+| Portaria Conjunta MF/CGIBS 17/2026 | Fixa os percentuais de crédito presumido de CBS e IBS para 2027 nas aquisições de produtores rurais não contribuintes e de produtores rurais integrados (art. 247, §1º, do Decreto 12.955/2026 e Resolução CGIBS 6/2026). | 2026-12-17 | [`portaria-conjunta-mf-cgibs-17-2026`](../portaria-conjunta-mf-cgibs-17-2026/) | [  ] |
+| LC 242/2026 | 🔴 Lei Complementar que (i) permite dedução, do IRPJ e CSLL, de receitas não operacionais de empresas decorrentes do reconhecimento contábil de investimentos do parceiro privado em contratos de PDP do SUS; (ii) exclui da receita bruta do Simples Nacional e da base do IRPF/IRPJ/CSLL recursos recebidos por agentes/proponentes de projetos aprovados no Pronac e por projetos audiovisuais aprovados pela Ancine; (iii) fixa, para voos regulares de passageiros, a alíquota de IBS/CBS vigente na data de confirmação da emissão do bilhete e base de cálculo igual a metade do valor em viagens internacionais ida-e-volta vendidas em conjunto; lista aérea regional por ato conjunto CGIBS/RFB sem crédito ao adquirente; e (iv) autoriza antecipar R$ 3 bilhões em 2026 de destinação prevista na Lei 15.164/2025 para 2029. | 2026-12-18 | [`lc-242-2026`](../lc-242-2026/) | [  ] |
 
 ## 2. Tributario Federal (geral)
 
@@ -197,6 +201,10 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | Ato Conjunto RFB/CGIBS 17/2026 | Dispensa de habilitação para fruição da suspensão de CBS/IBS no regime aduaneiro especial de drawback, na modalidade de suspensão. | 2026-12-15 | [`ato-conjunto-17-2026`](../ato-conjunto-17-2026/) | [OK] |
 | Ato Conjunto RFB/CGIBS 18/2026 | Autorização para transferência de propriedade de bens no Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária (Reporto), antes do prazo de 5 anos. | 2026-12-15 | [`ato-conjunto-18-2026`](../ato-conjunto-18-2026/) | [OK] |
 | Lei 15.588/2026 | 🔴 Institui a CIDE-DIGITAL (Contribuição de Intervenção no Domínio Econômico sobre serviços digitais de exploração da atenção digital, intermediação digital e exploração econômica de dados — agentes econômicos de grande porte) com base no art. 149 §5º CF; dispõe sobre o tratamento das diferenças temporárias de perdas em créditos inadimplidos (art. 6º Lei 14.467/2022); altera a legislação tributária. | 2026-12-15 | [`lei-15588-2026`](../lei-15588-2026/) | [OK] |
+| Ato Técnico Conjunto RFB/CGIBS 16/2026 | Aprova a Nota Técnica 2025.002-RTC v1.61 (Reforma Tributária do Consumo — Adequações NF-e/NFC-e), com especificações técnicas e regras de negócio da NF-e (modelo 55) e NFC-e (modelo 65) para CBS e IBS. Assinado em 15/12/2026. | 2026-12-15 | [`ato-tecnico-conjunto-16-2026`](../ato-tecnico-conjunto-16-2026/) | [  ] |
+| Portaria Conjunta MF/CGIBS 16/2026 | Fixa os percentuais de crédito presumido de CBS (4,48%) e IBS (0,054%) para 2027 nas aquisições de serviços de transporte rodoviário de cargas prestados por transportadores autônomos pessoas físicas não contribuintes do IBS/CBS e por MEIs (art. da LC 214/2025 e Decreto 12.955/2026). | 2026-12-16 | [`portaria-conjunta-mf-cgibs-16-2026`](../portaria-conjunta-mf-cgibs-16-2026/) | [  ] |
+| Portaria Conjunta MF/CGIBS 17/2026 | Fixa os percentuais de crédito presumido de CBS e IBS para 2027 nas aquisições de produtores rurais não contribuintes e de produtores rurais integrados (art. 247, §1º, do Decreto 12.955/2026 e Resolução CGIBS 6/2026). | 2026-12-17 | [`portaria-conjunta-mf-cgibs-17-2026`](../portaria-conjunta-mf-cgibs-17-2026/) | [  ] |
+| LC 242/2026 | 🔴 Lei Complementar que (i) permite dedução, do IRPJ e CSLL, de receitas não operacionais de empresas decorrentes do reconhecimento contábil de investimentos do parceiro privado em contratos de PDP do SUS; (ii) exclui da receita bruta do Simples Nacional e da base do IRPF/IRPJ/CSLL recursos recebidos por agentes/proponentes de projetos aprovados no Pronac e por projetos audiovisuais aprovados pela Ancine; (iii) fixa, para voos regulares de passageiros, a alíquota de IBS/CBS vigente na data de confirmação da emissão do bilhete e base de cálculo igual a metade do valor em viagens internacionais ida-e-volta vendidas em conjunto; lista aérea regional por ato conjunto CGIBS/RFB sem crédito ao adquirente; e (iv) autoriza antecipar R$ 3 bilhões em 2026 de destinação prevista na Lei 15.164/2025 para 2029. | 2026-12-18 | [`lc-242-2026`](../lc-242-2026/) | [  ] |
 
 ---
 

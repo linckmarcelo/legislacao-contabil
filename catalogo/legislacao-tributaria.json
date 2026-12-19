@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-18",
+    "atualizado_em": "2026-12-19",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1650,6 +1650,129 @@
         "diferenças temporárias"
       ],
       "no_repo": true
+    },
+    {
+      "codigo": "Ato Técnico Conjunto RFB/CGIBS 16/2026",
+      "titulo": "Aprova a Nota Técnica 2025.002-RTC v1.61 (Reforma Tributária do Consumo — Adequações NF-e/NFC-e), com especificações técnicas e regras de negócio da NF-e (modelo 55) e NFC-e (modelo 65) para CBS e IBS. Assinado em 15/12/2026.",
+      "familia": "ATO-TECNICO-CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "nf-e",
+        "nfc-e",
+        "ibs",
+        "cbs",
+        "especificacao-tecnica"
+      ],
+      "data": "2026-12-15",
+      "pasta_repo": "ato-tecnico-conjunto-16-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ATC 16",
+        "NT 2025.002 v1.61",
+        "NF-e modelo 55",
+        "NFC-e modelo 65",
+        "RTC"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado em 15/12/2026, publicado em edição extra do DOU de 17/12/2026. Fontes: https://atlaspublico.com.br/noticias/receita-e-cgibs-aprovam-versao-1-61-da-nota-tecnica-da-nf-e-112623 ; https://www.dpc.com.br/reforma-tributaria-boletim-semanal-de-12-12-a-18-12/ . Detectada automaticamente em 2026-12-19 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Portaria Conjunta MF/CGIBS 16/2026",
+      "titulo": "Fixa os percentuais de crédito presumido de CBS (4,48%) e IBS (0,054%) para 2027 nas aquisições de serviços de transporte rodoviário de cargas prestados por transportadores autônomos pessoas físicas não contribuintes do IBS/CBS e por MEIs (art. da LC 214/2025 e Decreto 12.955/2026).",
+      "familia": "PORTARIA",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "credito-presumido",
+        "transporte-cargas",
+        "mei",
+        "2027"
+      ],
+      "data": "2026-12-16",
+      "pasta_repo": "portaria-conjunta-mf-cgibs-16-2026",
+      "situacao": "vigente",
+      "tags": [
+        "crédito presumido",
+        "frete autônomo",
+        "MEI",
+        "transporte rodoviário de cargas",
+        "CBS 4,48%",
+        "IBS 0,054%",
+        "Portaria Conjunta MF/CGIBS",
+        "LC 214/2025",
+        "Dec. 12.955/2026"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 16/12/2026, publicada em edição extra do DOU de 17/12/2026. Fontes: https://atlaspublico.com.br/noticias/fazenda-e-cgibs-fixam-percentuais-de-credito-presumido-de-112634 ; https://www.fetransul.com.br/2026/12/18/portaria-define-percentuais-de-credito-presumido-de-cbs-e-ibs-para-o-transporte-de-cargas-em-2027/ . Detectada automaticamente em 2026-12-19 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Portaria Conjunta MF/CGIBS 17/2026",
+      "titulo": "Fixa os percentuais de crédito presumido de CBS e IBS para 2027 nas aquisições de produtores rurais não contribuintes e de produtores rurais integrados (art. 247, §1º, do Decreto 12.955/2026 e Resolução CGIBS 6/2026).",
+      "familia": "PORTARIA",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "credito-presumido",
+        "produtor-rural",
+        "2027"
+      ],
+      "data": "2026-12-17",
+      "pasta_repo": "portaria-conjunta-mf-cgibs-17-2026",
+      "situacao": "vigente",
+      "tags": [
+        "crédito presumido rural",
+        "produtor rural",
+        "produtor rural integrado",
+        "CBS",
+        "IBS",
+        "Portaria Conjunta MF/CGIBS",
+        "art. 247 Dec. 12.955/2026",
+        "Res. CGIBS 6/2026"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinada em 17/12/2026, publicada em edição extra do DOU de 17/12/2026. Fontes: https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-fixam-percentuais-de-credito-112632 ; https://conjur.com.br/2026-dez-18/portaria-define-percentuais-de-credito-presumido-para-cbs-e-ibs-para-produtor-rural/ . Detectada automaticamente em 2026-12-19 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "LC 242/2026",
+      "titulo": "🔴 Lei Complementar que (i) permite dedução, do IRPJ e CSLL, de receitas não operacionais de empresas decorrentes do reconhecimento contábil de investimentos do parceiro privado em contratos de PDP do SUS; (ii) exclui da receita bruta do Simples Nacional e da base do IRPF/IRPJ/CSLL recursos recebidos por agentes/proponentes de projetos aprovados no Pronac e por projetos audiovisuais aprovados pela Ancine; (iii) fixa, para voos regulares de passageiros, a alíquota de IBS/CBS vigente na data de confirmação da emissão do bilhete e base de cálculo igual a metade do valor em viagens internacionais ida-e-volta vendidas em conjunto; lista aérea regional por ato conjunto CGIBS/RFB sem crédito ao adquirente; e (iv) autoriza antecipar R$ 3 bilhões em 2026 de destinação prevista na Lei 15.164/2025 para 2029.",
+      "familia": "LC",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "simples-nacional",
+        "irpj",
+        "csll",
+        "irpf",
+        "pdp-sus",
+        "cultura",
+        "aviacao",
+        "tributario-federal"
+      ],
+      "data": "2026-12-18",
+      "pasta_repo": "lc-242-2026",
+      "situacao": "vigente",
+      "tags": [
+        "LC 242",
+        "PDP SUS",
+        "Pronac",
+        "Ancine",
+        "cultura",
+        "aviação",
+        "transporte aéreo regional",
+        "IBS",
+        "CBS",
+        "Simples Nacional",
+        "IRPJ",
+        "CSLL",
+        "Lei 15.164/2025",
+        "antecipação R$ 3 bi"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Sancionada e publicada em edição extra do DOU de 18/12/2026; arts. 4º e 6º vigoram na publicação, demais a partir de 01/01/2027. Fonte: https://atlaspublico.com.br/noticias/lula-sanciona-lei-complementar-com-beneficios-tributarios-112869 ; texto oficial: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm . Detectada automaticamente em 2026-12-19 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }
