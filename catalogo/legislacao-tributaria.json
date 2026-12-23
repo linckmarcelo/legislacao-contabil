@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-22",
+    "atualizado_em": "2026-12-23",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1706,6 +1706,33 @@
       "no_repo": true
     },
     {
+      "codigo": "Ato Técnico Conjunto RFB/CGIBS 17/2026",
+      "titulo": "Aprova documentação técnica da Plataforma Pública do Split Payment (CBS e IBS) — Guia Introdutório v1.0.0, Manual de Integração v1.2.0, Documento OpenAPI v1.2.0, Manual de Operações v1.1.0, Manual de Segurança v1.1.0 e Manual de Tempos v1.1.0. Assinado em 17/12/2026 (RFB/SUARA/CGIBS/Diretoria-Executiva).",
+      "familia": "ATO-TECNICO-CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs",
+        "cbs",
+        "split-payment",
+        "especificacao-tecnica"
+      ],
+      "data": "2026-12-17",
+      "pasta_repo": "ato-tecnico-conjunto-17-2026",
+      "situacao": "vigente",
+      "tags": [
+        "ATC 17",
+        "split payment",
+        "plataforma pública",
+        "OpenAPI",
+        "SUARA",
+        "Manual de Integração",
+        "Manual de Segurança"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado em 17/12/2026 (RFB/SUARA/CGIBS/Diretoria-Executiva), publicado em 21/12/2026. Aprova 6 documentos técnicos da Plataforma Pública do Split Payment (CBS/IBS). Fontes: https://portaldori.com.br/2026/12/22/reforma-tributaria-receita-federal-e-cgibs-aprovam-seis-documentos-tecnicos-do-split-payment-ato-tecnico-conjunto-no-17-2026/ ; https://atlaspublico.com.br/noticias/receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica-113267 ; https://cgibs.gov.br/atos-tecnicos-conjuntos . Detectada automaticamente em 2026-12-23 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
       "codigo": "Portaria Conjunta MF/CGIBS 17/2026",
       "titulo": "🔴 Define e divulga os percentuais do crédito presumido CBS/IBS para 2027 nas aquisições de bens e serviços de produtor rural ou produtor rural integrado, não contribuintes — tabela por categoria no Anexo I (ex.: Grupo 1 = 2,32% CBS / 0,022% IBS).",
       "familia": "PORTARIA",
@@ -1907,6 +1934,58 @@
         "altera LC 224"
       ],
       "no_repo": true
+    },
+    {
+      "codigo": "Resolução CGSN 199/2026",
+      "titulo": "Ajusta o tratamento de IBS e CBS no Simples Nacional e altera as Resoluções CGSN nº 140/2018 e nº 196/2026. Traz novas tabelas dos Anexos I (a partir de 2029) e V (2027 a 2033). Vigência a partir de 1º/01/2027.",
+      "familia": "RES-CGSN",
+      "ambito": "federal",
+      "assunto": [
+        "simples-nacional",
+        "reforma-tributaria",
+        "tributario-federal"
+      ],
+      "data": "2026-12-18",
+      "pasta_repo": "res-cgsn-199-2026",
+      "situacao": "vigente",
+      "tags": [
+        "simples-nacional",
+        "ibs",
+        "cbs",
+        "anexo I",
+        "anexo V",
+        "tabelas 2027",
+        "ajuste IBS/CBS"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado em 18/12/2026, publicado em edição extra do DOU de 22/12/2026. Ajusta tratamento de IBS/CBS no Simples e novas tabelas Anexos I e V. Vigência 1º/01/2027. Fontes: https://atlaspublico.com.br/noticias/comite-gestor-do-simples-nacional-define-ajustes-de-ibs-e-114214 ; https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6 . Detectada automaticamente em 2026-12-23 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Portaria Conjunta STN/RFB/MF 18/2026",
+      "titulo": "Estabelece procedimentos para pré-autorização de pagamentos automáticos no Siafi Web no âmbito da reforma tributária do consumo (CBS/IBS). Vigência a partir de 1º/01/2027.",
+      "familia": "PORTARIA",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "tributario-federal",
+        "administrativo"
+      ],
+      "data": "2026-12-21",
+      "pasta_repo": "portaria-conjunta-stn-rfb-mf-18-2026",
+      "situacao": "vigente",
+      "tags": [
+        "Siafi",
+        "Siafi Web",
+        "pré-autorização",
+        "pagamentos automáticos",
+        "Tesouro Nacional",
+        "STN",
+        "split payment",
+        "2027"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado em 21/12/2026 (Secretaria do Tesouro Nacional, Receita Federal e Ministério da Fazenda), publicado em edição extra do DOU de 22/12/2026. Trata da pré-autorização de pagamentos no Siafi Web para a reforma tributária. Fonte: https://atlaspublico.com.br/noticias/tesouro-e-receita-definem-regras-de-pre-autorizacao-de-114213 . Detectada automaticamente em 2026-12-23 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }
