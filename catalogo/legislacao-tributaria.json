@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-19",
+    "atualizado_em": "2026-12-22",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1773,6 +1773,124 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Sancionada e publicada em edição extra do DOU de 18/12/2026; arts. 4º e 6º vigoram na publicação, demais a partir de 01/01/2027. Fonte: https://atlaspublico.com.br/noticias/lula-sanciona-lei-complementar-com-beneficios-tributarios-112869 ; texto oficial: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm . Detectada automaticamente em 2026-12-19 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 19/2026",
+      "titulo": "Especifica componentes da base de cálculo da CBS e do IBS incidentes na importação de bens materiais (art. 80, XIII, do Decreto 12.955/2026 e Resolução CGIBS 6/2026).",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "importacao"
+      ],
+      "data": "2026-12-18",
+      "pasta_repo": "ato-conjunto-19-2026",
+      "situacao": "vigente",
+      "tags": [
+        "importação",
+        "bens materiais",
+        "base de cálculo",
+        "CBS",
+        "IBS",
+        "art. 80 Dec. 12.955",
+        "Res. CGIBS 6"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://efficienza.com.br/ato-conjunto-rfb-cgibs-no-19-de-18-de-dezembro-de-2026/ (também listado em https://cgibs.gov.br/atos-conjuntos). Publicado em edição extra do DOU de 21/12/2026. Detectado automaticamente em 2026-12-22 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 20/2026",
+      "titulo": "Alocação de créditos da CBS e do IBS no âmbito da incorporação imobiliária e do parcelamento do solo; vedação de apropriação de créditos relativos às contrapartidas que integram o redutor de ajuste.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "imobiliario"
+      ],
+      "data": "2026-12-18",
+      "pasta_repo": "ato-conjunto-20-2026",
+      "situacao": "vigente",
+      "tags": [
+        "incorporação imobiliária",
+        "parcelamento do solo",
+        "créditos CBS/IBS",
+        "redutor de ajuste",
+        "contrapartidas urbanísticas"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://efficienza.com.br/ato-conjunto-rfb-cgibs-no-20-de-18-de-dezembro-de-2026/ (também listado em https://cgibs.gov.br/atos-conjuntos). Publicado em edição extra do DOU de 21/12/2026. Detectado automaticamente em 2026-12-22 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 21/2026",
+      "titulo": "Procedimento de recálculo da CBS e do IBS nas vendas de unidades imobiliárias (incorporação ou parcelamento do solo) quando utilizado valor estimado para o redutor de ajuste; recálculo na conclusão da obra e anualmente.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "imobiliario"
+      ],
+      "data": "2026-12-18",
+      "pasta_repo": "ato-conjunto-21-2026",
+      "situacao": "vigente",
+      "tags": [
+        "unidades imobiliárias",
+        "recálculo CBS/IBS",
+        "redutor de ajuste",
+        "valor estimado",
+        "contrapartidas urbanísticas e ambientais",
+        "conclusão da obra"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://efficienza.com.br/ato-conjunto-rfb-cgibs-no-21-de-18-de-dezembro-de-2026/ (também listado em https://cgibs.gov.br/atos-conjuntos). Publicado em edição extra do DOU de 21/12/2026. Detectado automaticamente em 2026-12-22 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 22/2026",
+      "titulo": "Laudo de avaliação para comprovar deficiência ou Transtorno do Espectro Autista (TEA) e direito à redução a zero das alíquotas de CBS e IBS na aquisição de automóveis.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs"
+      ],
+      "data": "2026-12-18",
+      "pasta_repo": "ato-conjunto-22-2026",
+      "situacao": "vigente",
+      "tags": [
+        "pessoa com deficiência",
+        "TEA",
+        "autismo",
+        "automóveis",
+        "redução a zero CBS/IBS",
+        "laudo"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://www.dgabc.com.br/Noticia/4375781/receita-e-cgibs-publicam-5-atos-para-operacionalizar-reforma-tributaria (também listado em https://cgibs.gov.br/atos-conjuntos). Publicado em edição extra do DOU de 21/12/2026. Detectado automaticamente em 2026-12-22 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 23/2026",
+      "titulo": "Critérios para a base de cálculo da CBS e do IBS em seguros de ramos elementares e de pessoas sem cobertura por sobrevivência (art. 319, §5º, I, do Decreto 12.955/2026), incluindo receitas financeiras de ativos garantidores.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs"
+      ],
+      "data": "2026-12-18",
+      "pasta_repo": "ato-conjunto-23-2026",
+      "situacao": "vigente",
+      "tags": [
+        "seguros",
+        "ramos elementares",
+        "ativos garantidores",
+        "receitas financeiras",
+        "base de cálculo CBS/IBS",
+        "art. 319 §5º Dec. 12.955"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://atlaspublico.com.br/noticias/receita-e-cgibs-fixam-criterios-de-cbs-e-ibs-sobre-receitas-113582 (também listado em https://cgibs.gov.br/atos-conjuntos). Publicado em edição extra do DOU de 21/12/2026. Detectado automaticamente em 2026-12-22 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }
