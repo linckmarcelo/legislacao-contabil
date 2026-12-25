@@ -1,8 +1,8 @@
 # Catalogo de Legislacao Tributaria, Trabalhista e Societaria
 
-> **Versao:** 1.0 - **Atualizado em:** 2026-12-23
+> **Versao:** 1.0 - **Atualizado em:** 2026-12-25
 
-> **Cobertura:** 85 pecas indexadas (75 com texto integral no repo)
+> **Cobertura:** 89 pecas indexadas (75 com texto integral no repo)
 
 Este catalogo complementa [`normas-contabeis.md`](./normas-contabeis.md), que cobre CFC/CPC.
 
@@ -63,6 +63,10 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | LC 242/2026 | 🔴 Dispõe sobre o tratamento tributário das receitas de empresas em PDPs do SUS (dedução IRPJ/CSLL de receitas não operacionais do reconhecimento contábil de investimentos privados); altera a LC 214/2025 para modificar o regime do transporte aéreo brasileiro e o crédito presumido IBS/CBS nas aquisições de resíduos sólidos de coletores incentivados; institui diferimento no fornecimento de resíduos sólidos; dispõe sobre CBS nas entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao desporto da redução do art. 4º da LC 224/2025. | 2026-12-18 | [`lc-242-2026`](../lc-242-2026/) | [OK] |
 | Resolução CGSN 199/2026 | Ajusta o tratamento de IBS e CBS no Simples Nacional e altera as Resoluções CGSN nº 140/2018 e nº 196/2026. Traz novas tabelas dos Anexos I (a partir de 2029) e V (2027 a 2033). Vigência a partir de 1º/01/2027. | 2026-12-18 | [`res-cgsn-199-2026`](../res-cgsn-199-2026/) | [  ] |
 | Portaria Conjunta STN/RFB/MF 18/2026 | Estabelece procedimentos para pré-autorização de pagamentos automáticos no Siafi Web no âmbito da reforma tributária do consumo (CBS/IBS). Vigência a partir de 1º/01/2027. | 2026-12-21 | [`portaria-conjunta-stn-rfb-mf-18-2026`](../portaria-conjunta-stn-rfb-mf-18-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 24/2026 | Procedimentos de habilitação e cancelamento para suspensão de CBS e IBS em vendas de bens para exportação a empresas comerciais exportadoras e no fornecimento de produtos agropecuários in natura a contribuintes que industrializam para exportação. | 2026-12-22 | [`ato-conjunto-24-2026`](../ato-conjunto-24-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 25/2026 | Limites mínimos e máximos e parâmetros percentuais sobre o valor de referência de imóveis para apuração do valor de mercado como base de cálculo de CBS e IBS em operações não onerosas ou abaixo do mercado (locação, cessão, arrendamento e direitos reais sobre imóveis). | 2026-12-22 | [`ato-conjunto-25-2026`](../ato-conjunto-25-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 26/2026 | Hipóteses, critérios e condições para suspensão de CBS e IBS em operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis e gás natural, inclusive nafta, adquiridos por centrais petroquímicas. | 2026-12-22 | [`ato-conjunto-26-2026`](../ato-conjunto-26-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 27/2026 | Altera o Ato Conjunto RFB/CGIBS nº 4/2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos previstos no art. 112 do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026 (adequação ao cronograma da reforma). | 2026-12-22 | [`ato-conjunto-27-2026`](../ato-conjunto-27-2026/) | [  ] |
 
 ## 2. Tributario Federal (geral)
 
@@ -221,6 +225,10 @@ Legenda: [OK] indexada no repo, [  ] pendente de conversao, [REV] revogada
 | LC 242/2026 | 🔴 Dispõe sobre o tratamento tributário das receitas de empresas em PDPs do SUS (dedução IRPJ/CSLL de receitas não operacionais do reconhecimento contábil de investimentos privados); altera a LC 214/2025 para modificar o regime do transporte aéreo brasileiro e o crédito presumido IBS/CBS nas aquisições de resíduos sólidos de coletores incentivados; institui diferimento no fornecimento de resíduos sólidos; dispõe sobre CBS nas entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao desporto da redução do art. 4º da LC 224/2025. | 2026-12-18 | [`lc-242-2026`](../lc-242-2026/) | [OK] |
 | Resolução CGSN 199/2026 | Ajusta o tratamento de IBS e CBS no Simples Nacional e altera as Resoluções CGSN nº 140/2018 e nº 196/2026. Traz novas tabelas dos Anexos I (a partir de 2029) e V (2027 a 2033). Vigência a partir de 1º/01/2027. | 2026-12-18 | [`res-cgsn-199-2026`](../res-cgsn-199-2026/) | [  ] |
 | Portaria Conjunta STN/RFB/MF 18/2026 | Estabelece procedimentos para pré-autorização de pagamentos automáticos no Siafi Web no âmbito da reforma tributária do consumo (CBS/IBS). Vigência a partir de 1º/01/2027. | 2026-12-21 | [`portaria-conjunta-stn-rfb-mf-18-2026`](../portaria-conjunta-stn-rfb-mf-18-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 24/2026 | Procedimentos de habilitação e cancelamento para suspensão de CBS e IBS em vendas de bens para exportação a empresas comerciais exportadoras e no fornecimento de produtos agropecuários in natura a contribuintes que industrializam para exportação. | 2026-12-22 | [`ato-conjunto-24-2026`](../ato-conjunto-24-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 25/2026 | Limites mínimos e máximos e parâmetros percentuais sobre o valor de referência de imóveis para apuração do valor de mercado como base de cálculo de CBS e IBS em operações não onerosas ou abaixo do mercado (locação, cessão, arrendamento e direitos reais sobre imóveis). | 2026-12-22 | [`ato-conjunto-25-2026`](../ato-conjunto-25-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 26/2026 | Hipóteses, critérios e condições para suspensão de CBS e IBS em operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis e gás natural, inclusive nafta, adquiridos por centrais petroquímicas. | 2026-12-22 | [`ato-conjunto-26-2026`](../ato-conjunto-26-2026/) | [  ] |
+| Ato Conjunto RFB/CGIBS 27/2026 | Altera o Ato Conjunto RFB/CGIBS nº 4/2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos previstos no art. 112 do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026 (adequação ao cronograma da reforma). | 2026-12-22 | [`ato-conjunto-27-2026`](../ato-conjunto-27-2026/) | [  ] |
 
 ---
 

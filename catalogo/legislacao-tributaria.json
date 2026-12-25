@@ -1,7 +1,7 @@
 {
   "meta": {
     "versao": "1.0",
-    "atualizado_em": "2026-12-23",
+    "atualizado_em": "2026-12-25",
     "descricao": "Catálogo de legislação tributária, trabalhista e societária relevante para a prática contábil. Complementa o catálogo normas-contabeis.json (CFC/CPC).",
     "convencao": {
       "no_repo": "true quando o texto integral está indexado em chunks no repo legislacao-contabil; false quando ainda precisa ser convertido",
@@ -1986,6 +1986,112 @@
       ],
       "no_repo": false,
       "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Assinado em 21/12/2026 (Secretaria do Tesouro Nacional, Receita Federal e Ministério da Fazenda), publicado em edição extra do DOU de 22/12/2026. Trata da pré-autorização de pagamentos no Siafi Web para a reforma tributária. Fonte: https://atlaspublico.com.br/noticias/tesouro-e-receita-definem-regras-de-pre-autorizacao-de-114213 . Detectada automaticamente em 2026-12-23 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 24/2026",
+      "titulo": "Procedimentos de habilitação e cancelamento para suspensão de CBS e IBS em vendas de bens para exportação a empresas comerciais exportadoras e no fornecimento de produtos agropecuários in natura a contribuintes que industrializam para exportação.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "exportacao"
+      ],
+      "data": "2026-12-22",
+      "pasta_repo": "ato-conjunto-24-2026",
+      "situacao": "vigente",
+      "tags": [
+        "exportação",
+        "comerciais exportadoras",
+        "produtos agropecuários in natura",
+        "suspensão CBS",
+        "suspensão IBS",
+        "habilitação",
+        "cancelamento"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf (DOU edição extra C de 23/12/2026). Detectada automaticamente em 2026-12-25 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 25/2026",
+      "titulo": "Limites mínimos e máximos e parâmetros percentuais sobre o valor de referência de imóveis para apuração do valor de mercado como base de cálculo de CBS e IBS em operações não onerosas ou abaixo do mercado (locação, cessão, arrendamento e direitos reais sobre imóveis).",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "base-calculo",
+        "imoveis"
+      ],
+      "data": "2026-12-22",
+      "pasta_repo": "ato-conjunto-25-2026",
+      "situacao": "vigente",
+      "tags": [
+        "imóveis",
+        "valor de mercado",
+        "valor de referência",
+        "locação",
+        "cessão",
+        "arrendamento",
+        "direitos reais",
+        "base de cálculo",
+        "operações não onerosas",
+        "CBS imóveis",
+        "IBS imóveis"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf (DOU edição extra C de 23/12/2026, Seção 1, página 2). Detectada automaticamente em 2026-12-25 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 26/2026",
+      "titulo": "Hipóteses, critérios e condições para suspensão de CBS e IBS em operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis e gás natural, inclusive nafta, adquiridos por centrais petroquímicas.",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "petroleo-petroquimica"
+      ],
+      "data": "2026-12-22",
+      "pasta_repo": "ato-conjunto-26-2026",
+      "situacao": "vigente",
+      "tags": [
+        "hidrocarbonetos",
+        "petróleo",
+        "gás natural",
+        "nafta",
+        "centrais petroquímicas",
+        "suspensão CBS",
+        "suspensão IBS",
+        "insumos petroquímicos"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://www.cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf (DOU edição extra C de 23/12/2026). Detectada automaticamente em 2026-12-25 pela rotina 'Watch reforma tributária — pendências repo'."
+    },
+    {
+      "codigo": "Ato Conjunto RFB/CGIBS 27/2026",
+      "titulo": "Altera o Ato Conjunto RFB/CGIBS nº 4/2026, que estabelece as datas de início da obrigatoriedade de emissão dos documentos fiscais eletrônicos previstos no art. 112 do Decreto nº 12.955/2026 e na Resolução CGIBS nº 6/2026 (adequação ao cronograma da reforma).",
+      "familia": "ATO CONJUNTO",
+      "ambito": "federal",
+      "assunto": [
+        "reforma-tributaria",
+        "ibs-cbs",
+        "documento-fiscal-eletronico"
+      ],
+      "data": "2026-12-22",
+      "pasta_repo": "ato-conjunto-27-2026",
+      "situacao": "vigente",
+      "tags": [
+        "documentos fiscais eletrônicos",
+        "DF-e",
+        "cronograma de obrigatoriedade",
+        "altera Ato Conjunto 4/2026",
+        "art. 112 Dec. 12.955/2026",
+        "Resolução CGIBS 6/2026",
+        "adiamento março 2027"
+      ],
+      "no_repo": false,
+      "pendencia": "Aguardando PDF oficial do DOU para rodar converter.py. Fonte: https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf (DOU edição extra C de 23/12/2026, Seção 1, página 4, edição 241-C). Detectada automaticamente em 2026-12-25 pela rotina 'Watch reforma tributária — pendências repo'."
     }
   ]
 }
